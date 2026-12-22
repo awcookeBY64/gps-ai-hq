@@ -1,0 +1,13 @@
+# Secrets and private data never belong in this repository
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+*token*
+exports/
+*.csv
+*.xlsx
+.DS_Store
+*.zip

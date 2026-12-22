@@ -1,0 +1,10 @@
+{
+  "name": "gps-ai-hq",
+  "owner": { "name": "GPS-AI (Growth & Profit Solutions AI)" },
+  "metadata": { "description": "GPS-AI's private Claude skills headquarters." },
+  "plugins": [
+    { "name": "gps-ai-core", "source": "./plugins/gps-ai-core", "description": "Private: brand, operations, apps, content and skills management." },
+    { "name": "gps-ai-delivery", "source": "./plugins/gps-ai-delivery", "description": "Private: consulting, governance, courses, VET and strategy methodology." },
+    { "name": "gps-ai-client-kit", "source": "./plugins/gps-ai-client-kit", "description": "Shareable: cleaned, generic skills released to clients as a zip." }
+  ]
+}
