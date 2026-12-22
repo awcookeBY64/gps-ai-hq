@@ -1,0 +1,247 @@
+{
+  "a": "#4a0e0e",
+  "am": "#6d1515",
+  "al": "#f9eaea",
+  "title": "AI Briefing for Board Chairs &amp; NEDs | GPS-AI",
+  "meta": "A strategic AI briefing for Board Chairs and Non-Executive Directors of Australian mid-size businesses. Governance, oversight, and practical next steps.",
+  "utm": "board-chair-briefing",
+  "tag": "gps-ai-board-chair-briefing",
+  "navbrand": "GPS-AI &middot; Board Chair / NED AI Briefing",
+  "badge": "🏛️ For Board Chairs &amp; Non-Executive Directors",
+  "h1": "AI Risk Now Sits Squarely Within Your Duty of Care &mdash; Not Just Management’s",
+  "herosub": "AI is creating value and exposure across the organisations you oversee. Directors are expected to exercise due diligence over it. This briefing gives you the oversight framework and the right questions to govern AI with confidence.",
+  "emailsubj": "Board Chair / NED AI Briefing — Discovery Session",
+  "summary1": "AI is already being used across the organisation you govern &mdash; in operations, sales, finance, and HR &mdash; usually faster than policy, oversight, or board reporting has caught up. As a director, your duty of care and diligence extends to that risk, whether or not it has reached the board agenda, and whether or not management has surfaced it.",
+  "summary2": "GPS-AI works with boards and directors of mid-size Australian businesses to put credible AI oversight in place &mdash; the right questions, the right reporting, and a clear line of accountability from management to the board. We help you move from AI being a blind spot to AI being a governed item on your agenda, with the assurance directors are increasingly expected to demonstrate.",
+  "stats": [
+    [
+      "23%",
+      "of boards regularly discuss AI risk and oversight",
+      "AICD, 2024"
+    ],
+    [
+      "79%",
+      "of directors say they lack confidence overseeing AI",
+      "AICD / EY, 2024"
+    ],
+    [
+      "1 in 3",
+      "directors expect an AI-related incident within two years",
+      "Deloitte, 2024"
+    ]
+  ],
+  "research": [
+    [
+      "AI Oversight Is a Director Duty, Not a Tech Topic",
+      "Courts and regulators increasingly read the duty of care and diligence as covering emerging risks like AI. \"It was operational\" is a weak position when foreseeable AI risk was not overseen."
+    ],
+    [
+      "Most Boards Lack a Reliable AI Line of Sight",
+      "AI use is spreading through the business well ahead of board reporting. Without a structured view, directors are accountable for a risk they cannot actually see."
+    ],
+    [
+      "Officer Duties Reach AI-Enabled Harms",
+      "Under WHS law, officers &mdash; including directors &mdash; carry a positive due-diligence duty. AI-driven monitoring or decisions that create psychosocial or safety harm fall within it."
+    ],
+    [
+      "Assurance, Not Enthusiasm, Is the Board’s Job",
+      "The board’s role is not to chase AI opportunity but to ensure it is pursued safely and accountably. That means asking for evidence, not reassurance, from management."
+    ]
+  ],
+  "ffwa_intro": "What directors are actually experiencing &mdash; and where GPS-AI specifically intervenes.",
+  "ffwa": {
+    "frustrations": [
+      "AI spreading across the business with no structured line of sight to the board",
+      "Management updates that describe AI activity but not AI risk or controls",
+      "No agreed framework for what good AI oversight even looks like",
+      "Uncertainty about where director duty ends and management’s begins on AI",
+      "Pressure to add value on AI strategy without losing the oversight role"
+    ],
+    "frustrations_r": "We give the board a clear AI oversight framework, the right questions for management, and reporting that turns AI activity into governable risk &mdash; without crossing into management.",
+    "fears": [
+      "A foreseeable AI-related incident the board failed to oversee",
+      "Personal exposure under the duty of care for inadequate AI diligence",
+      "A data breach or biased AI decision surfacing as a governance failure",
+      "Discovering, after the fact, that AI risk was never on the agenda",
+      "Being unable to demonstrate the board exercised proper AI diligence"
+    ],
+    "fears_r": "GPS-AI puts a documented AI oversight cadence in place &mdash; risk reporting, board minutes, and an accountability line &mdash; so the board can demonstrate diligence was exercised, not assumed.",
+    "wants": [
+      "AI risk as a standing, well-reported item on the board agenda",
+      "A clear framework for what management must bring to the board on AI",
+      "Confidence that director duties on AI are being met and evidenced",
+      "The right questions to test management’s AI claims and controls",
+      "Recognition as a board that governs AI credibly and early"
+    ],
+    "wants_r": "The C.L.A.R.I.T.Y. framework gives the board exactly this: a structured path from clarifying real AI exposure to documented oversight that stands up to scrutiny.",
+    "aspirations": [
+      "AI governance embedded in the board cycle as routine, not reactive",
+      "A management team accountable for AI risk through clear reporting",
+      "A board recognised for credible, early AI oversight",
+      "Readiness for mandatory AI guardrails and director-duty expectations",
+      "AI treated as a governed source of value, not an ungoverned exposure"
+    ],
+    "aspirations_r": "GPS-AI helps the board build the oversight framework, the reporting standard, and the accountability line so AI governance becomes a mark of board maturity, not a gap."
+  },
+  "help": [
+    [
+      "Board AI Oversight Briefing",
+      "We bring the board up to a common, practical understanding of AI risk, director duties, and what credible oversight looks like &mdash; tailored to your organisation’s exposure."
+    ],
+    [
+      "AI Oversight Framework",
+      "A clear framework defining what the board oversees, what management owns, and the line of accountability between them &mdash; so duties are met without crossing into management."
+    ],
+    [
+      "Board Reporting Standard",
+      "A reporting template that turns AI activity into governable risk: what is in use, the controls, the incidents, and the residual exposure &mdash; in language the board can act on."
+    ],
+    [
+      "Management Assurance &amp; Questions",
+      "The questions directors should ask, and the evidence management should provide, to test AI claims and controls &mdash; assurance, not reassurance."
+    ],
+    [
+      "AI Council &amp; Escalation Line",
+      "We help establish the management-level AI Council and the escalation path that feeds the board cycle, so risk reaches the table before it becomes an incident."
+    ],
+    [
+      "ISO/IEC 42001 Readiness",
+      "For organisations ready to formalise: an AI management system that gives the board an independent, certifiable basis for assurance."
+    ]
+  ],
+  "clarity_intro": "For boards, this means a structured path from an AI blind spot to credible, documented oversight. We clarify the real exposure, build director literacy before capability, align AI oversight to your duties and reporting cycle, and yield documented assurance that stands up to scrutiny. No shortcuts. No guesswork.",
+  "mandate": [
+    [
+      "Corporations Act s.180&ndash;181 &mdash; Director Duties:",
+      "Directors must exercise care, diligence, and good faith. Regulators and courts increasingly treat oversight of foreseeable AI risk as part of that duty &mdash; not a matter the board can leave entirely to management."
+    ],
+    [
+      "WHS Act 2011 &mdash; Officer Due Diligence:",
+      "Officers, including directors, carry a positive duty to exercise due diligence. AI-driven monitoring or decisions creating psychosocial or safety harm fall within the board’s oversight."
+    ],
+    [
+      "Privacy Act 1988 &amp; Notifiable Data Breaches:",
+      "The board oversees the organisation’s data and breach exposure. AI tools handling personal information raise privacy and breach-notification obligations the board must see reported."
+    ],
+    [
+      "Australia’s AI Guardrails:",
+      "The Voluntary AI Safety Standard and proposed mandatory guardrails place accountability and human oversight at board level. Demonstrable board accountability for AI is the first guardrail."
+    ],
+    [
+      "ASIC &amp; Governance Expectations:",
+      "Regulators expect material risks &mdash; increasingly including AI &mdash; to be identified, overseen, and where relevant disclosed. AI risk that is material but ungoverned is a governance failure."
+    ],
+    [
+      "ISO/IEC 42001:",
+      "The international AI management system standard gives boards an independent, certifiable framework for assurance &mdash; evidence that oversight is structured, not improvised."
+    ]
+  ],
+  "mandate_cta": "Not sure how far your board’s AI oversight currently extends? Let’s map it together.",
+  "swot_persp": "Board &amp; NED",
+  "swot": {
+    "s": [
+      "Governance discipline and risk-oversight experience already in place",
+      "Authority to make AI a standing item and hold management accountable",
+      "Independence to ask the hard questions management may avoid",
+      "A board cycle ready to absorb AI risk reporting and assurance"
+    ],
+    "w": [
+      "Limited director confidence and literacy on AI specifically",
+      "AI activity reported as progress, not as governable risk",
+      "No agreed framework separating board oversight from management",
+      "AI risk often invisible to the board until an incident forces it up"
+    ],
+    "o": [
+      "Become a board recognised for credible, early AI oversight",
+      "Embed AI governance in the board cycle as routine practice",
+      "Hold management accountable for AI risk through clear reporting",
+      "Get ahead of mandatory guardrails and director-duty expectations"
+    ],
+    "t": [
+      "A foreseeable AI incident the board failed to oversee",
+      "Personal director exposure for inadequate AI diligence",
+      "Material AI risk that was never escalated to the board",
+      "Regulatory change outpacing the board’s oversight readiness"
+    ]
+  },
+  "swot_cta": "Your SWOT picture becoming clearer? A Discovery Session turns this analysis into a concrete board oversight action plan.",
+  "stakes_good": "AI becomes a governed, well-reported item on the board agenda. Directors can demonstrate diligence was exercised. Management is accountable for AI risk through clear reporting. The board is recognised for credible, early oversight &mdash; and AI is pursued as a governed source of value, not an ungoverned exposure.",
+  "stakes_bad": "AI risk stays a blind spot until a foreseeable incident forces it onto the agenda &mdash; as a crisis, not a report. Directors face hard questions about diligence they cannot evidence. Personal and reputational exposure follows. The board spends the next cycle in remediation that early oversight would have prevented.",
+  "imp_h2": "Five Imperatives for Boards",
+  "imperatives": [
+    [
+      "Make AI Risk a Standing Board Item",
+      "Put AI risk on the agenda as routine, not reactive. You cannot oversee what is never reported. GPS-AI provides the oversight framework and reporting cadence."
+    ],
+    [
+      "Define the Oversight / Management Line",
+      "Agree what the board oversees and what management owns, with a clear accountability line. GPS-AI builds this with the board, not for it."
+    ],
+    [
+      "Build Director AI Literacy",
+      "Bring directors to a common, practical understanding of AI risk and duties. GPS-AI’s board briefing is tailored to your exposure, not generic theory."
+    ],
+    [
+      "Establish Management Assurance",
+      "Agree the questions directors ask and the evidence management provides. GPS-AI supplies the question set and reporting templates &mdash; assurance, not reassurance."
+    ],
+    [
+      "Stand Up an AI Council &amp; Escalation",
+      "Establish the management-level AI Council and escalation path that feeds the board. GPS-AI provides the AI Council playbook and reporting structure."
+    ]
+  ],
+  "scenarios": [
+    [
+      "2027",
+      "AI Oversight Becomes a Stakeholder Expectation",
+      "Investors, insurers, and major clients begin asking how the board oversees AI risk. Boards without a credible answer face questions on governance quality and cover.",
+      "Could your board evidence its AI oversight to an investor or insurer today?"
+    ],
+    [
+      "2028",
+      "Mandatory AI Guardrails Reach the Boardroom",
+      "Accountability and human-oversight guardrails move from voluntary to expected, with the board named as accountable. Directors without a framework face personal exposure.",
+      "Is your board ready to be held accountable for AI under formal guardrails?"
+    ],
+    [
+      "2029+",
+      "Demonstrable AI Governance Is the Baseline",
+      "Documented, board-level AI oversight becomes the standard of a well-run organisation. Boards that built it early lead; those that did not are explaining why they did not.",
+      "Will your board be setting the oversight standard &mdash; or defending its absence?"
+    ]
+  ],
+  "andrew_bridge": "Andrew works with boards and directors who know AI risk now sits within their duty of care, and want credible oversight rather than a blind spot.",
+  "nextsteps": [
+    [
+      "Step 1: Discovery",
+      "A 30-minute session to map how AI is used across the organisation and identify the highest-priority oversight gaps for the board."
+    ],
+    [
+      "Step 2: Board AI Oversight Review",
+      "A structured review of current AI exposure, reporting, and accountability, with a prioritised plan to close the gaps."
+    ],
+    [
+      "Step 3: Oversight Framework",
+      "An AI oversight framework, board reporting standard, and management assurance set &mdash; built into your board cycle."
+    ]
+  ],
+  "faq": [
+    [
+      "What happens in a 30-minute Discovery Session?",
+      "In 30 minutes, we map your current AI landscape, identify the biggest governance gaps, and outline practical next steps. No pitch, no obligation &mdash; just a clear-eyed assessment of where you stand."
+    ],
+    [
+      "Isn’t AI management’s responsibility, not the board’s?",
+      "Management runs AI; the board oversees the risk. The duty of care and diligence increasingly covers foreseeable AI risk, so the board needs reporting and assurance even though it does not run the tools."
+    ],
+    [
+      "We have a risk committee &mdash; isn’t that enough?",
+      "A risk committee helps, but AI introduces specific exposures &mdash; bias, data leakage, autonomous decisions, vendor model change &mdash; that traditional risk reporting often misses. An AI-specific oversight layer sits alongside it."
+    ],
+    [
+      "How much does this cost?",
+      "Every engagement is scoped to your situation. A Board AI Oversight Review for a 50&ndash;200 person organisation is typically delivered over 2&ndash;3 weeks. We give you a clear scope and fixed fee after the Discovery Session."
+    ]
+  ],
+  "slug": "board-chair"
+}

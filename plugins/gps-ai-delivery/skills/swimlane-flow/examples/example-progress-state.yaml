@@ -1,0 +1,88 @@
+# Example progress-state block for resuming an interrupted Swimlane Flow session.
+#
+# When a session ends before diagram delivery (context limit, user steps away,
+# explicit "let's pick this up later"), write a block like this — either into
+# the conversation itself (so it's visible on resume) or into a file the user
+# can hand back next time. On resume, read this back, summarize it in one
+# sentence per workflows/progressive-interview.md, and continue from
+# `current_step` rather than restarting the interview.
+#
+# This is a worked example, not a literal template to fill blindly — field
+# names should stay consistent, but real sessions will have more or fewer
+# processes, steps, and annotations than shown here.
+
+session:
+  business_name: "Riverbend Coaching"
+  archetype: coach               # one of: coach | course_creator | agency | saas | service_provider | creator
+  archetype_confidence: high     # high | medium | low — low means treat archetype defaults as weaker priors
+  context:
+    team_size: solo              # solo | small_team | team
+    ai_tools_in_use:
+      - "ChatGPT (occasional, ad hoc)"
+    customer_journey_confirmed: true
+    customer_journey_summary: >
+      LinkedIn content -> DM or booking link -> discovery call ->
+      signs up for 1:1 coaching retainer -> recurring sessions -> renews quarterly
+
+  current_step: 11                # which of the 12 interview steps in progress-interview.md we're on
+  current_step_name: "annotation_review"
+
+  processes:
+    - name: "Sales"
+      status: confirmed           # draft | confirmed | annotated | rendered
+      lanes_in_use: [owner, ai, output]     # no team lane -- solo business, confirmed step 6
+      steps:
+        - id: s1
+          label: "Lead books discovery call"
+          lane: ai
+          tool: "Calendly"
+        - id: s2
+          label: "Run discovery call"
+          lane: owner
+          tool: "Zoom"
+        - id: s3
+          label: "Send proposal"
+          lane: owner
+          tool: "Google Docs (written fresh each time)"
+        - id: s4
+          label: "Signed?"
+          type: decision
+          lane: owner
+          branches:
+            yes: s5
+            no: s6
+        - id: s5
+          label: "Signed contract"
+          lane: output
+        - id: s6
+          label: "Add to nurture sequence"
+          lane: ai
+          tool: "not currently defined -- flagged as a gap"
+      decision_points_confirmed: true
+      pain_points:
+        - step: s3
+          description: "Proposal takes ~45 min, written from scratch every time, often delayed 2-3 days"
+        - step: s6
+          description: "No-branch has no real defined nurture path -- leads go quiet"
+
+    - name: "Fulfillment"
+      status: draft                # not yet reached in this session
+      lanes_in_use: []
+      steps: []
+
+  annotations_pending_confirmation:
+    - node: s3
+      proposed_tags: [bottleneck, digital_asset]
+      reasoning: "Written from scratch each time, causes 2-3 day delay -- see references/opportunity-categories.md"
+    - node: s2
+      proposed_tags: [protect]
+      reasoning: "Owner's judgment and rapport drive the outcome -- do not automate"
+    - node: s6
+      proposed_tags: [bottleneck]
+      reasoning: "No-branch has no defined path -- process gap, not just a slow step"
+
+  next_action: >
+    Confirm the three proposed annotations above with the owner (step 11),
+    then generate the Sales process .drawio file and roadmap (step 12).
+    Fulfillment process has not been started yet -- offer it after Sales
+    is delivered, per SKILL.md session flow.

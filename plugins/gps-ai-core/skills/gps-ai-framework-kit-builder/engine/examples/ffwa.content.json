@@ -1,0 +1,2022 @@
+{
+ "kit": {
+  "code": "FFW",
+  "name": "FFWA",
+  "full_name": "Frustrations, Fears, Wants, Aspirations",
+  "project": "P26-050",
+  "layout": "quadrant",
+  "elements": [
+   "fr",
+   "fe",
+   "wa",
+   "as"
+  ],
+  "odd_numbers_exception": "FFWA's four elements are a named exception to the odd-numbers rule (Andrew).",
+  "wording_source": "P26-050 00_BRIEF.md, Design (Andrew, 19 Nov 2026)",
+  "schema_version": 1
+ },
+ "settings": {
+  "ai": {
+   "enabled": false,
+   "button_label": "Help me draft"
+  },
+  "lenses": [
+   {
+    "name": "Empathy map",
+    "code": "EMP",
+    "order": 1,
+    "plugs_into": [
+     "fr",
+     "fe"
+    ],
+    "when": "Before FFWA: record what you can see and hear about them; each part carries into a quadrant here.",
+    "url": null,
+    "status": "live",
+    "role": "warmup",
+    "project": "P26-052"
+   },
+   {
+    "name": "SCARF",
+    "code": "TBC",
+    "order": 2,
+    "plugs_into": [
+     "fe",
+     "as"
+    ],
+    "when": "Inside Fears and Aspirations.",
+    "url": null,
+    "status": "planned"
+   },
+   {
+    "name": "Jobs to be done",
+    "code": "TBC",
+    "order": 3,
+    "plugs_into": [
+     "wa"
+    ],
+    "editions": [
+     "E3"
+    ],
+    "when": "Inside Wants, for customers.",
+    "url": null,
+    "status": "planned"
+   },
+   {
+    "name": "ADKAR",
+    "code": "TBC",
+    "order": 4,
+    "plugs_into": [
+     "after"
+    ],
+    "when": "After FFWA: what to do next in a change.",
+    "url": null,
+    "status": "planned"
+   }
+  ],
+  "next_step": {
+   "status": "confirmed",
+   "heading": "Your next step",
+   "body": "Pick one person or team you are leading through a change. Make your best guess on the map, then have the conversation this week and mark what you hear."
+  },
+  "cta": {
+   "source": "gps-ai-contact-and-cta-standards Reference 03, General / First contact",
+   "utm_campaign": "ffwa-toolkit"
+  },
+  "lead_magnet": {
+   "email_gate": "pdf_only",
+   "decided": "Andrew, 21 Nov 2026: the page and Copy stay free; the PDF download asks for name and email. The gate is built by gps-ai-lead-magnet-builder and netlify-diagnostic-app-builder when a page goes live."
+  }
+ },
+ "industries": [
+  [
+   "ps",
+   "Professional services"
+  ],
+  [
+   "mt",
+   "Manufacturing and trades"
+  ],
+  [
+   "hc",
+   "Health and community care"
+  ],
+  [
+   "rh",
+   "Retail and hospitality"
+  ],
+  [
+   "ge",
+   "Government and education"
+  ]
+ ],
+ "common": {
+  "depth": {
+   "fr": "Said out loud",
+   "wa": "Said if you ask",
+   "as": "Rarely put into words",
+   "fe": "Almost never said"
+  },
+  "letters": {
+   "fr": "F",
+   "wa": "W",
+   "fe": "F",
+   "as": "A"
+  },
+  "names": {
+   "fr": "Frustrations",
+   "wa": "Wants",
+   "fe": "Fears",
+   "as": "Aspirations"
+  },
+  "cols": [
+   [
+    "Pain",
+    "Move away from"
+   ],
+   [
+    "Gain",
+    "Move towards"
+   ]
+  ],
+  "rows": [
+   [
+    "Now",
+    "Short term"
+   ],
+   [
+    "Later",
+    "Long term"
+   ]
+  ],
+  "arrows": {
+   "top": "flip sides",
+   "left": "can harden into",
+   "right": "can grow into",
+   "bottom": "two possible futures"
+  },
+  "slides": {
+   "depth_line": "The deeper it sits, the more trust it takes to hear it.",
+   "status": "confirmed (Andrew, 26 Nov 2026): seven-slide deck wording (hooks, slide titles, Where this fits labels, brand line, speaker notes for the new slides and the revised bridges)",
+   "why_title": "Why it matters",
+   "example_title": "Worked example",
+   "example_stage": "during",
+   "questions_title": "One question to open each quadrant",
+   "questions_more": "The page has two more for each quadrant: one to go deeper, one to check you have understood.",
+   "turn_title": "Your turn",
+   "brand_line": "FFWA is a GPS-AI (Growth & Profit Solutions AI) framework."
+  },
+  "video": {
+   "statement_title": "Walk the grid in order, then check in",
+   "footer": "GPS-AI  |  gps-ai.com.au",
+   "open_title": "FFWA",
+   "open_sub": "Frustrations, Fears, Wants, Aspirations"
+  },
+  "warmup": {
+   "lead": "Not sure what you really know about them yet?",
+   "text": "Start with the empathy map: it records what you can see and hear, then carries your notes across into a fresh FFWA page.",
+   "link": "Open the empathy map"
+  },
+  "fit_heading": "Where this fits",
+  "fit_status": {
+   "here": "You are here",
+   "before": "Warm-up first",
+   "coming": "Coming soon"
+  },
+  "fit_inside": "Inside FFWA",
+  "worksheet": {
+   "status": "confirmed (Andrew, 26 Nov 2026): worksheet layout and paper wording, people editions",
+   "header_left": "GPS-AI - FFWA worksheet",
+   "label": "Printable worksheet",
+   "what_heading": "What it is",
+   "why_heading": "Why it matters",
+   "when_heading": "When to use it",
+   "how_heading": "How to use it",
+   "how_title": "Getting inside their head, in five steps",
+   "how_intro": "FFWA works best as a short habit you repeat, not a one-off exercise. Use it with one person or a whole team, before, during and after the change.",
+   "questions_heading": "Questions to ask, quadrant by quadrant",
+   "questions_intro": "Walk it in order: Frustrations, Fears, Wants, Aspirations. Open with the first question, go one layer deeper with the second, and use the third to check you have understood. Then respond at the same depth.",
+   "q_labels": {
+    "open": "1. Open",
+    "deeper": "2. Go deeper",
+    "check": "3. Check",
+    "respond": "Respond at the same depth",
+    "fit": "Fits:",
+    "miss": "Avoid:"
+   },
+   "map_heading": "Plan a conversation: your FFWA map",
+   "map_intro": "Use this to get inside the head of one person, or one team, you're leading through the change. Fill it in by hand before you talk, add to it as you listen, and keep it with your notes.",
+   "map_steps": [
+    [
+     "Before you talk",
+     "Write your best guess for each quadrant and circle A. Circle H or O only if they said it or you saw it."
+    ],
+    [
+     "During the conversation",
+     "Walk it in order: Frustrations, Fears, Wants, Aspirations. Use the Open, Go deeper and Check questions in this worksheet. When you learn something, change A to H or O."
+    ],
+    [
+     "Afterwards",
+     "Decide which future is compounding and choose your next question. Keep this sheet with your notes and come back to it at the next milestone."
+    ]
+   ],
+   "key": [
+    [
+     "A",
+     "Assumed",
+     "your guess"
+    ],
+    [
+     "H",
+     "Heard",
+     "they told you"
+    ],
+    [
+     "O",
+     "Observed",
+     "you saw it in what they did"
+    ]
+   ],
+   "key_label": "Key:",
+   "who_label": "Who it's about (a role label, not a name)",
+   "change_label": "The change",
+   "stage_label": "Stage of the change (circle one)",
+   "future_label": "Which future is compounding? (circle one)",
+   "future_options": [
+    "The fears",
+    "The aspirations",
+    "Too early to tell"
+   ],
+   "why_label": "Why you think so",
+   "next_label": "My next question",
+   "count_label": "Count your lines",
+   "count_help": "Mostly Assumed: listen more before you act. A mix: keep asking, especially about the Assumed lines. Mostly Heard or Observed: you're ready to respond at the right depth.",
+   "credit_heading": "Where FFWA comes from"
+  }
+ },
+ "editions": [
+  {
+   "key": "E1",
+   "slug": "AI-Change",
+   "label": "Leading people through AI change",
+   "title": "Frustrations are loud. Fears are quiet.",
+   "page_title": "FFWA for leading people through AI change",
+   "lede": "When AI arrives in a team, most of what people feel sits below the waterline. FFWA (Frustrations, Fears, Wants, Aspirations) helps you hear all of it, ask the right next question and respond at the right depth. It's a question generator, not a diagnostic label.",
+   "grid_title": "Fix frustrations before they harden into fears",
+   "desc": {
+    "fr": "The friction people complain about",
+    "wa": "What they'd ask for now",
+    "fe": "The worry they rarely say",
+    "as": "The better future they hope for"
+   },
+   "q": {
+    "fr": {
+     "hear": [
+      "\"Another tool, another login.\"",
+      "\"It doesn't connect to our other systems.\"",
+      "\"Fixing its draft takes longer than doing it myself.\""
+     ],
+     "see": [
+      "Complaints in meetings and in the kitchen",
+      "Workarounds, or quietly going back to the old way"
+     ],
+     "ask": "\"What's making this harder than it needs to be?\"",
+     "fit": "Fix what you can, quickly, and tell them what you fixed.",
+     "miss": "A pep talk about the future when the problem is a broken step.",
+     "open": "\"How's the new tool going for you?\"",
+     "deeper": "\"What's making it harder than it needs to be?\"",
+     "check": "\"So the biggest snag is [their words]. Have I got that right?\"",
+     "listen": [
+      "Complaints about time, steps and systems",
+      "Comparisons with the old way"
+     ],
+     "ifsay": [
+      "\"It's fine.\"",
+      "\"What's the most annoying part, even if it's small?\""
+     ]
+    },
+    "wa": {
+     "hear": [
+      "\"Just tell me what we're allowed to use it for.\"",
+      "\"I need time to practise, not another webinar.\"",
+      "\"Show me how you'd do it.\""
+     ],
+     "see": [
+      "Questions after the meeting, not in it",
+      "People copying whoever seems to know"
+     ],
+     "ask": "\"What would need to be true for this to feel useful and safe?\"",
+     "fit": "Provide it: clear rules, time to practise, someone to show them.",
+     "miss": "Assuming silence means they have what they need.",
+     "open": "\"What would make this easier for you?\"",
+     "deeper": "\"What would need to be true for this to feel useful and safe?\"",
+     "check": "\"So you'd want [this] and [that]. Is that it?\"",
+     "listen": [
+      "Requests for rules, time and examples",
+      "Questions asked after the meeting, not in it"
+     ],
+     "ifsay": [
+      "\"I don't know.\"",
+      "\"Think about your worst day with it. What would have helped?\""
+     ]
+    },
+    "fe": {
+     "hear": [
+      "Silence, a cynical joke, or a long list of reasons it won't work.",
+      "Underneath: \"Will this replace me?\"",
+      "\"What if it gets something wrong and it's my name on it?\""
+     ],
+     "see": [
+      "Endless edge cases, or quiet use of tools nobody approved",
+      "Uncritical enthusiasm that hides not knowing how to check"
+     ],
+     "ask": "\"What are you most concerned we could get wrong?\"",
+     "fit": "Make it safe to say. Build competence privately, and point to where met wants lead.",
+     "miss": "Sending a training link. It confirms they're behind.",
+     "open": "\"How are you feeling about where this is heading?\"",
+     "deeper": "\"What are you most concerned we could get wrong?\"",
+     "check": "\"It sounds like part of you is wondering where you fit. Is that fair?\"",
+     "listen": [
+      "Jokes about being replaced",
+      "Silence, or a long list of reasons it won't work"
+     ],
+     "ifsay": [
+      "\"I'm not worried.\"",
+      "\"If you were a little worried, what would it be about?\""
+     ]
+    },
+    "as": {
+     "hear": [
+      "\"I'd love more time for the work that matters.\"",
+      "\"I want to be good at this.\"",
+      "\"I'd like to be the one others come to.\""
+     ],
+     "see": [
+      "Energy when the work gets interesting",
+      "Volunteering to try things first"
+     ],
+     "ask": "\"If this freed up time each week, what would you most want to spend it on?\"",
+     "fit": "Give it a path: a stretch task, a visible next step, a chance to teach others.",
+     "miss": "Only ever talking about risk and rules.",
+     "open": "\"What part of your work do you enjoy most?\"",
+     "deeper": "\"If this freed up time each week, what would you most want to spend it on?\"",
+     "check": "\"So if this works, you'd get to [their words]. That matters to you?\"",
+     "listen": [
+      "Energy when they talk about certain work",
+      "Hopes that start with \"one day\""
+     ],
+     "ifsay": [
+      "\"Just to get through the week.\"",
+      "\"And if the weeks got easier, what then?\""
+     ]
+    }
+   },
+   "ind": {
+    "ps": {
+     "fr": "\"It summarised the file but missed the one clause that mattered.\"",
+     "wa": "\"Tell me which client work it's allowed near.\"",
+     "fe": "\"If it does my first drafts, what am I for?\"",
+     "as": "\"More time advising, less time formatting.\""
+    },
+    "mt": {
+     "fr": "\"The AI scheduler doesn't know the old press needs a warm-up.\"",
+     "wa": "\"Let us test it on one line before it runs the floor.\"",
+     "fe": "\"Is this how they replace the leading hands?\"",
+     "as": "\"I'd rather solve problems than chase paperwork.\""
+    },
+    "hc": {
+     "fr": "\"Another screen to click through while the client waits.\"",
+     "wa": "\"Show me it won't change what I've charted.\"",
+     "fe": "\"What if it gets a care detail wrong and I signed it?\"",
+     "as": "\"More time with people, less time on notes.\""
+    },
+    "rh": {
+     "fr": "\"The rostering app keeps giving me shifts I can't do.\"",
+     "wa": "\"A quick way to check what the chatbot told a customer.\"",
+     "fe": "\"If a bot answers the customers, do they still need me?\"",
+     "as": "\"I'd like to run my own store one day.\""
+    },
+    "ge": {
+     "fr": "\"Every department has a different rule on what we can use.\"",
+     "wa": "\"One clear policy, and someone to ask.\"",
+     "fe": "\"The students already use it better than I do.\"",
+     "as": "\"Better service for the community, not just faster forms.\""
+    }
+   },
+   "why": [
+    [
+     "AI is 20% technology, 80% psychology",
+     "Most AI rollouts stall on people, not tools. FFWA points you at the 80%."
+    ],
+    [
+     "Quiet fears don't disappear",
+     "They show up as slow take-up, workarounds and people using tools nobody approved."
+    ],
+    [
+     "Two possible futures",
+     "Frustrations left alone can harden into fears. Wants that keep being met can grow into aspirations. Leaders decide which one compounds."
+    ]
+   ],
+   "when": [
+    [
+     "After a new AI tool lands",
+     "In the first one-to-ones, before habits set."
+    ],
+    [
+     "When take-up is slow or patchy",
+     "Silence is data, not agreement."
+    ],
+    [
+     "Planning AI training",
+     "Design for the Wants and Fears, not just the features."
+    ],
+    [
+     "Setting team rules for AI",
+     "Clear rules answer the most common Want."
+    ],
+    [
+     "Bringing on new starters",
+     "New people bring new fears, often about keeping up."
+    ]
+   ],
+   "moves": [
+    [
+     "Listen",
+     "Note what you see and hear. Tag each one Observed, Heard or Assumed."
+    ],
+    [
+     "Place it as a guess",
+     "A hypothesis about the next question to ask, never a label for the person."
+    ],
+    [
+     "Ask one layer down",
+     "Use the question for the quadrant beneath the one you can hear."
+    ],
+    [
+     "Follow the arrows",
+     "Behind a Frustration, a Want. Left alone, a Frustration can harden into a Fear; met, a Want can grow into an Aspiration."
+    ],
+    [
+     "Respond at the same depth",
+     "Fix a Frustration, provide a Want, make a Fear safe to say, give an Aspiration a path."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Labelling people",
+     "\"She's a Fear person\" ends the conversation. Use FFWA to choose a question."
+    ],
+    [
+     "Fixing only what's loud",
+     "You fix the login problem and miss the person afraid of being left behind."
+    ],
+    [
+     "Answering a Fear with a fix",
+     "A training link to someone who feels behind confirms they're behind."
+    ],
+    [
+     "Talking only about risk",
+     "If every conversation is rules and risk, people hear \"AI is a problem to be managed\"."
+    ],
+    [
+     "Asking once and stopping",
+     "The first answer is usually a Frustration. Ask one more question."
+    ]
+   ],
+   "sort": {
+    "comment": "Not sure about this AI thing.",
+    "items": [
+     [
+      "\"I want to spend more time on the work I'm good at.\"",
+      "as",
+      "An Aspiration: the better future they hope for."
+     ],
+     [
+      "\"The tool changes every week.\"",
+      "fr",
+      "A Frustration: friction they'll say out loud."
+     ],
+     [
+      "\"I may look slow beside the younger ones.\"",
+      "fe",
+      "A Fear: about competence, and almost never said."
+     ],
+     [
+      "\"I want clear rules and time to practise.\"",
+      "wa",
+      "A Want: practical, and said if you ask."
+     ]
+    ]
+   },
+   "background": "FFWA (Frustrations, Fears, Wants, Aspirations) is a GPS-AI framework. It sits on two well-known ideas: self-determination theory (Deci and Ryan), which links motivation to feeling competent, having a say and feeling connected; and regulatory focus theory (Higgins), which notes that some people are driven mainly by avoiding loss and others by achieving gains. The arrows describe a common pattern, not a rule: some fears arrive on day one.",
+   "people": {
+    "ps": {
+     "who": "Sam, payroll officer",
+     "change": "AI drafting arrives for payroll queries and client emails",
+     "st": {
+      "before": {
+       "fr": [
+        "\"Another system, right before end of year.\"",
+        "Bad timing on top of a heavy workload"
+       ],
+       "fe": [
+        "A joke: \"Guess I'll be training my replacement.\"",
+        "Will there still be a job for me?"
+       ],
+       "wa": [
+        "\"Can someone show me before it goes live?\"",
+        "Time and help to get ready"
+       ],
+       "as": [
+        "\"Maybe it'll take the boring queries off my plate.\"",
+        "Hope for more interesting work"
+       ]
+      },
+      "during": {
+       "fr": [
+        "\"Fixing its drafts takes longer than writing them.\"",
+        "It isn't saving time yet"
+       ],
+       "fe": [
+        "Says nothing, then makes a joke about robots",
+        "\"Will this replace me?\""
+       ],
+       "wa": [
+        "\"Just show me how you'd do it.\"",
+        "A good example, and someone to check with"
+       ],
+       "as": [
+        "\"I'd love to do more of the analysis side.\"",
+        "Room to grow into higher-value work"
+       ]
+      },
+      "after": {
+       "fr": [
+        "\"It's fine, but the rules keep changing.\"",
+        "Uncertainty about what's allowed"
+       ],
+       "fe": [
+        "Goes quiet when others share AI tips",
+        "Am I falling behind the people who use it well?"
+       ],
+       "wa": [
+        "\"One clear set of rules, and a refresher.\"",
+        "Stability and confidence"
+       ],
+       "as": [
+        "\"Could I train the new starters on it?\"",
+        "To be the go-to person"
+       ]
+      }
+     }
+    },
+    "mt": {
+     "who": "Dave, leading hand",
+     "change": "an AI system takes over production scheduling",
+     "st": {
+      "before": {
+       "fr": [
+        "\"They never ask the floor before buying these things.\"",
+        "Left out of the decision"
+       ],
+       "fe": [
+        "\"So the computer runs the shop now?\"",
+        "Losing his standing and his judgement"
+       ],
+       "wa": [
+        "\"Let us test it on one line first.\"",
+        "A say, and a safe trial"
+       ],
+       "as": [
+        "\"If it sorts the schedule, I can fix the real problems.\"",
+        "More time on what he's good at"
+       ]
+      },
+      "during": {
+       "fr": [
+        "\"It doesn't know the old press needs a warm-up.\"",
+        "The system ignores what he knows"
+       ],
+       "fe": [
+        "A joke: \"Is this how they replace the leading hands?\"",
+        "Will my role still exist?"
+       ],
+       "wa": [
+        "\"Let me override it when I know better.\"",
+        "Control where his experience counts"
+       ],
+       "as": [
+        "\"I'd rather solve problems than chase paperwork.\"",
+        "Problem-solving, not admin"
+       ]
+      },
+      "after": {
+       "fr": [
+        "\"Half the crew still works around it.\"",
+        "Patchy take-up is making his job harder"
+       ],
+       "fe": [
+        "\"If it all goes wrong on my shift, it's on me.\"",
+        "Accountability without control"
+       ],
+       "wa": [
+        "\"Proper training for the whole crew.\"",
+        "Everyone on the same page"
+       ],
+       "as": [
+        "\"I'd like to help set it up at the new site.\"",
+        "Recognition and a bigger role"
+       ]
+      }
+     }
+    },
+    "hc": {
+     "who": "Mel, support worker",
+     "change": "AI note-taking arrives for client visits",
+     "st": {
+      "before": {
+       "fr": [
+        "\"Another app on my phone.\"",
+        "Tech overload"
+       ],
+       "fe": [
+        "\"Will clients be OK with being recorded?\"",
+        "Worry about trust with her clients"
+       ],
+       "wa": [
+        "\"Tell me exactly what it records and where it goes.\"",
+        "Clear privacy rules"
+       ],
+       "as": [
+        "\"If notes are faster, I'll get more time with people.\"",
+        "More time caring"
+       ]
+      },
+      "during": {
+       "fr": [
+        "\"It takes longer to fix the notes than to write them.\"",
+        "It isn't saving time yet"
+       ],
+       "fe": [
+        "\"What if it gets a care detail wrong and I signed it?\"",
+        "Being accountable for its errors"
+       ],
+       "wa": [
+        "\"Show me how to check it properly.\"",
+        "A simple way to verify"
+       ],
+       "as": [
+        "\"More time with people, less time on notes.\"",
+        "The reason she does the job"
+       ]
+      },
+      "after": {
+       "fr": [
+        "\"It crashes wherever the signal's poor.\"",
+        "Practical friction on the road"
+       ],
+       "fe": [
+        "\"Honestly, I just sign them now.\"",
+        "A quiet worry she's become careless"
+       ],
+       "wa": [
+        "\"A quick refresher on what to check.\"",
+        "Confidence she's doing it right"
+       ],
+       "as": [
+        "\"I'd like to mentor new staff on good practice.\"",
+        "Growth into a senior role"
+       ]
+      }
+     }
+    },
+    "rh": {
+     "who": "Jordan, store supervisor",
+     "change": "an AI chatbot starts answering customer questions",
+     "st": {
+      "before": {
+       "fr": [
+        "\"Head office announces it, we deal with the fallout.\"",
+        "Left to handle the impact"
+       ],
+       "fe": [
+        "\"If a bot answers customers, do they still need me?\"",
+        "Job security"
+       ],
+       "wa": [
+        "\"Tell us what it will and won't answer.\"",
+        "Clarity for the team"
+       ],
+       "as": [
+        "\"Maybe I'll have more time to coach the team.\"",
+        "Time to lead"
+       ]
+      },
+      "during": {
+       "fr": [
+        "\"Customers come in angry about what the bot told them.\"",
+        "Cleaning up its mistakes"
+       ],
+       "fe": [
+        "Goes quiet in team huddles",
+        "Feeling his role shrink"
+       ],
+       "wa": [
+        "\"A quick way to check what the bot said.\"",
+        "Tools to fix issues fast"
+       ],
+       "as": [
+        "\"I'd like to run my own store one day.\"",
+        "Career growth"
+       ]
+      },
+      "after": {
+       "fr": [
+        "\"Nobody tells us when the bot changes.\"",
+        "Out of the loop"
+       ],
+       "fe": [
+        "\"Everyone says cuts are coming.\"",
+        "Job security, again"
+       ],
+       "wa": [
+        "\"A direct line to whoever runs the bot.\"",
+        "Influence over what affects his store"
+       ],
+       "as": [
+        "\"Be the store head office asks for feedback.\"",
+        "Recognition and influence"
+       ]
+      }
+     }
+    },
+    "ge": {
+     "who": "Chris, TAFE trainer",
+     "change": "approved AI assistants arrive for students and staff",
+     "st": {
+      "before": {
+       "fr": [
+        "\"Another policy, and none of us were asked.\"",
+        "Not consulted"
+       ],
+       "fe": [
+        "\"The students already use it better than I do.\"",
+        "Losing credibility in class"
+       ],
+       "wa": [
+        "\"Time to practise before semester starts.\"",
+        "Readiness"
+       ],
+       "as": [
+        "\"Could this free me up for one-on-one time with students?\"",
+        "Better teaching"
+       ]
+      },
+      "during": {
+       "fr": [
+        "\"I can't tell which assignments are their own work.\"",
+        "Assessment integrity"
+       ],
+       "fe": [
+        "\"If a student cheats and I miss it, it's my name on the result.\"",
+        "Accountability"
+       ],
+       "wa": [
+        "\"A clear rule on AI in assessments.\"",
+        "Clarity"
+       ],
+       "as": [
+        "\"Better outcomes for my students, not just faster marking.\"",
+        "Purpose"
+       ]
+      },
+      "after": {
+       "fr": [
+        "\"The rules differ between departments.\"",
+        "Inconsistency"
+       ],
+       "fe": [
+        "\"Am I teaching skills that won't exist in five years?\"",
+        "Staying relevant"
+       ],
+       "wa": [
+        "\"Time with industry to see how they really use it.\"",
+        "Staying current"
+       ],
+       "as": [
+        "\"Help redesign the course for how work is changing.\"",
+        "Shaping the future"
+       ]
+      }
+     }
+    }
+   },
+   "stages": [
+    [
+     "before",
+     "About to change",
+     "a few weeks before it starts"
+    ],
+    [
+     "during",
+     "In the middle of it",
+     "the first month"
+    ],
+    [
+     "after",
+     "Living with it",
+     "six months on"
+    ]
+   ],
+   "steps_walk": [
+    [
+     "fr",
+     "Start where they are: the friction they'll say out loud. Take it seriously and fix what you can."
+    ],
+    [
+     "fe",
+     "Left alone, frustrations can harden into fears. Ask gently: it takes trust to hear these."
+    ],
+    [
+     "wa",
+     "Now flip it. Behind each frustration is a want. What would they want instead?"
+    ],
+    [
+     "as",
+     "Where met wants lead, over time. End the conversation here, on what becomes possible."
+    ]
+   ],
+   "guide": [
+    [
+     "Before: make your best guess",
+     "Fill in the map for the person or group, using role labels. Mark every entry Assumed."
+    ],
+    [
+     "Talk: walk it in order",
+     "Frustrations, Fears, Wants, Aspirations. Use the Open, Go deeper and Check questions. Mark what you learn Heard or Observed."
+    ],
+    [
+     "Read the map",
+     "Where does your guess differ from what you heard? Which future is compounding: the fears or the aspirations?"
+    ],
+    [
+     "Respond at the same depth",
+     "Fix a Frustration. Make a Fear safe to say. Provide a Want. Give an Aspiration a path."
+    ],
+    [
+     "Revisit as the change moves",
+     "Maps change. Check again before it's announced, at launch, and about a month later."
+    ]
+   ],
+   "notes": {
+    "iceberg": "TIME\nAbout 3 minutes.\n\nPURPOSE\nThink: what people say is only the tip; the deeper it sits, the more trust it takes to hear it. Feel: curious about the quiet layers. Do: notice which layer they usually hear, and which they never hear.\n\nSAY\nHere's a tool for the people side of AI. It's called FFWA: Frustrations, Fears, Wants and Aspirations. Think of it as an iceberg.\n\n[click] Above the waterline, Frustrations. Said out loud. \"Another tool, another login.\" \"It doesn't connect to our other systems.\" \"Fixing its draft takes longer than doing it myself.\" They're real, often fixable, and often the only part people will say to your face.\n\n[click] But that's only the tip. Most of the iceberg sits below the waterline. And the deeper it sits, the less you'll hear it.\n\n[click] Just below the surface, Wants. Said if you ask. Clear rules on what it's for. Time to practise. Someone to show them.\n\n[click] Deeper, Aspirations. Rarely put into words. More time for the work that matters. Being good at this. Being the one others come to. If all you ever talk about is risk and rules, people hear \"AI is a problem to be managed\". Aspirations give them a reason to lean in.\n\n[click] And right at the bottom, Fears. Almost never said. \"Will this replace me?\" \"What if it gets something wrong and it's my name on it?\" It comes out as silence, a cynical joke, or a long list of reasons it won't work.\n\nSo the deeper it sits, the more trust it takes to hear it. Frustrations are loud. Fears are quiet. If you only respond to what's above the waterline, you'll fix the login problem and miss the person who's frightened of being left behind.\n\nSHOW AND CLICK\nOpens on the title \"Frustrations are loud. Fears are quiet.\" and the tip of the iceberg only. Click 1: Frustrations, \"Said out loud\". Click 2: the water, the waterline and the rest of the iceberg. Click 3: Wants, \"Said if you ask\". Click 4: Aspirations, \"Rarely put into words\". Click 5: Fears, \"Almost never said\", and the line \"The deeper it sits, the more trust it takes to hear it.\"\n\nLAND IT\n\"Frustrations are loud. Fears are quiet.\"\n\nASK THE ROOM\n\"Which of the four do you hear most in your team, and which least?\" Expect: Frustrations most, almost always; Fears least, or only as hesitation and jokes.\n\nBRIDGE\n\"Now let's lay the same four out as a grid, and see how they connect.\"\n\nSOURCE\nGPS-AI framework (FFWA: Frustrations, Fears, Wants, Aspirations; the iceberg in depth order).",
+    "grid": "TIME\nAbout 2 minutes.\n\nPURPOSE\nThink: FFWA has two axes and two possible futures. Feel: that they can influence which future compounds. Do: use FFWA to choose the next question, not to label people.\n\nSAY\nHere are the same four as a grid. Across the top is what moves people: on the left, pain, what they want to move away from; on the right, gain, what they want to move towards. Down the side is time: the top row is now, the short term; the bottom row is later, the long term.\n\n[click] Read it down. Frustrations left alone can harden into Fears. \"This tool keeps getting things wrong\" becomes \"I'll be the one who gets caught out.\" And Wants that keep being met can grow into Aspirations. Time to practise today becomes \"I could be the person others come to for this.\"\n\n[click] Now the top row. Frustrations and Wants are flip sides. Behind most frustrations is a want. Reverse it and you'll usually find it.\n\n[click] And the bottom row: two possible futures. They're not mirror images. Fears are where unaddressed frustrations lead. Aspirations are where met wants lead, and they're usually bigger than \"the fear didn't happen\". As a leader, you decide which future compounds. Fix frustrations early, and keep meeting the wants.\n\nThen respond at the same depth. Fix a Frustration. Provide a Want. Make a Fear safe to say. Give an Aspiration a path. Responding to a Fear with a Frustration-level fix builds no trust at all. Sending a training link to someone who's afraid of falling behind confirms they're behind.\n\nFFWA is a question generator, not a diagnostic label. \"What's making this harder than it needs to be?\" opens a Frustration. \"What would need to be true for this to feel useful and safe?\" opens a Want. \"What are you most concerned we could get wrong?\" opens a Fear. \"If this freed up time each week, what would you most want to spend it on?\" opens an Aspiration.\n\nSHOW AND CLICK\nOpens on the title \"Fix frustrations before they harden into fears\" and the grid: Frustrations top left, Wants top right, Fears bottom left, Aspirations bottom right; columns \"Pain: move away from\" and \"Gain: move towards\"; rows \"Now: short term\" and \"Later: long term\". Click 1: the arrows down each column, \"can harden into\" and \"can grow into\". Click 2: \"flip sides\" across the top row. Click 3: \"two possible futures\" across the bottom row.\n\nLAND IT\n\"Fix frustrations before they harden into fears.\"\n\nIF ASKED\n\"Do frustrations always turn into fears?\" \"No. Some fears arrive on day one. That's why the arrow says can. But a frustration nobody deals with is one of the most common ways in.\"\n\"Isn't this a bit soft?\" \"It's a five-minute habit, not a programme. Fears nobody names don't disappear. They show up as slow take-up, workarounds and quiet exits.\"\n\"Where does it come from?\" \"It's a GPS-AI tool that sits on well-known ideas: self-determination theory, which links motivation to feeling competent, having a say and feeling connected; and the finding that some people are driven mainly by avoiding loss, others by gains.\"\n\nBRIDGE\n\"Let's see it with one real person.\"\n\nSOURCE\nGPS-AI framework (FFWA grid: pain and gain; now and later; flip sides, compounding, two possible futures). Background: self-determination theory (Deci and Ryan); regulatory focus theory (Higgins).",
+    "title": "TIME\nAbout 1 minute.\n\nPURPOSE\nThink: AI changes stall on people, not tools. Feel: curious. Do: get ready to look below the surface.\n\nSAY\nMost AI rollouts stall on people, not tools. So today we start with the people side, and a simple tool for it: FFWA. Frustrations, Fears, Wants and Aspirations. It helps you hear what people really feel about the change, ask the right next question and respond at the right depth.\n\nSHOW AND CLICK\nNo clicks. The four parts sit in the order you'll use them: 1 Frustrations, 2 Fears, 3 Wants, 4 Aspirations.\n\nLAND IT\nIt's a question generator, not a diagnostic label.\n\nBRIDGE\n\"Why does it matter?\"",
+    "why": "TIME\nAbout 2 minutes.\n\nPURPOSE\nThink: the people side decides whether this works. Feel: a little uneasy about what goes unsaid. Do: commit to listening below the surface.\n\nSAY\n[click] AI is 20% technology, 80% psychology. Most AI rollouts stall on people, not tools. FFWA points you at the 80%.\n\n[click] Quiet fears don't disappear. They show up as slow take-up, workarounds and people using tools nobody approved.\n\n[click] Two possible futures. Frustrations left alone can harden into fears. Wants that keep being met can grow into aspirations. Leaders decide which one compounds.\n\nASK THE ROOM\nWhere have you seen a quiet fear show up as slow take-up?\n\nBRIDGE\n\"So what sits under the surface?\"",
+    "example": "TIME\nAbout 3 minutes.\n\nPURPOSE\nThink: I can see how a real one reads. Feel: this is familiar. Do: think of my own Sam.\n\nSAY\nLet's see it with one person. Sam is a payroll officer. AI drafting arrives for payroll queries and client emails, and we're in the first month.\n\n[click] Frustrations. \"Fixing its drafts takes longer than writing them.\" Underneath: it isn't saving time yet.\n\n[click] Fears. Says nothing, then makes a joke about robots. Underneath: \"Will this replace me?\"\n\n[click] Wants. \"Just show me how you'd do it.\" Underneath: a good example, and someone to check with.\n\n[click] Aspirations. \"I'd love to do more of the analysis side.\" Underneath: room to grow into higher-value work.\n\nLAND IT\nFix the frustration, answer the fear honestly, meet the want, and talk about the aspiration. That's the conversation.\n\nASK THE ROOM\n\"Who is your Sam?\"\n\nBRIDGE\n\"So how do you open each quadrant?\"",
+    "questions": "TIME\nAbout 2 minutes.\n\nPURPOSE\nThink: one good question per quadrant is enough to start. Feel: equipped. Do: pick my opening question.\n\nSAY\nOne question opens each quadrant, in the same order.\n\n[click] 1. Frustrations: ask \"How's the new tool going for you?\"\n\n[click] 2. Fears: ask \"How are you feeling about where this is heading?\"\n\n[click] 3. Wants: ask \"What would make this easier for you?\"\n\n[click] 4. Aspirations: ask \"What part of your work do you enjoy most?\"\n\nLAND IT\nThe page has two more for each quadrant: one to go deeper, one to check you have understood. Ask, then listen more than you talk.\n\nBRIDGE\n\"So where does FFWA fit?\"",
+    "fit": "TIME\nAbout 5 minutes, most of it the practice task.\n\nPURPOSE\nThink: I know where this sits and what comes next. Feel: ready to try it. Do: pick one person now.\n\nSAY\n[click] FFWA sits in the middle. The empathy map is the warm-up: what you can see and hear about them. FFWA works out what it means for them and what to say. ADKAR, coming soon, is what to do next so the change sticks. Inside FFWA, SCARF is coming soon.\n\n[click] Your turn. Pick one person or team you are leading through a change. Make your best guess on the map, then have the conversation this week and mark what you hear.\n\nLAND IT\nFrustrations are loud. Fears are quiet. Listen for both.\n\nBRIDGE\n\"Let's hear one or two.\""
+   },
+   "cta": {
+    "heading": "Leading a team through AI change?",
+    "body": "A 30-minute GPS-AI discovery conversation is free and specific to your organisation. We look at where your people are, what is holding them back, and the first steps that bring them with you."
+   },
+   "hook": "Most AI rollouts stall on people, not tools.",
+   "fit": {
+    "path": [
+     {
+      "name": "Empathy map",
+      "role": "What you can see and hear about them",
+      "status": "before"
+     },
+     {
+      "name": "FFWA",
+      "role": "What it means for them, and what to say",
+      "status": "here",
+      "lens": "FFWA"
+     },
+     {
+      "name": "ADKAR",
+      "role": "What to do next so the change sticks",
+      "status": "coming"
+     }
+    ],
+    "inside": [
+     {
+      "name": "SCARF",
+      "role": "the social threats and rewards behind Fears and Aspirations",
+      "status": "coming"
+     }
+    ],
+    "credit": "SCARF: David Rock (2008). ADKAR is a registered trademark of Prosci, Inc.; GPS-AI is not affiliated with Prosci."
+   }
+  },
+  {
+   "key": "E2",
+   "slug": "Workplace-Change",
+   "label": "Leading people through workplace change",
+   "title": "Frustrations are loud. Fears are quiet.",
+   "page_title": "FFWA for leading people through workplace change",
+   "lede": "A restructure, a new system, a merger, a new way of working: every change lands on people first. FFWA (Frustrations, Fears, Wants, Aspirations) helps you hear what's really going on, ask the right next question and respond at the right depth. It's a question generator, not a diagnostic label.",
+   "grid_title": "Fix frustrations before they harden into fears",
+   "desc": {
+    "fr": "The friction people complain about",
+    "wa": "What they'd ask for now",
+    "fe": "The worry they rarely say",
+    "as": "The better future they hope for"
+   },
+   "q": {
+    "fr": {
+     "hear": [
+      "\"Nobody told us why.\"",
+      "\"The new system takes twice as long.\"",
+      "\"We've done this before and it didn't stick.\""
+     ],
+     "see": [
+      "Complaints, rumours and corridor conversations",
+      "Old processes running quietly alongside the new ones"
+     ],
+     "ask": "\"What's getting in the way right now?\"",
+     "fit": "Fix what you can, explain what you can't, and say when.",
+     "miss": "Telling people to stay positive.",
+     "open": "\"How's the change landing for you so far?\"",
+     "deeper": "\"What's getting in the way right now?\"",
+     "check": "\"So the biggest snag is [their words]. Have I got that right?\"",
+     "listen": [
+      "Complaints about timing, communication and systems",
+      "\"Here we go again\""
+     ],
+     "ifsay": [
+      "\"It's fine.\"",
+      "\"What's one thing that would make this week easier?\""
+     ]
+    },
+    "wa": {
+     "hear": [
+      "\"Tell us what's actually changing, and when.\"",
+      "\"Let us have a say in how it works.\"",
+      "\"Give us time to learn before we're measured on it.\""
+     ],
+     "see": [
+      "Requests for detail, dates and who decides",
+      "Offers to help that nobody takes up"
+     ],
+     "ask": "\"What would help you feel ready for this?\"",
+     "fit": "Give clarity, a real voice and time.",
+     "miss": "Consulting after the decisions are made.",
+     "open": "\"What would help you feel ready for this?\"",
+     "deeper": "\"If you could shape one part of how this happens, what would it be?\"",
+     "check": "\"So you'd want [this] and [that]. Is that it?\"",
+     "listen": [
+      "Requests for dates, detail and a say",
+      "Offers to help that nobody takes up"
+     ],
+     "ifsay": [
+      "\"Just get it over with.\"",
+      "\"What would 'over with' look like for you?\""
+     ]
+    },
+    "fe": {
+     "hear": [
+      "Silence, sarcasm, or sudden over-agreement.",
+      "Underneath: \"Will my job survive this?\"",
+      "\"Will I look incompetent while I learn the new way?\""
+     ],
+     "see": [
+      "Sick days rising, good people quietly applying elsewhere",
+      "Doing exactly what's asked and nothing more"
+     ],
+     "ask": "\"What worries you most about how this lands for you?\"",
+     "fit": "Be honest about what you know and don't, early and often. Then show where met wants lead.",
+     "miss": "Reassuring them with promises you can't keep.",
+     "open": "\"How are you feeling about where this is heading?\"",
+     "deeper": "\"What worries you most about how this lands for you?\"",
+     "check": "\"It sounds like you're wondering what this means for you. Is that fair?\"",
+     "listen": [
+      "Sarcasm, over-agreement or withdrawal",
+      "Rising sick days, or quiet job hunting"
+     ],
+     "ifsay": [
+      "\"I'm fine with it.\"",
+      "\"Most people have at least one worry. What would yours be?\""
+     ]
+    },
+    "as": {
+     "hear": [
+      "\"I'd like a bigger role when the dust settles.\"",
+      "\"Work that uses what I actually know.\"",
+      "\"A team I'm proud to be part of.\""
+     ],
+     "see": [
+      "Energy when they're asked to shape the new way",
+      "Stepping up to lead parts of the change"
+     ],
+     "ask": "\"What would you like this change to make possible for you?\"",
+     "fit": "Show where they fit in the new picture, and a path to grow into it.",
+     "miss": "Only ever selling the business case.",
+     "open": "\"What would you like to be doing a year from now?\"",
+     "deeper": "\"What would you like this change to make possible for you?\"",
+     "check": "\"So if this works out, you'd get to [their words]. That matters to you?\"",
+     "listen": [
+      "Interest in new roles or skills",
+      "Energy when asked to help shape things"
+     ],
+     "ifsay": [
+      "\"Just to keep my job.\"",
+      "\"And beyond that, what would make it worth it?\""
+     ]
+    }
+   },
+   "ind": {
+    "ps": {
+     "fr": "\"The new practice system lost my time entries.\"",
+     "wa": "\"Tell me who my manager is after the merger.\"",
+     "fe": "\"Will my clients stay with me in the merged firm?\"",
+     "as": "\"A clear path to partner in the new structure.\""
+    },
+    "mt": {
+     "fr": "\"The new shift pattern clashes with school pick-up.\"",
+     "wa": "\"Let the floor test the new layout first.\"",
+     "fe": "\"Is the new site the start of closing this one?\"",
+     "as": "\"Lead a crew in the new plant.\""
+    },
+    "hc": {
+     "fr": "\"With the new roster I never see the same clients.\"",
+     "wa": "\"Ask the people on shift before changing the model.\"",
+     "fe": "\"If the funding model changes, will my role still exist?\"",
+     "as": "\"Specialise in the area I care about most.\""
+    },
+    "rh": {
+     "fr": "\"The new till freezes in the lunch rush.\"",
+     "wa": "\"Train us before peak season, not during it.\"",
+     "fe": "\"Head office is closing stores. Is ours next?\"",
+     "as": "\"Move into store management.\""
+    },
+    "ge": {
+     "fr": "\"Another restructure, another new acronym.\"",
+     "wa": "\"Keep the team together through the change.\"",
+     "fe": "\"I've seen restructures. People like me don't survive them.\"",
+     "as": "\"Help shape how the new service works.\""
+    }
+   },
+   "why": [
+    [
+     "Change lands on people first",
+     "Plans fail in the gap between the announcement and how people feel about it."
+    ],
+    [
+     "Quiet fears drive the quiet exits",
+     "The people you most need to keep are often the first to leave, without ever saying why."
+    ],
+    [
+     "Two possible futures",
+     "Frustrations left alone can harden into fears. Wants that keep being met can grow into aspirations. Leaders decide which one compounds."
+    ]
+   ],
+   "when": [
+    [
+     "Before you announce a change",
+     "Map the likely FFWA so your message answers it."
+    ],
+    [
+     "In one-to-ones during the change",
+     "The first conversation surfaces Frustrations; the third surfaces Fears."
+    ],
+    [
+     "When resistance shows up",
+     "Ask what the behaviour is telling you before you push harder."
+    ],
+    [
+     "Planning your communications",
+     "Answer the Wants with dates, detail and a voice."
+    ],
+    [
+     "After the change",
+     "Check which future is compounding, and adjust."
+    ]
+   ],
+   "moves": [
+    [
+     "Listen",
+     "Note what you see and hear. Tag each one Observed, Heard or Assumed."
+    ],
+    [
+     "Place it as a guess",
+     "A hypothesis about the next question to ask, never a label for the person."
+    ],
+    [
+     "Ask one layer down",
+     "Use the question for the quadrant beneath the one you can hear."
+    ],
+    [
+     "Follow the arrows",
+     "Behind a Frustration, a Want. Left alone, a Frustration can harden into a Fear; met, a Want can grow into an Aspiration."
+    ],
+    [
+     "Respond at the same depth",
+     "Fix a Frustration, provide a Want, make a Fear safe to say, give an Aspiration a path."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Consulting after deciding",
+     "People can tell, and it turns Wants into Frustrations."
+    ],
+    [
+     "Promises you can't keep",
+     "False reassurance feeds the Fear when it's found out."
+    ],
+    [
+     "Treating silence as agreement",
+     "Silence is often the loudest Fear."
+    ],
+    [
+     "Calling it an attitude problem",
+     "Resistance is information about confidence, clarity, trust or control."
+    ],
+    [
+     "Only selling the business case",
+     "The case is about the organisation. People need to see themselves in it."
+    ]
+   ],
+   "sort": {
+    "comment": "Here we go again.",
+    "items": [
+     [
+      "\"I'd like a bigger role when the dust settles.\"",
+      "as",
+      "An Aspiration: the better future they hope for."
+     ],
+     [
+      "\"Nobody's told us why we're doing this.\"",
+      "fr",
+      "A Frustration: friction they'll say out loud."
+     ],
+     [
+      "\"Last time, people like me were the first to go.\"",
+      "fe",
+      "A Fear: about security, and almost never said."
+     ],
+     [
+      "\"Just give us a date and a plan.\"",
+      "wa",
+      "A Want: practical, and said if you ask."
+     ]
+    ]
+   },
+   "background": "FFWA (Frustrations, Fears, Wants, Aspirations) is a GPS-AI framework. It sits on two well-known ideas: self-determination theory (Deci and Ryan), which links motivation to feeling competent, having a say and feeling connected; and regulatory focus theory (Higgins), which notes that some people are driven mainly by avoiding loss and others by achieving gains. The arrows describe a common pattern, not a rule: some fears arrive on day one.",
+   "people": {
+    "ps": {
+     "who": "Aisha, client manager",
+     "change": "her firm merges with another firm",
+     "st": {
+      "before": {
+       "fr": [
+        "\"We heard about the merger in the press.\"",
+        "Not told first"
+       ],
+       "fe": [
+        "\"Will my clients stay with me?\"",
+        "Losing her client base and standing"
+       ],
+       "wa": [
+        "\"Tell me who my manager will be.\"",
+        "Clarity on the structure"
+       ],
+       "as": [
+        "\"A bigger firm could mean bigger clients.\"",
+        "Career growth"
+       ]
+      },
+      "during": {
+       "fr": [
+        "\"The new practice system lost my time entries.\"",
+        "Systems friction"
+       ],
+       "fe": [
+        "Over-agrees with everything in meetings",
+        "Worried about being seen as a problem"
+       ],
+       "wa": [
+        "\"Keep my team together through this.\"",
+        "Stability"
+       ],
+       "as": [
+        "\"A clear path to partner in the new structure.\"",
+        "Progression"
+       ]
+      },
+      "after": {
+       "fr": [
+        "\"There are still two ways of doing everything.\"",
+        "Unfinished integration"
+       ],
+       "fe": [
+        "\"The other firm's people get the good clients.\"",
+        "Fairness and status"
+       ],
+       "wa": [
+        "\"One way of working, agreed by both sides.\"",
+        "Settled processes"
+       ],
+       "as": [
+        "\"Lead the combined advisory team.\"",
+        "A bigger role"
+       ]
+      }
+     }
+    },
+    "mt": {
+     "who": "Tony, machine operator",
+     "change": "the plant moves to a new layout and shift pattern",
+     "st": {
+      "before": {
+       "fr": [
+        "\"Nobody asked the night shift.\"",
+        "Not consulted"
+       ],
+       "fe": [
+        "\"Is the new layout the start of fewer jobs?\"",
+        "Job security"
+       ],
+       "wa": [
+        "\"Let the floor test the new layout first.\"",
+        "A say"
+       ],
+       "as": [
+        "\"Maybe I'll finally get on the new machines.\"",
+        "New skills"
+       ]
+      },
+      "during": {
+       "fr": [
+        "\"The new shifts clash with school pick-up.\"",
+        "Family impact"
+       ],
+       "fe": [
+        "Sick days creeping up",
+        "Stress he won't name"
+       ],
+       "wa": [
+        "\"Let us swap shifts without a fight.\"",
+        "Flexibility"
+       ],
+       "as": [
+        "\"Train me up as a setter on the new line.\"",
+        "Progression"
+       ]
+      },
+      "after": {
+       "fr": [
+        "\"The new layout still has bottlenecks.\"",
+        "Unresolved problems"
+       ],
+       "fe": [
+        "\"If the plant moves again, I'm too old to start over.\"",
+        "Long-term security"
+       ],
+       "wa": [
+        "\"Fix the bottlenecks we told them about.\"",
+        "Being listened to"
+       ],
+       "as": [
+        "\"Let me teach the new starters the line.\"",
+        "Respect for experience"
+       ]
+      }
+     }
+    },
+    "hc": {
+     "who": "Grace, care coordinator",
+     "change": "a new rostering and funding model",
+     "st": {
+      "before": {
+       "fr": [
+        "\"Another model change, the third in five years.\"",
+        "Change fatigue"
+       ],
+       "fe": [
+        "\"If the funding model changes, will my role still exist?\"",
+        "Job security"
+       ],
+       "wa": [
+        "\"Ask the people on shift before changing the model.\"",
+        "A voice"
+       ],
+       "as": [
+        "\"Could this give me time to build proper care plans?\"",
+        "Quality care"
+       ]
+      },
+      "during": {
+       "fr": [
+        "\"With the new roster I never see the same clients.\"",
+        "Lost continuity"
+       ],
+       "fe": [
+        "Quietly asks about roles elsewhere",
+        "Thinking about leaving"
+       ],
+       "wa": [
+        "\"Keep familiar staff with familiar clients.\"",
+        "Continuity"
+       ],
+       "as": [
+        "\"I'd like to specialise in dementia care.\"",
+        "Specialisation"
+       ]
+      },
+      "after": {
+       "fr": [
+        "\"The paperwork has doubled.\"",
+        "Admin load"
+       ],
+       "fe": [
+        "\"Burnout is spreading, and I'm next.\"",
+        "Wellbeing"
+       ],
+       "wa": [
+        "\"Admin support, so we can care.\"",
+        "Support"
+       ],
+       "as": [
+        "\"Lead the team that designs the next model.\"",
+        "Influence"
+       ]
+      }
+     }
+    },
+    "rh": {
+     "who": "Liam, assistant manager",
+     "change": "a new till system and a store restructure",
+     "st": {
+      "before": {
+       "fr": [
+        "\"A new till system, right before Christmas.\"",
+        "Bad timing"
+       ],
+       "fe": [
+        "\"Head office is closing stores. Is ours next?\"",
+        "Job security"
+       ],
+       "wa": [
+        "\"Train us before peak season, not during it.\"",
+        "Readiness"
+       ],
+       "as": [
+        "\"The restructure might open a manager role.\"",
+        "Promotion"
+       ]
+      },
+      "during": {
+       "fr": [
+        "\"The new till freezes in the lunch rush.\"",
+        "Broken tools under pressure"
+       ],
+       "fe": [
+        "Snaps at the team, then apologises",
+        "Pressure he can't voice"
+       ],
+       "wa": [
+        "\"A direct line to support when it breaks.\"",
+        "Help, fast"
+       ],
+       "as": [
+        "\"I want to move into store management.\"",
+        "Progression"
+       ]
+      },
+      "after": {
+       "fr": [
+        "\"Fewer staff, same hours to cover.\"",
+        "Workload"
+       ],
+       "fe": [
+        "\"If sales dip, they'll blame the store team.\"",
+        "Blame"
+       ],
+       "wa": [
+        "\"A roster that matches the trade.\"",
+        "A workable roster"
+       ],
+       "as": [
+        "\"Run the store that trials new ideas.\"",
+        "Recognition"
+       ]
+      }
+     }
+    },
+    "ge": {
+     "who": "Ruth, council team leader",
+     "change": "a restructure merges two departments",
+     "st": {
+      "before": {
+       "fr": [
+        "\"Another restructure, another new acronym.\"",
+        "Change fatigue"
+       ],
+       "fe": [
+        "\"I've seen restructures. People like me don't survive them.\"",
+        "Job security"
+       ],
+       "wa": [
+        "\"Keep the team together through the change.\"",
+        "Stability"
+       ],
+       "as": [
+        "\"I'd like to help shape how the new service works.\"",
+        "Influence"
+       ]
+      },
+      "during": {
+       "fr": [
+        "\"No one knows who signs off anything now.\"",
+        "Unclear authority"
+       ],
+       "fe": [
+        "Does exactly what's asked, and nothing more",
+        "Withdrawing to protect herself"
+       ],
+       "wa": [
+        "\"A clear map of who decides what.\"",
+        "Clarity"
+       ],
+       "as": [
+        "\"Build a team that serves the community better.\"",
+        "Purpose"
+       ]
+      },
+      "after": {
+       "fr": [
+        "\"The two old teams still don't talk.\"",
+        "Silos"
+       ],
+       "fe": [
+        "\"My experience doesn't count in the new structure.\"",
+        "Feeling undervalued"
+       ],
+       "wa": [
+        "\"Joint projects that bring the teams together.\"",
+        "Integration"
+       ],
+       "as": [
+        "\"Lead the merged team.\"",
+        "A bigger role"
+       ]
+      }
+     }
+    }
+   },
+   "stages": [
+    [
+     "before",
+     "About to change",
+     "a few weeks before it starts"
+    ],
+    [
+     "during",
+     "In the middle of it",
+     "the first month"
+    ],
+    [
+     "after",
+     "Living with it",
+     "six months on"
+    ]
+   ],
+   "steps_walk": [
+    [
+     "fr",
+     "Start where they are: the friction they'll say out loud. Take it seriously and fix what you can."
+    ],
+    [
+     "fe",
+     "Left alone, frustrations can harden into fears. Ask gently: it takes trust to hear these."
+    ],
+    [
+     "wa",
+     "Now flip it. Behind each frustration is a want. What would they want instead?"
+    ],
+    [
+     "as",
+     "Where met wants lead, over time. End the conversation here, on what becomes possible."
+    ]
+   ],
+   "guide": [
+    [
+     "Before: make your best guess",
+     "Fill in the map for the person or group, using role labels. Mark every entry Assumed."
+    ],
+    [
+     "Talk: walk it in order",
+     "Frustrations, Fears, Wants, Aspirations. Use the Open, Go deeper and Check questions. Mark what you learn Heard or Observed."
+    ],
+    [
+     "Read the map",
+     "Where does your guess differ from what you heard? Which future is compounding: the fears or the aspirations?"
+    ],
+    [
+     "Respond at the same depth",
+     "Fix a Frustration. Make a Fear safe to say. Provide a Want. Give an Aspiration a path."
+    ],
+    [
+     "Revisit as the change moves",
+     "Maps change. Check again before it's announced, at launch, and about a month later."
+    ]
+   ],
+   "notes": {
+    "iceberg": "TIME\nAbout 3 minutes.\n\nPURPOSE\nThink: what people say is only the tip; the deeper it sits, the more trust it takes to hear it. Feel: curious about the quiet layers. Do: notice which layer they usually hear, and which they never hear.\n\nSAY\nHere's a tool for the people side of any change. It's called FFWA: Frustrations, Fears, Wants and Aspirations. Think of it as an iceberg.\n\n[click] Above the waterline, Frustrations. Said out loud. \"Nobody told us why.\" \"The new system takes twice as long.\" \"We've done this before and it didn't stick.\" They're real, often fixable, and often the only part people will say to your face.\n\n[click] But that's only the tip. Most of the iceberg sits below the waterline. And the deeper it sits, the less you'll hear it.\n\n[click] Just below the surface, Wants. Said if you ask. Tell us what's changing, and when. Let us have a say. Give us time to learn before we're measured.\n\n[click] Deeper, Aspirations. Rarely put into words. A bigger role when the dust settles. Work that uses what they actually know. A team they're proud of. If all you ever talk about is the business case, people can't see themselves in it. Aspirations give them a reason to lean in.\n\n[click] And right at the bottom, Fears. Almost never said. \"Will my job survive this?\" \"Will I look incompetent while I learn the new way?\" It comes out as silence, sarcasm, sudden over-agreement, or good people quietly applying elsewhere.\n\nSo the deeper it sits, the more trust it takes to hear it. Frustrations are loud. Fears are quiet. If you only respond to what's above the waterline, you'll fix the system glitch and miss the person updating their CV.\n\nSHOW AND CLICK\nOpens on the title \"Frustrations are loud. Fears are quiet.\" and the tip of the iceberg only. Click 1: Frustrations, \"Said out loud\". Click 2: the water, the waterline and the rest of the iceberg. Click 3: Wants, \"Said if you ask\". Click 4: Aspirations, \"Rarely put into words\". Click 5: Fears, \"Almost never said\", and the line \"The deeper it sits, the more trust it takes to hear it.\"\n\nLAND IT\n\"Frustrations are loud. Fears are quiet.\"\n\nASK THE ROOM\n\"Which of the four do you hear most in your team, and which least?\" Expect: Frustrations most, almost always; Fears least, or only as hesitation and jokes.\n\nBRIDGE\n\"Now let's lay the same four out as a grid, and see how they connect.\"\n\nSOURCE\nGPS-AI framework (FFWA: Frustrations, Fears, Wants, Aspirations; the iceberg in depth order).",
+    "grid": "TIME\nAbout 2 minutes.\n\nPURPOSE\nThink: FFWA has two axes and two possible futures. Feel: that they can influence which future compounds. Do: use FFWA to choose the next question, not to label people.\n\nSAY\nHere are the same four as a grid. Across the top is what moves people: on the left, pain, what they want to move away from; on the right, gain, what they want to move towards. Down the side is time: the top row is now, the short term; the bottom row is later, the long term.\n\n[click] Read it down. Frustrations left alone can harden into Fears. \"Nobody told us why\" becomes \"They're hiding something, and it's my job.\" And Wants that keep being met can grow into Aspirations. A real say in the change becomes \"I could help lead the new way.\"\n\n[click] Now the top row. Frustrations and Wants are flip sides. Behind most frustrations is a want. Reverse it and you'll usually find it.\n\n[click] And the bottom row: two possible futures. They're not mirror images. Fears are where unaddressed frustrations lead. Aspirations are where met wants lead, and they're usually bigger than \"the fear didn't happen\". As a leader, you decide which future compounds. Fix frustrations early, and keep meeting the wants.\n\nThen respond at the same depth. Fix a Frustration. Provide a Want. Make a Fear safe to say. Give an Aspiration a path. Responding to a Fear with a Frustration-level fix builds no trust at all. Telling someone who's worried about their job to stay positive tells them they're right to worry.\n\nFFWA is a question generator, not a diagnostic label. \"What's getting in the way right now?\" opens a Frustration. \"What would help you feel ready for this?\" opens a Want. \"What worries you most about how this lands for you?\" opens a Fear. \"What would you like this change to make possible for you?\" opens an Aspiration.\n\nSHOW AND CLICK\nOpens on the title \"Fix frustrations before they harden into fears\" and the grid: Frustrations top left, Wants top right, Fears bottom left, Aspirations bottom right; columns \"Pain: move away from\" and \"Gain: move towards\"; rows \"Now: short term\" and \"Later: long term\". Click 1: the arrows down each column, \"can harden into\" and \"can grow into\". Click 2: \"flip sides\" across the top row. Click 3: \"two possible futures\" across the bottom row.\n\nLAND IT\n\"Fix frustrations before they harden into fears.\"\n\nIF ASKED\n\"Do frustrations always turn into fears?\" \"No. Some fears arrive on day one. That's why the arrow says can. But a frustration nobody deals with is one of the most common ways in.\"\n\"Isn't this a bit soft?\" \"It's a five-minute habit, not a programme. Fears nobody names don't disappear. They show up as slow take-up, workarounds and quiet exits.\"\n\"Where does it come from?\" \"It's a GPS-AI tool that sits on well-known ideas: self-determination theory, which links motivation to feeling competent, having a say and feeling connected; and the finding that some people are driven mainly by avoiding loss, others by gains.\"\n\nBRIDGE\n\"Let's see it with one real person.\"\n\nSOURCE\nGPS-AI framework (FFWA grid: pain and gain; now and later; flip sides, compounding, two possible futures). Background: self-determination theory (Deci and Ryan); regulatory focus theory (Higgins).",
+    "title": "TIME\nAbout 1 minute.\n\nPURPOSE\nThink: every change lands on people first. Feel: curious. Do: get ready to look below the surface.\n\nSAY\nA restructure, a new system, a merger, a new way of working: every change lands on people first. Today's tool is FFWA. Frustrations, Fears, Wants and Aspirations. It helps you hear what's really going on, ask the right next question and respond at the right depth.\n\nSHOW AND CLICK\nNo clicks. The four parts sit in the order you'll use them: 1 Frustrations, 2 Fears, 3 Wants, 4 Aspirations.\n\nLAND IT\nIt's a question generator, not a diagnostic label.\n\nBRIDGE\n\"Why does it matter?\"",
+    "why": "TIME\nAbout 2 minutes.\n\nPURPOSE\nThink: the people side decides whether this works. Feel: a little uneasy about what goes unsaid. Do: commit to listening below the surface.\n\nSAY\n[click] Change lands on people first. Plans fail in the gap between the announcement and how people feel about it.\n\n[click] Quiet fears drive the quiet exits. The people you most need to keep are often the first to leave, without ever saying why.\n\n[click] Two possible futures. Frustrations left alone can harden into fears. Wants that keep being met can grow into aspirations. Leaders decide which one compounds.\n\nASK THE ROOM\nThink of the last change you lived through. What did people say out loud, and what did they never say?\n\nBRIDGE\n\"So what sits under the surface?\"",
+    "example": "TIME\nAbout 3 minutes.\n\nPURPOSE\nThink: I can see how a real one reads. Feel: this is familiar. Do: think of my own Aisha.\n\nSAY\nLet's see it with one person. Aisha is a client manager. Her firm merges with another firm, and we're in the first month.\n\n[click] Frustrations. \"The new practice system lost my time entries.\" Underneath: systems friction.\n\n[click] Fears. Over-agrees with everything in meetings. Underneath: worried about being seen as a problem.\n\n[click] Wants. \"Keep my team together through this.\" Underneath: stability.\n\n[click] Aspirations. \"A clear path to partner in the new structure.\" Underneath: progression.\n\nLAND IT\nFix the frustration, answer the fear honestly, meet the want, and talk about the aspiration. That's the conversation.\n\nASK THE ROOM\n\"Who is your Aisha?\"\n\nBRIDGE\n\"So how do you open each quadrant?\"",
+    "questions": "TIME\nAbout 2 minutes.\n\nPURPOSE\nThink: one good question per quadrant is enough to start. Feel: equipped. Do: pick my opening question.\n\nSAY\nOne question opens each quadrant, in the same order.\n\n[click] 1. Frustrations: ask \"How's the change landing for you so far?\"\n\n[click] 2. Fears: ask \"How are you feeling about where this is heading?\"\n\n[click] 3. Wants: ask \"What would help you feel ready for this?\"\n\n[click] 4. Aspirations: ask \"What would you like to be doing a year from now?\"\n\nLAND IT\nThe page has two more for each quadrant: one to go deeper, one to check you have understood. Ask, then listen more than you talk.\n\nBRIDGE\n\"So where does FFWA fit?\"",
+    "fit": "TIME\nAbout 5 minutes, most of it the practice task.\n\nPURPOSE\nThink: I know where this sits and what comes next. Feel: ready to try it. Do: pick one person now.\n\nSAY\n[click] FFWA sits in the middle. The empathy map is the warm-up: what you can see and hear about them. FFWA works out what it means for them and what to say. ADKAR, coming soon, is what to do next so the change sticks. Inside FFWA, SCARF is coming soon.\n\n[click] Your turn. Pick one person or team you are leading through a change. Make your best guess on the map, then have the conversation this week and mark what you hear.\n\nLAND IT\nFrustrations are loud. Fears are quiet. Listen for both.\n\nBRIDGE\n\"Let's hear one or two.\""
+   },
+   "cta": {
+    "heading": "Leading people through a change that matters?",
+    "body": "A 30-minute GPS-AI discovery conversation is free and specific to your organisation. We look at what the change asks of your people, where AI fits, and how to bring them with you."
+   },
+   "hook": "Every change lands on people first.",
+   "fit": {
+    "path": [
+     {
+      "name": "Empathy map",
+      "role": "What you can see and hear about them",
+      "status": "before"
+     },
+     {
+      "name": "FFWA",
+      "role": "What it means for them, and what to say",
+      "status": "here",
+      "lens": "FFWA"
+     },
+     {
+      "name": "ADKAR",
+      "role": "What to do next so the change sticks",
+      "status": "coming"
+     }
+    ],
+    "inside": [
+     {
+      "name": "SCARF",
+      "role": "the social threats and rewards behind Fears and Aspirations",
+      "status": "coming"
+     }
+    ],
+    "credit": "SCARF: David Rock (2008). ADKAR is a registered trademark of Prosci, Inc.; GPS-AI is not affiliated with Prosci."
+   }
+  },
+  {
+   "key": "E3",
+   "slug": "Customers",
+   "label": "Understanding customers and clients",
+   "title": "Frustrations are loud. Fears are quiet.",
+   "page_title": "FFWA for understanding customers and clients",
+   "lede": "People buy when they feel understood. FFWA (Frustrations, Fears, Wants, Aspirations) helps you understand a client or market segment deeply, entirely from their side, and turn that into a one to two minute positioning statement that makes them say \"you get me\".",
+   "grid_title": "Two possible futures for your client",
+   "desc": {
+    "fr": "What's getting in their way now",
+    "wa": "Their frustrations, reversed and made bigger",
+    "fe": "Where things go if nothing changes",
+    "as": "What becomes possible as the wants compound"
+   },
+   "q": {
+    "fr": {
+     "hear": [
+      "\"We're always chasing the next job.\"",
+      "\"Half our enquiries are the wrong fit.\"",
+      "\"Everything still runs through me.\""
+     ],
+     "see": [
+      "The first ten minutes of a discovery call",
+      "Complaints about their current supplier, and reviews of competitors"
+     ],
+     "ask": "\"What's frustrating you most about how this works today?\"",
+     "fit": "Name three, in their words, short and specific.",
+     "miss": "Mentioning your product or service."
+    },
+    "wa": {
+     "hear": [
+      "\"I just want a steady flow of good clients.\"",
+      "\"I want it to run without me.\"",
+      "\"Someone who just handles it.\""
+     ],
+     "see": [
+      "What they ask for in enquiries and tenders",
+      "What they praise in others"
+     ],
+     "ask": "\"If you could change anything, what would be different in a year?\"",
+     "fit": "Reverse each frustration, then make it bigger. \"Only a few prospects\" becomes \"a great ongoing flow of high-quality clients who are a great fit\".",
+     "miss": "Listing your features as their wants."
+    },
+    "fe": {
+     "hear": [
+      "Rarely said directly: you hear hesitation, \"we tried that before\", or delay.",
+      "Underneath: \"I've built a job, not a business.\"",
+      "\"If we pick wrong again, my credibility's gone.\""
+     ],
+     "see": [
+      "Objections and stalls",
+      "What they won't commit to, and who else needs to agree"
+     ],
+     "ask": "\"If nothing changed for three years, what would worry you most?\"",
+     "fit": "\"Our experience is that if these aren't addressed\" Keep them real and in proportion.",
+     "miss": "Fear-selling: raising a fear and leaving it hanging."
+    },
+    "as": {
+     "hear": [
+      "\"One day I'd like to\"",
+      "\"What I really want is the freedom to\"",
+      "\"I'd love us to be known for\""
+     ],
+     "see": [
+      "How they describe success",
+      "Who they admire, and why"
+     ],
+     "ask": "\"If all of that came true and kept building, what would become possible for you?\"",
+     "fit": "Show where the wants lead as they compound: bigger than relief from the fears, and together answering each one.",
+     "miss": "Shrinking it to the reverse of a fear."
+    }
+   },
+   "statement": {
+    "ps": {
+     "niche": "owners of small professional services firms",
+     "short": "owners",
+     "fr": [
+      "Work comes in fits and starts, with only a few good prospects at a time.",
+      "Too many of the clients they do win are a poor fit and hard to serve profitably.",
+      "Everything still runs through the owner, so the business stops when they do."
+     ],
+     "fe": [
+      "they've built a job, not a business",
+      "they'll never be able to step back",
+      "the business won't be worth much when they want to sell"
+     ],
+     "wa": [
+      "a steady flow of high-quality clients who are a great fit",
+      "pricing that makes every client worth having",
+      "a team that runs the day-to-day without them"
+     ],
+     "as": [
+      "choose the clients and work they enjoy most",
+      "grow without working longer hours",
+      "build a business someone would pay a premium for, or one they'd happily keep"
+     ]
+    },
+    "mt": {
+     "niche": "owners of family-run manufacturers",
+     "short": "owners",
+     "fr": [
+      "Quotes go out slowly and win too few of the right jobs.",
+      "Machines sit idle one week and are swamped the next.",
+      "Experienced people are hard to find and harder to keep."
+     ],
+     "fe": [
+      "cheaper competitors will take their best customers",
+      "the business depends too much on people who'll soon retire",
+      "the next generation won't want to take it on"
+     ],
+     "wa": [
+      "fast, accurate quotes that win the right work",
+      "a full, smooth schedule that keeps every machine earning",
+      "a skilled team that wants to stay and grow"
+     ],
+     "as": [
+      "be the first call for the work they do best",
+      "run a business that doesn't need them on the floor",
+      "hand on or sell a strong business on their own terms"
+     ]
+    },
+    "hc": {
+     "niche": "managers of community care providers",
+     "short": "managers",
+     "fr": [
+      "Rosters change daily and gaps get filled at the last minute.",
+      "Paperwork eats into time with clients.",
+      "Good staff leave for less stressful work."
+     ],
+     "fe": [
+      "care quality will slip and a client will be let down",
+      "burnout will spread through the team",
+      "a poor audit will put funding at risk"
+     ],
+     "wa": [
+      "stable rosters where clients see familiar faces",
+      "notes that are quick, accurate and done on the day",
+      "a team that feels supported and stays"
+     ],
+     "as": [
+      "become the provider families ask for by name",
+      "grow into new services with confidence",
+      "build a workplace people are proud to recommend"
+     ]
+    },
+    "rh": {
+     "niche": "owners of independent cafes and restaurants",
+     "short": "owners",
+     "fr": [
+      "Weekdays are quiet and weekends are chaos.",
+      "Costs keep rising faster than menu prices.",
+      "Staff leave just after they're fully trained."
+     ],
+     "fe": [
+      "they'll be working harder for less every year",
+      "one bad season will wipe out their savings",
+      "they'll never get a weekend off again"
+     ],
+     "wa": [
+      "steady trade across the whole week",
+      "margins that hold up on every dish",
+      "a loyal crew that runs service smoothly"
+     ],
+     "as": [
+      "become the place locals call their own",
+      "open a second venue or take real holidays",
+      "run a business that funds the life they wanted when they started"
+     ]
+    },
+    "ge": {
+     "niche": "leaders of regional training providers",
+     "short": "leaders",
+     "fr": [
+      "Enrolments rise and fall with little warning.",
+      "Compliance work crowds out teaching.",
+      "Employers say graduates aren't job-ready."
+     ],
+     "fe": [
+      "an audit will put funding or registration at risk",
+      "their best trainers will leave for industry",
+      "local employers will stop seeing them as relevant"
+     ],
+     "wa": [
+      "steady enrolments from learners who finish",
+      "compliance that runs quietly in the background",
+      "industry partners who hire every graduate they can"
+     ],
+     "as": [
+      "become the provider local industry relies on",
+      "build new courses ahead of demand",
+      "leave a lasting mark on the region's workforce"
+     ]
+    }
+   },
+   "steps": [
+    [
+     "Frustrations",
+     "\"From my experience, working with businesses like yours\" Three frustrations, in their words."
+    ],
+    [
+     "Fears",
+     "\"Our experience is that if these aren't addressed\" Three fears, real and in proportion."
+    ],
+    [
+     "Wants",
+     "\"When we work with people, we look to\" Each frustration reversed and made bigger."
+    ],
+    [
+     "Aspirations",
+     "\"Over time, that's what makes it possible to\" Where the wants lead as they compound."
+    ],
+    [
+     "Check in",
+     "\"How does that compare with what you're seeing? What have I missed?\""
+    ]
+   ],
+   "why": [
+    [
+     "People buy when they feel understood",
+     "\"You get me\" builds trust faster than any list of features."
+    ],
+    [
+     "It sets you apart",
+     "Most pitches are about the seller. This one is entirely about them."
+    ],
+    [
+     "It turns a pitch into a conversation",
+     "The check-in either confirms you're right or tells you their real FFWA."
+    ]
+   ],
+   "when": [
+    [
+     "Before a discovery call",
+     "Prepare your best guess at their FFWA, then test it."
+    ],
+    [
+     "Choosing a niche or segment",
+     "If you can't fill the grid for them, you don't know them well enough yet."
+    ],
+    [
+     "Writing a proposal",
+     "Open with their world before you mention yours."
+    ],
+    [
+     "Website and marketing messages",
+     "Lead with their frustrations and aspirations in their words."
+    ],
+    [
+     "Reviewing a lost deal",
+     "Which quadrant did you miss?"
+    ]
+   ],
+   "mistakes": [
+    [
+     "Talking about yourself",
+     "The statement never mentions your product or service. It's all about them."
+    ],
+    [
+     "Generic wording",
+     "\"Growth\" and \"efficiency\" don't land. Their own words do."
+    ],
+    [
+     "Fear-selling",
+     "Fears must lead to wants and aspirations. Never leave one hanging."
+    ],
+    [
+     "Features dressed as wants",
+     "A want is an outcome they'd describe, not a feature you'd list."
+    ],
+    [
+     "Skipping the check-in",
+     "Without it, you're guessing. With it, they tell you."
+    ]
+   ],
+   "sort": {
+    "comment": "We've looked at this before.",
+    "items": [
+     [
+      "\"We'd like to be the best-known name in our region.\"",
+      "as",
+      "An Aspiration: what becomes possible as wants compound."
+     ],
+     [
+      "\"Our current supplier never calls back.\"",
+      "fr",
+      "A Frustration: friction they'll say out loud."
+     ],
+     [
+      "\"If we pick wrong again, my credibility's gone.\"",
+      "fe",
+      "A Fear: almost never said, so you hear it as hesitation."
+     ],
+     [
+      "\"We want someone who just handles it.\"",
+      "wa",
+      "A Want: said if you ask."
+     ]
+    ]
+   },
+   "background": "FFWA (Frustrations, Fears, Wants, Aspirations) is a GPS-AI framework. In this version, everything is written from the client's side: none of the twelve points mentions you or your service. The arrows describe a common pattern, not a rule.",
+   "steps_walk": [
+    [
+     "fr",
+     "In the statement: \"From my experience, working with businesses like yours\" Three frustrations, in their words."
+    ],
+    [
+     "fe",
+     "In the statement: \"Our experience is that if these aren't addressed\" Where the frustrations lead if nothing changes."
+    ],
+    [
+     "wa",
+     "In the statement: \"When we work with people, we look to\" Each frustration reversed, and made bigger."
+    ],
+    [
+     "as",
+     "In the statement: \"Over time, that's what makes it possible to\" Where the wants lead as they compound. Then check in."
+    ]
+   ],
+   "notes": {
+    "iceberg": "TIME\nAbout 3 minutes.\n\nPURPOSE\nThink: what people say is only the tip; the deeper it sits, the more trust it takes to hear it. Feel: curious about the quiet layers. Do: notice which layer they usually hear, and which they never hear.\n\nSAY\nYour clients have an iceberg too. FFWA, Frustrations, Fears, Wants and Aspirations, helps you understand all of it, entirely from their side.\n\n[click] Above the waterline, Frustrations. Said out loud. The first ten minutes of any discovery call. \"We're always chasing the next job.\" \"Half our enquiries are the wrong fit.\" \"Everything still runs through me.\" They're real, often fixable, and often the only part people will say to your face.\n\n[click] But that's only the tip. Most of the iceberg sits below the waterline. And the deeper it sits, the less you'll hear it.\n\n[click] Just below the surface, Wants. Said if you ask. A steady flow of good clients. A business that runs without them. Someone who just handles it.\n\n[click] Deeper, Aspirations. Rarely put into words. What they'd love the business, or their life, to become. Few people say this to a supplier, but it's what they're really buying.\n\n[click] And right at the bottom, Fears. Almost never said. You hear hesitation, \"we tried that before\", or delay. Underneath: \"I've built a job, not a business.\" \"If we pick wrong again, my credibility's gone.\"\n\nSo the deeper it sits, the more trust it takes to hear it. Frustrations are loud. Fears are quiet. If you only respond to what's above the waterline, you'll pitch a fix for the frustration and never reach what's really driving the decision.\n\nSHOW AND CLICK\nOpens on the title \"Frustrations are loud. Fears are quiet.\" and the tip of the iceberg only. Click 1: Frustrations, \"Said out loud\". Click 2: the water, the waterline and the rest of the iceberg. Click 3: Wants, \"Said if you ask\". Click 4: Aspirations, \"Rarely put into words\". Click 5: Fears, \"Almost never said\", and the line \"The deeper it sits, the more trust it takes to hear it.\"\n\nLAND IT\n\"Frustrations are loud. Fears are quiet.\"\n\nASK THE ROOM\n\"Which of the four do you hear most from your clients, and which least?\" Expect: Frustrations most, almost always; Fears least, or only as hesitation and jokes.\n\nBRIDGE\n\"Now let's lay the same four out as a grid, and see how they connect.\"\n\nSOURCE\nGPS-AI framework (FFWA: Frustrations, Fears, Wants, Aspirations; the iceberg in depth order).",
+    "grid": "TIME\nAbout 2 minutes.\n\nPURPOSE\nThink: the grid has two axes and two possible futures, all from the client's side. Feel: confident they could fill it for a real client. Do: test whether they know a client or segment well enough to fill all twelve points.\n\nSAY\nHere's the same four as a grid, from your client's side. Across the top is what moves them: on the left, pain, what they want to move away from; on the right, gain, what they want to move towards. Down the side is time: the top row is now, the bottom row is later.\n\n[click] Read it down. Frustrations left alone can harden into Fears. \"Only a few prospects\" becomes \"I've built a job, not a business\". And Wants that keep being met can grow into Aspirations.\n\n[click] Now the top row. Frustrations and Wants are flip sides. Each want is a frustration reversed, and made bigger. \"Only a few prospects\" becomes \"a great ongoing flow of high-quality clients who are a great fit\".\n\n[click] And the bottom row: two possible futures. They're not mirror images. Aspirations aren't just \"the fear didn't happen\". They're what becomes possible as the wants compound, so they're bigger. Together, they should answer every fear.\n\nOne rule matters more than any other. None of the twelve points mentions you or your service. It's all about them. If you can't fill the grid for a client or a segment, you don't know them well enough yet.\n\nSHOW AND CLICK\nOpens on the title \"Two possible futures for your client\" and the grid: Frustrations top left, Wants top right, Fears bottom left, Aspirations bottom right; columns \"Pain: move away from\" and \"Gain: move towards\"; rows \"Now: short term\" and \"Later: long term\". Click 1: the arrows down each column, \"can harden into\" and \"can grow into\". Click 2: \"flip sides\" across the top row. Click 3: \"two possible futures\" across the bottom row.\n\nLAND IT\n\"It's all about them.\"\n\nIF ASKED\n\"Isn't naming their fears a bit manipulative?\" \"Only if you leave them hanging. Keep them real and in proportion, and make sure every fear is answered by where the wants lead.\"\n\nBRIDGE\n\"First, one question to open each quadrant.\"\n\nSOURCE\nGPS-AI framework (FFWA grid: pain and gain; now and later; flip sides, compounding, two possible futures).",
+    "statement": "TIME\nAbout 4 minutes, including the example.\n\nPURPOSE\nThink: a one to two minute statement, entirely about the client, walks the grid in order and ends with a question. Feel: that this is something they could say next week. Do: start drafting one for a real client or segment.\n\nSAY\nHere's how the grid becomes a positioning statement for a client, a segment or a niche. It takes one to two minutes, and it never mentions you or your service.\n\n[click] Step one, Frustrations. \"From my experience, working with businesses like yours, three things tend to wear people down.\" Then three frustrations, in their words. For owners of small professional services firms: work comes in fits and starts, with only a few good prospects at a time. Too many clients are a poor fit. And everything still runs through the owner.\n\n[click] Step two, Fears. \"Our experience is that if these aren't addressed, people start to worry that\" They've built a job, not a business. They'll never be able to step back. The business won't be worth much when they sell. Real and in proportion. Never catastrophise.\n\n[click] Step three, Wants. \"When we work with people, we look to create\" Each frustration reversed, and made bigger. A steady flow of high-quality clients who are a great fit. Pricing that makes every client worth having. A team that runs the day-to-day without them.\n\n[click] Step four, Aspirations. \"Over time, that's what makes it possible to\" Where the wants lead as they compound. Choose the clients and work they enjoy most. Grow without working longer hours. Build a business someone would pay a premium for. Then the bridge: \"The difference between those two futures is what we work on.\"\n\n[click] Step five, check in. \"How does that compare with what you're seeing? What have I missed?\" Either they confirm you're right, or they tell you their real FFWA. Both are gold.\n\nWhy it works: they hear themselves described better than they could say it, and they think \"you get me\". That builds trust, sets you apart from every pitch that starts with the seller, and turns a presentation into a conversation.\n\nSHOW AND CLICK\nOpens on the title \"The FFWA positioning statement\", the small grid on the left and the line \"About them, not you. One to two minutes.\" Clicks 1 to 4: each step appears on the right with its opening words, and its number lights up on the grid (Frustrations, Fears, Wants, Aspirations). Click 5: \"Check in\".\n\nLAND IT\n\"Make it about them, and they'll tell you the rest.\"\n\nASK THE ROOM\n\"Pick one client segment. Which quadrant could you fill most easily, and which least?\" Expect: Frustrations easiest; Aspirations hardest.\n\nIF ASKED\n\"What if I get it wrong?\" \"That's what the check-in is for. 'From my experience' and 'What have I missed?' turn a miss into information.\"\n\nSOURCE\nGPS-AI framework (FFWA positioning statement, five steps).\n\nBRIDGE\n\"So where does this fit?\"",
+    "title": "TIME\nAbout 1 minute.\n\nPURPOSE\nThink: clients buy when they feel understood. Feel: curious. Do: pick one client or segment to keep in mind.\n\nSAY\nPeople buy when they feel understood. Today's tool is FFWA. Frustrations, Fears, Wants and Aspirations. It helps you understand a client or a segment entirely from their side, and turn that into a one to two minute positioning statement that makes them say \"you get me\".\n\nSHOW AND CLICK\nNo clicks. The four parts sit in the order you'll use them: 1 Frustrations, 2 Fears, 3 Wants, 4 Aspirations.\n\nLAND IT\nAbout them, not you.\n\nBRIDGE\n\"Why does it matter?\"",
+    "why": "TIME\nAbout 2 minutes.\n\nPURPOSE\nThink: the people side decides whether this works. Feel: a little uneasy about what goes unsaid. Do: commit to listening below the surface.\n\nSAY\n[click] People buy when they feel understood. \"You get me\" builds trust faster than any list of features.\n\n[click] It sets you apart. Most pitches are about the seller. This one is entirely about them.\n\n[click] It turns a pitch into a conversation. The check-in either confirms you're right or tells you their real FFWA.\n\nASK THE ROOM\nThink of your last pitch. How much of it was about them, and how much about you?\n\nBRIDGE\n\"So what sits under the surface?\"",
+    "questions": "TIME\nAbout 2 minutes.\n\nPURPOSE\nThink: one good question per quadrant is enough to start. Feel: equipped. Do: pick my opening question.\n\nSAY\nOne question opens each quadrant, in the same order.\n\n[click] 1. Frustrations: ask \"What's frustrating you most about how this works today?\"\n\n[click] 2. Fears: ask \"If nothing changed for three years, what would worry you most?\"\n\n[click] 3. Wants: ask \"If you could change anything, what would be different in a year?\"\n\n[click] 4. Aspirations: ask \"If all of that came true and kept building, what would become possible for you?\"\n\nLAND IT\nThe page also shows what you'll hear, where to look, and what to leave out. Ask, then listen more than you talk.\n\nBRIDGE\n\"Here's how to turn the grid into one to two minutes they'll remember.\"",
+    "fit": "TIME\nAbout 5 minutes, most of it the practice task.\n\nPURPOSE\nThink: I know where this sits. Feel: ready to try it. Do: draft for one real client now.\n\nSAY\n[click] FFWA sits after the empathy map. The empathy map is the warm-up: what you can see and hear about the client. FFWA works out what it means for them, and gives you your positioning statement. Inside FFWA, jobs to be done and SCARF are coming soon.\n\n[click] Your turn. Pick one client or prospect you want to understand better. Make your best guess on the map, turn it into your statement, then use it in your next conversation with them and ask what you've missed.\n\nLAND IT\nFrustrations are loud. Fears are quiet. Listen for both.\n\nBRIDGE\n\"Let's hear one or two.\""
+   },
+   "slide_statement": {
+    "title": "The FFWA positioning statement",
+    "rule": [
+     "About them, not you.",
+     "One to two minutes. Never mention your product or service."
+    ],
+    "steps": [
+     [
+      "Frustrations",
+      "\"From my experience, with businesses like yours\""
+     ],
+     [
+      "Fears",
+      "\"Our experience is that if these aren't addressed\""
+     ],
+     [
+      "Wants",
+      "\"When we work with people, we look to\""
+     ],
+     [
+      "Aspirations",
+      "\"Over time, that makes it possible to\""
+     ],
+     [
+      "Check in",
+      "\"How does that compare with what you're seeing?\""
+     ]
+    ]
+   },
+   "cta": {
+    "heading": "Want clients to feel understood before you pitch?",
+    "body": "A 30-minute GPS-AI discovery conversation is free and specific to your business. We look at what your clients are really asking for, and where AI can help you serve them better and more profitably."
+   },
+   "next_step": {
+    "status": "confirmed",
+    "heading": "Your next step",
+    "body": "Pick one client or prospect you want to understand better. Make your best guess on the map, turn it into your statement, then use it in your next conversation with them and ask what you've missed."
+   },
+   "hook": "Make them say \"you get me\".",
+   "fit": {
+    "path": [
+     {
+      "name": "Empathy map",
+      "role": "What you can see and hear about the client",
+      "status": "before"
+     },
+     {
+      "name": "FFWA",
+      "role": "What it means for them, and your positioning statement",
+      "status": "here",
+      "lens": "FFWA"
+     }
+    ],
+    "inside": [
+     {
+      "name": "Jobs to be done",
+      "role": "the job they are hiring a solution to do, behind Wants",
+      "status": "coming"
+     },
+     {
+      "name": "SCARF",
+      "role": "the social threats and rewards behind Fears and Aspirations",
+      "status": "coming"
+     }
+    ],
+    "credit": "Jobs to be done: an idea developed by Clayton Christensen, Tony Ulwick, Bob Moesta and others. SCARF: David Rock (2008)."
+   },
+   "slide_questions_more": "The page also shows what you'll hear, where to look, and what to leave out.",
+   "worksheet": {
+    "status": "confirmed (Andrew, 26 Nov 2026): worksheet paper wording, customers edition",
+    "how_title": "The positioning statement, in five steps",
+    "how_intro": "Fill the map entirely from their side, with three points in each quadrant. None of the twelve mentions you or your service. Then walk it in order, Frustrations, Fears, Wants, Aspirations, and check in. It takes one to two minutes to say.",
+    "questions_heading": "Discovery questions, quadrant by quadrant",
+    "questions_intro": "Walk it in order: Frustrations, Fears, Wants, Aspirations, entirely from their side. Ask the discovery question, notice where else the answer shows up, and write each point the way they would say it.",
+    "q_labels": {
+     "ask": "Discovery question:",
+     "see": "Where to find it:",
+     "fit": "In your statement:",
+     "miss": "Avoid:"
+    },
+    "map_heading": "Build your statement",
+    "map_intro": "Fill the map entirely from their side, with three points in each quadrant. Use their words, not yours.",
+    "niche_label": "Who it's for (the client, segment or niche)",
+    "short_label": "A short name for them (for example, owners)",
+    "hints": {
+     "fr": "Full sentences, in their words",
+     "fe": "Each completes \"they start to worry that [the fear]\"",
+     "wa": "Each frustration reversed and made bigger",
+     "as": "If the wants kept building, what becomes possible?"
+    },
+    "say_heading": "Say it: your positioning statement",
+    "say_intro": "Read your map into these lines, in order. Never mention your product or service. It takes one to two minutes to say.",
+    "frame": [
+     [
+      "Frustrations",
+      "From my experience, working with [who it's for], three things tend to wear people down. [Your three frustrations, in their words.]"
+     ],
+     [
+      "Fears",
+      "Our experience is that if these aren't addressed, [short name] start to worry that [your three fears]."
+     ],
+     [
+      "Wants",
+      "When we work with [short name], we look to create [your three wants]."
+     ],
+     [
+      "Aspirations",
+      "Over time, that's what makes it possible to [your three aspirations]. The difference between those two futures is what we work on."
+     ],
+     [
+      "Check in",
+      "How does that compare with what you're seeing? What have I missed?"
+     ]
+    ],
+    "fear_check_heading": "Fear check: does at least one aspiration answer each fear?",
+    "fear_check_row": "Answered by an aspiration?",
+    "fear_check_options": [
+     "Yes",
+     "Not yet"
+    ],
+    "fear_check_help": "Never leave a fear hanging. If you read it aloud and it runs over two minutes, shorten each point to a phrase.",
+    "fear_label": "Fear",
+    "lines_per_quadrant": 6
+   }
+  }
+ ]
+}

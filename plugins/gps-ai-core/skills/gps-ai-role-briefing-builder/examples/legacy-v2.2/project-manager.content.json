@@ -1,0 +1,247 @@
+{
+  "a": "#3730a3",
+  "am": "#4f46e5",
+  "al": "#e0e7ff",
+  "title": "AI Briefing for Project Managers | GPS-AI",
+  "meta": "A strategic AI briefing for Project and Delivery Managers in Australian mid-size businesses. Governance, risk, and practical next steps.",
+  "utm": "project-manager-briefing",
+  "tag": "gps-ai-project-manager-briefing",
+  "navbrand": "GPS-AI &middot; Project Manager AI Briefing",
+  "badge": "📋 For Project &amp; Delivery Managers",
+  "h1": "AI Is Reshaping How Projects Get Delivered &mdash; Are You Leading It or Reacting to It?",
+  "herosub": "Your team is already using AI to plan, estimate, and report. The question is whether that use is governed, consistent, and defensible. This briefing gives you the framework to lead AI on your projects with confidence.",
+  "emailsubj": "Project Manager AI Briefing — Discovery Session",
+  "summary1": "Estimates drafted by AI. Status reports auto-summarised. Risk registers generated from a prompt. Across your projects, team members are already leaning on AI tools &mdash; often without telling you, and without anyone checking whether the outputs are accurate, consistent, or safe to put in front of a client or sponsor.",
+  "summary2": "GPS-AI works with delivery leaders in mid-size Australian businesses to bring AI into project delivery deliberately &mdash; with clear rules, quality gates, and human accountability built in. We help you move from scattered, invisible AI use to a governed approach that speeds delivery without quietly importing risk into your projects.",
+  "stats": [
+    [
+      "70%",
+      "of large projects still fail to fully meet their objectives",
+      "McKinsey, 2024"
+    ],
+    [
+      "40%",
+      "potential reduction in project admin and reporting time using AI",
+      "Gartner, 2024"
+    ],
+    [
+      "1 in 5",
+      "organisations have any governance for AI use in project delivery",
+      "PMI, 2024"
+    ]
+  ],
+  "research": [
+    [
+      "AI Is Already in Your Delivery Workflow",
+      "Estimation, scheduling, status reporting, and meeting notes are the first tasks teams hand to AI. Most of this happens informally, with no check on accuracy or consistency across projects."
+    ],
+    [
+      "Unverified Outputs Become Client Commitments",
+      "An AI-drafted estimate or risk assessment that nobody verified can flow straight into a statement of work. When it is wrong, the project &mdash; and the PM &mdash; wears the consequences."
+    ],
+    [
+      "Sponsors Want Speed and Assurance",
+      "Boards and sponsors increasingly expect AI-accelerated delivery, but also expect you to show the outputs were reviewed and the data was handled properly. Speed without assurance is a liability."
+    ],
+    [
+      "Consistency Beats Cleverness",
+      "The value is not in one clever prompt; it is in every project using the same governed approach. Ad hoc AI use creates variation that undermines portfolio reporting and lessons learned."
+    ]
+  ],
+  "ffwa_intro": "What Project Managers are actually experiencing &mdash; and where GPS-AI specifically intervenes.",
+  "ffwa": {
+    "frustrations": [
+      "Team members using different AI tools with no shared standard or quality check",
+      "AI-generated estimates and reports you have to second-guess before they go out",
+      "No clear line on what client or project data is safe to put into AI tools",
+      "Pressure to deliver faster while being held accountable for quality you can not fully see",
+      "Lessons learned and templates that never quite carry across to the next project"
+    ],
+    "frustrations_r": "We help you set a simple, enforceable standard for how AI is used across your projects &mdash; with quality gates and approved-data rules your team can actually follow.",
+    "fears": [
+      "An AI-drafted deliverable with an error that reaches a client unverified",
+      "Confidential client or commercial data pasted into an unapproved AI tool",
+      "Being blamed for a delivery failure caused by AI use you did not authorise",
+      "Estimates and forecasts that look confident but rest on unchecked AI output",
+      "Falling behind PMs and competitors who have AI delivery running smoothly"
+    ],
+    "fears_r": "GPS-AI builds a human-in-the-loop quality gate into your delivery process, so nothing AI-generated reaches a sponsor or client without review and clear accountability.",
+    "wants": [
+      "A clear, written standard for how AI is used on every project",
+      "Faster status reporting, estimation, and documentation without quality loss",
+      "Confidence that project and client data is handled within the rules",
+      "A repeatable approach that carries cleanly from one project to the next",
+      "Recognition as the delivery leader who made AI safe and productive"
+    ],
+    "wants_r": "The C.L.A.R.I.T.Y. framework gives you exactly this: a stage-gated path from clarifying real delivery pain points to documented, repeatable wins your sponsors can see.",
+    "aspirations": [
+      "AI-accelerated delivery that is the team standard, not a personal hack",
+      "A portfolio where every project reports and governs AI the same way",
+      "Capability and templates that make onboarding new PMs and projects faster",
+      "A delivery function ready for AI agents that plan, schedule, and chase actions",
+      "A track record that positions you for programme and portfolio leadership"
+    ],
+    "aspirations_r": "GPS-AI helps you build the delivery playbook, train your team, and put the governance in place so AI maturity becomes a genuine differentiator for you and the business."
+  },
+  "help": [
+    [
+      "AI Delivery Audit",
+      "We map how AI is already being used across your projects &mdash; tools, tasks, and data &mdash; and score each use for accuracy risk, data exposure, and delivery value."
+    ],
+    [
+      "AI Delivery Standard",
+      "A practical standard covering approved tools, what data can be used, where human review is mandatory, and how AI outputs are recorded. Usable on Monday, robust enough for an audit."
+    ],
+    [
+      "AI Literacy for Delivery Teams",
+      "Role-specific training for PMs and coordinators &mdash; not \"what is AI\", but how to prompt, verify, and govern AI for estimation, reporting, and documentation."
+    ],
+    [
+      "Pilot Design &amp; Quality Gates",
+      "We scope a focused pilot on one project with clear success metrics, data boundaries, and review checkpoints &mdash; so you prove value with evidence, not anecdote."
+    ],
+    [
+      "Portfolio Reporting &amp; Assurance",
+      "Templates that let you report AI-accelerated delivery to sponsors with the assurance layer attached &mdash; what was reviewed, by whom, and against what rules."
+    ],
+    [
+      "ISO/IEC 42001 Readiness",
+      "For organisations ready to formalise: we build the AI management system documentation that turns your delivery governance into a certifiable standard."
+    ]
+  ],
+  "clarity_intro": "For delivery leaders, this means a structured path from scattered AI use to governed, repeatable delivery. We clarify where AI genuinely helps, build literacy before capability, align AI use to your delivery method and data rules, and yield documented wins your sponsors can trust. No shortcuts. No guesswork.",
+  "mandate": [
+    [
+      "Privacy Act 1988 (APPs):",
+      "Project plans, stakeholder lists, and client records often contain personal information. Putting that data into AI tools must comply with the Australian Privacy Principles &mdash; the organisation remains liable for data handled by third-party AI services."
+    ],
+    [
+      "Notifiable Data Breaches Scheme:",
+      "If an AI tool used on your project causes a breach of personal information, the OAIC and affected individuals must be notified. \"A team member used it without approval\" is not a defence."
+    ],
+    [
+      "Australian Consumer Law:",
+      "Project deliverables and client-facing claims must not be misleading. AI-generated content put in front of a client without verification can expose the business to misleading or deceptive conduct."
+    ],
+    [
+      "Intellectual Property &amp; Contract:",
+      "AI-generated artefacts raise ownership and confidentiality questions. Many client contracts now restrict AI use or require disclosure &mdash; breaching those clauses sits with delivery."
+    ],
+    [
+      "Corporations Act s.180 &mdash; Due Diligence:",
+      "Projects deliver the outcomes boards rely on. Directors must exercise due diligence over AI risk, and project assurance is often the evidence they depend on."
+    ],
+    [
+      "Voluntary AI Safety Standard:",
+      "Australia’s guardrails emphasise human oversight, transparency, and record-keeping. Governed AI use in delivery is the practical expression of these expectations on the ground."
+    ]
+  ],
+  "mandate_cta": "Not sure which of these your project delivery actually touches? Let’s map it together.",
+  "swot_persp": "Project Manager",
+  "swot": {
+    "s": [
+      "Process discipline and stage-gate thinking already in your toolkit",
+      "Visibility across teams, deliverables, and the data they handle",
+      "Trusted to set the standard for how work gets done on a project",
+      "Clear delivery metrics to prove AI value with evidence, not opinion"
+    ],
+    "w": [
+      "Limited time &mdash; AI governance competes with live delivery pressure",
+      "Team trained on traditional PM tooling, not AI evaluation and prompting",
+      "No shared standard &mdash; every team member improvises their AI use",
+      "Quality of AI outputs is hard to see until something goes wrong"
+    ],
+    "o": [
+      "Become the delivery leader who makes AI safe and productive",
+      "Cut reporting and admin time and redirect it to high-value work",
+      "Build a portfolio-wide delivery playbook that scales across projects",
+      "Position yourself for programme and portfolio leadership roles"
+    ],
+    "t": [
+      "AI use spreading across teams faster than you can standardise it",
+      "An unverified AI deliverable reaching a client &mdash; a delivery-defining risk",
+      "Client contracts with AI clauses you are unknowingly in breach of",
+      "Competitor PMs delivering faster because their AI use is governed and smooth"
+    ]
+  },
+  "swot_cta": "Your SWOT picture becoming clearer? A Discovery Session turns this analysis into a concrete delivery action plan.",
+  "stakes_good": "AI becomes a governed part of how your projects run &mdash; faster reporting, sharper estimates, less admin &mdash; with quality gates protecting every output. Sponsors trust your delivery. Your team builds AI skills that make them more valuable. You become the PM who set the standard others follow.",
+  "stakes_bad": "AI use spreads unmanaged until an unverified output reaches a client or a breach surfaces. Delivery wears the blame for risk it was never resourced to control. Reporting loses credibility. Faster, governed competitors win the work, and you spend the next year retrofitting rules that should have been set up front.",
+  "imp_h2": "Five Imperatives for Project Managers",
+  "imperatives": [
+    [
+      "Audit AI Use Across Your Projects",
+      "Map every AI tool and task in use across delivery &mdash; sanctioned and not. You can not govern what you can not see. GPS-AI provides the audit method and risk-scoring framework."
+    ],
+    [
+      "Set an AI Delivery Standard",
+      "A living standard covering approved tools, allowed data, mandatory review points, and how AI outputs are recorded. GPS-AI writes it with you, not for you."
+    ],
+    [
+      "Build AI Capability in Your Team",
+      "Train PMs and coordinators to prompt, verify, and govern AI for estimation, reporting, and documentation. GPS-AI’s literacy program is role-specific and practical."
+    ],
+    [
+      "Run a Governed Delivery Pilot",
+      "Choose one project, define success metrics and data boundaries, and add review gates. GPS-AI designs the pilot so it produces evidence, not just enthusiasm."
+    ],
+    [
+      "Make AI Assurance Part of Reporting",
+      "Attach the assurance layer to portfolio reporting &mdash; what was reviewed, by whom, against what rules. GPS-AI provides the templates and reporting cadence."
+    ]
+  ],
+  "scenarios": [
+    [
+      "2027",
+      "AI Delivery Standards Become a Tender Requirement",
+      "Clients begin asking how AI is used and governed in delivery as part of vendor assessment. Teams without a documented standard lose competitive ground on bids.",
+      "Could you show a client today how AI is governed across your projects?"
+    ],
+    [
+      "2028",
+      "Agentic AI Enters Project Delivery",
+      "AI agents start drafting plans, chasing actions, and updating schedules autonomously. PMs without quality gates and clear accountability face a far larger surface for silent error.",
+      "Is your delivery process ready for AI that acts, not just suggests?"
+    ],
+    [
+      "2029+",
+      "Governed AI Delivery Is the Baseline",
+      "AI-accelerated, governed delivery becomes the expected standard. PMs who built it early lead programmes and portfolios; those who did not are still catching up.",
+      "Will you be setting the delivery standard &mdash; or chasing it?"
+    ]
+  ],
+  "andrew_bridge": "Andrew works with delivery leaders who know AI is already changing how projects run, but want it governed rather than left to chance.",
+  "nextsteps": [
+    [
+      "Step 1: Discovery",
+      "A 30-minute session to map how AI is used across your projects and identify the highest-priority delivery and data risks."
+    ],
+    [
+      "Step 2: AI Delivery Audit",
+      "A structured audit of AI tools and tasks across delivery, with risk scoring and a prioritised plan to standardise."
+    ],
+    [
+      "Step 3: Delivery Playbook",
+      "A practical AI delivery standard, quality gates, and team training &mdash; built to scale across your portfolio."
+    ]
+  ],
+  "faq": [
+    [
+      "What happens in a 30-minute Discovery Session?",
+      "In 30 minutes, we map your current AI landscape, identify the biggest governance gaps, and outline practical next steps. No pitch, no obligation &mdash; just a clear-eyed assessment of where you stand."
+    ],
+    [
+      "My team already uses AI tools &mdash; why do I need a standard?",
+      "Informal use means inconsistent quality, invisible data risk, and no defensible record. A standard keeps the speed while making outputs reliable and the data handling safe &mdash; without slowing your team down."
+    ],
+    [
+      "Will this slow delivery down with extra process?",
+      "No. The goal is light, enforceable quality gates at the points that matter &mdash; not bureaucracy. Done well, governed AI use is faster than the ad hoc version because nobody is re-checking or rescuing unverified work."
+    ],
+    [
+      "How much does this cost?",
+      "Every engagement is scoped to your situation. An AI Delivery Audit for a 50&ndash;200 person business typically takes 2&ndash;3 weeks. We give you a clear scope and fixed fee after the Discovery Session."
+    ]
+  ],
+  "slug": "project-manager"
+}

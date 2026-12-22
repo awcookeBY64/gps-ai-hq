@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Briefing for IT Managers | GPS-AI</title>
+<meta name="description" content="A strategic AI briefing for IT Managers and Heads of Technology in Australian mid-size businesses. Governance, risk, a two-minute self-check, and the first moves to make this week.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+<!-- Google Analytics 4 - GPS-AI Measurement ID: G-M5GSBDZSF5 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-M5GSBDZSF5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-M5GSBDZSF5');
+</script>
+<!-- Microsoft Clarity - GPS-AI Project ID: wzp681748c -->
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "wzp681748c");
+</script>
+<style>
+:root{
+  --navy:#1F3864;--teal:#007C8A;--amber:#F5A623;
+  --navy-lt:#EAF0F8;--light:#F4F6F9;--body:#2D3748;--muted:#64748B;--rule:#DDE3EC;--white:#FFFFFF;
+  --font-primary:'Barlow',sans-serif;
+  --fs-display:36px;--fs-h1:28px;--fs-h2:22px;--fs-h3:18px;--fs-h4:15px;
+  --fs-body-lg:15px;--fs-body:14px;--fs-body-sm:13px;--fs-caption:12px;--fs-label:10px;--fs-micro:8.5px;
+  --lh-tight:1.15;--lh-heading:1.25;--lh-body:1.75;--lh-relaxed:1.85;
+  --fw-regular:400;--fw-medium:500;--fw-semibold:600;--fw-bold:700;--fw-heavy:800;--fw-black:900;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:20px;--space-6:24px;
+  --space-8:32px;--space-10:40px;--space-12:48px;--space-16:64px;--space-20:80px;
+  --radius-sm:2px;--radius-md:4px;--radius-lg:8px;--radius-pill:20px;
+  --shadow-sm:0 2px 8px rgba(31,56,100,0.10);--shadow-md:0 4px 20px rgba(31,56,100,0.14);--shadow-lg:0 8px 48px rgba(0,0,0,0.18);
+  /* role page extension tokens: the role accent trio (role-registry.md) and status colours */
+  --role:#006064;--role-mid:#00838f;--role-lt:#e0f2f1;
+  --good:#047857;--good-lt:#ECFDF5;--warn:#92400E;--bad:#B91C1C;--bad-lt:#FEF2F2;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+/* clip, never hidden: hidden makes body a scroll container and the sticky nav stops working (gps-ai-html-design-system responsive 7.7) */
+html,body{overflow-x:clip}
+img,video,iframe{max-width:100%;height:auto}
+body{font-family:var(--font-primary);font-size:var(--fs-body);background:var(--light);color:var(--body);line-height:var(--lh-body)}
+h1{font-size:clamp(26px,4.2vw,var(--fs-display));font-weight:var(--fw-black);line-height:var(--lh-tight)}
+h2{font-size:var(--fs-h2);font-weight:var(--fw-heavy);line-height:var(--lh-heading);color:var(--navy);margin-bottom:var(--space-3)}
+h3{font-size:var(--fs-h4);font-weight:var(--fw-heavy);color:var(--navy);margin-bottom:var(--space-2)}
+a{color:var(--teal);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:not([tabindex="-1"]):focus-visible{outline:3px solid var(--navy);outline-offset:3px;box-shadow:0 0 0 3px var(--white)}
+a:focus-visible{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+section{padding:var(--space-12) var(--space-10)}
+section.tight-top{padding-top:0}
+.container{width:100%;max-width:980px;margin:0 auto}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:var(--navy);padding:var(--space-3) var(--space-6);display:flex;align-items:center;justify-content:space-between;gap:var(--space-3)}
+.nav-brand{color:var(--white);font-weight:var(--fw-heavy);font-size:var(--fs-body-lg)}
+.nav-book-btn{background:var(--amber);color:var(--navy);border:none;padding:var(--space-2) var(--space-4);border-radius:var(--radius-lg);font-family:inherit;font-size:var(--fs-body-sm);font-weight:var(--fw-heavy);cursor:pointer}
+.nav-book-btn:hover{box-shadow:inset 0 0 0 2px var(--navy)}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,#006064 100%);color:var(--white);padding:var(--space-16) var(--space-6) var(--space-12);text-align:center}
+.hero-badge{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius-pill);padding:var(--space-1) var(--space-4);font-size:var(--fs-body-sm);font-weight:var(--fw-semibold);margin-bottom:var(--space-5)}
+.hero p{font-size:var(--fs-body-lg);color:var(--white);max-width:640px;margin:var(--space-3) auto 0;line-height:var(--lh-body)}
+.hero p.hero-date{font-size:var(--fs-caption);color:var(--white);margin-top:var(--space-4)}
+.hero-actions{display:flex;gap:var(--space-3);justify-content:center;margin-top:var(--space-6);flex-wrap:wrap}
+.hero-btn{padding:var(--space-3) var(--space-6);border-radius:var(--radius-lg);font-family:inherit;font-size:var(--fs-body);font-weight:var(--fw-heavy);cursor:pointer;border:none}
+.hero-btn-primary{background:var(--amber);color:var(--navy)}
+.hero-btn-secondary{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.5)}
+
+/* SUMMARY */
+.summary-card{background:var(--white);border-radius:var(--radius-lg);padding:var(--space-8);border:1px solid var(--rule);max-width:800px;margin:0 auto}
+.summary-card p{font-size:var(--fs-body-lg);line-height:var(--lh-body);color:var(--body);margin-bottom:var(--space-4)}
+.summary-card p:last-child{margin-bottom:0}
+
+/* STATS */
+.stats-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-5);max-width:800px;margin:var(--space-6) auto 0}
+.stat{background:var(--white);border-radius:var(--radius-lg);padding:var(--space-6);text-align:center;border:1px solid var(--rule);border-top:3px solid var(--role)}
+.stat-num{font-size:var(--fs-h1);font-weight:var(--fw-black);color:var(--role)}
+.stat-label{font-size:var(--fs-body);font-weight:var(--fw-semibold);color:var(--body);margin-top:var(--space-1);line-height:1.5}
+.stat-source{font-size:var(--fs-caption);color:var(--muted);margin-top:var(--space-2);font-style:italic}
+
+/* RESEARCH */
+.research-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-5);max-width:800px;margin:var(--space-6) auto 0}
+.research-card{background:var(--white);border-radius:var(--radius-lg);padding:var(--space-6);border:1px solid var(--rule)}
+.research-card p{font-size:var(--fs-body);color:var(--body);line-height:1.65;margin-top:var(--space-1)}
+
+/* FFWA */
+.ffwa-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-5);margin-top:var(--space-5)}
+.ffwa-card{background:var(--white);border-radius:var(--radius-lg);border:1px solid var(--rule);padding:var(--space-6)}
+.ffwa-card.fears{border-top:3px solid var(--bad)}
+.ffwa-card.frustrations{border-top:3px solid var(--warn)}
+.ffwa-card.wins{border-top:3px solid var(--good)}
+.ffwa-card.aspirations{border-top:3px solid var(--role)}
+.ffwa-card h3{margin-bottom:var(--space-3)}
+.ffwa-card ul{list-style:none;padding:0}
+.ffwa-card li{font-size:var(--fs-body);color:var(--body);padding:var(--space-1) 0 var(--space-1) var(--space-5);position:relative;line-height:1.55}
+.ffwa-card li::before{content:"\25B8";position:absolute;left:0;color:var(--role);font-size:var(--fs-caption);top:var(--space-2)}
+.gps-response{background:var(--role-lt);border-radius:var(--radius-lg);padding:var(--space-3) var(--space-4);margin-top:var(--space-3);font-size:var(--fs-body);line-height:1.55}
+.gps-response span{font-weight:var(--fw-heavy);color:var(--navy)}
+
+/* HELP STEPS AND CLARITY */
+.help-steps{max-width:800px;margin:var(--space-6) auto 0;display:flex;flex-direction:column;gap:var(--space-4)}
+.help-step{background:var(--white);border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6);border:1px solid var(--rule);display:flex;gap:var(--space-4);align-items:flex-start}
+.step-num{width:32px;height:32px;border-radius:50%;background:var(--role);color:var(--white);display:flex;align-items:center;justify-content:center;font-weight:var(--fw-heavy);font-size:var(--fs-body);flex-shrink:0}
+.step-body h3{margin-bottom:var(--space-1)}
+.step-body p{font-size:var(--fs-body);color:var(--body);line-height:1.65}
+.clarity-strip{background:var(--navy);padding:var(--space-8) var(--space-6);margin-top:var(--space-8);border-radius:var(--radius-lg);color:var(--white)}
+.clarity-strip-title{font-size:var(--fs-h3);font-weight:var(--fw-heavy);color:var(--white);margin-bottom:var(--space-2)}
+.clarity-strip-intro{font-size:var(--fs-body);color:rgba(255,255,255,.85);margin-bottom:var(--space-6);line-height:var(--lh-body);max-width:680px}
+.clarity-row{display:grid;grid-template-columns:repeat(7,1fr);gap:var(--space-2)}
+.clarity-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius-lg);padding:var(--space-4) var(--space-2);text-align:center}
+.clarity-letter{display:block;font-size:var(--fs-h1);font-weight:var(--fw-black);color:var(--amber);line-height:1;margin-bottom:var(--space-2)}
+.clarity-name{display:block;font-size:var(--fs-body-sm);font-weight:var(--fw-heavy);color:var(--white);margin-bottom:var(--space-1)}
+.clarity-desc{display:block;font-size:var(--fs-caption);color:rgba(255,255,255,.82);line-height:1.4}
+
+/* MANDATE AND BOARD BRIEF */
+.mandate-list{max-width:800px;margin:var(--space-5) auto 0;display:flex;flex-direction:column;gap:var(--space-3)}
+.mandate-item{background:var(--white);border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6);border:1px solid var(--rule);border-left:4px solid var(--role);font-size:var(--fs-body);line-height:1.65}
+.mandate-item strong{color:var(--navy);font-weight:var(--fw-heavy)}
+
+/* INLINE CTA BARS */
+.inline-cta{margin-top:var(--space-6);border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6);display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap}
+.inline-cta.on-light{background:var(--role-lt);border:1px solid var(--role)}
+.inline-cta.on-dark{background:var(--navy)}
+.inline-cta-text{margin:0;font-size:var(--fs-body-lg);color:var(--navy);font-weight:var(--fw-medium)}
+.inline-cta.on-dark .inline-cta-text{color:var(--white)}
+.inline-cta-btn{border:none;padding:var(--space-3) var(--space-5);border-radius:var(--radius-lg);font-family:inherit;font-size:var(--fs-body);font-weight:var(--fw-heavy);white-space:nowrap;cursor:pointer;flex-shrink:0}
+.inline-cta.on-light .inline-cta-btn{background:var(--teal);color:var(--white)}
+.inline-cta.on-dark .inline-cta-btn{background:var(--amber);color:var(--navy)}
+
+/* SWOT */
+.swot-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-5);margin-top:var(--space-5)}
+.swot-cell{background:var(--white);border-radius:var(--radius-lg);padding:var(--space-6);border:1px solid var(--rule)}
+.swot-cell h3{margin-bottom:var(--space-3)}
+.swot-cell ul{list-style:none;padding:0}
+.swot-cell li{font-size:var(--fs-body);color:var(--body);padding:var(--space-1) 0 var(--space-1) var(--space-5);position:relative;line-height:1.55}
+.swot-cell li::before{content:"\25B8";position:absolute;left:0;color:var(--role);font-size:var(--fs-caption);top:var(--space-2)}
+
+/* STAKES */
+.stakes-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-5);margin:var(--space-5) auto 0;max-width:800px}
+.stakes-card{border-radius:var(--radius-lg);padding:var(--space-6);border:1px solid var(--rule)}
+.stakes-card.good{background:var(--good-lt);border-color:var(--good)}
+.stakes-card.bad{background:var(--bad-lt);border-color:var(--bad)}
+.stakes-card p{font-size:var(--fs-body);line-height:1.7}
+
+/* IMPERATIVES */
+.imp-item{display:flex;gap:var(--space-4);align-items:flex-start;background:var(--white);border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6);border:1px solid var(--rule);margin-bottom:var(--space-3)}
+.imp-num{width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:var(--fw-black);font-size:var(--fs-body-lg);flex-shrink:0}
+.imp-body h3{margin-bottom:var(--space-1)}
+.imp-body p{font-size:var(--fs-body);color:var(--body);line-height:1.65}
+
+/* SCENARIOS */
+.scenarios-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-5);margin-top:var(--space-5)}
+.scenario-card{background:var(--white);border-radius:var(--radius-lg);padding:var(--space-6);border:1px solid var(--rule)}
+.scenario-card .year{font-size:var(--fs-h1);font-weight:var(--fw-black);color:var(--role);margin-bottom:var(--space-2)}
+.scenario-card p{font-size:var(--fs-body);color:var(--body);line-height:1.65;margin-bottom:var(--space-3)}
+.scenario-card .planning-q{font-size:var(--fs-body);font-weight:var(--fw-semibold);color:var(--navy);font-style:italic}
+
+/* ANDREW */
+.andrew-block{background:var(--white);border-radius:var(--radius-lg);padding:var(--space-8);border:1px solid var(--rule);border-left:4px solid var(--teal);max-width:800px;margin:var(--space-6) auto 0}
+.andrew-block h3{font-size:var(--fs-h3);margin-bottom:var(--space-3)}
+.andrew-block p{font-size:var(--fs-body);line-height:var(--lh-body);color:var(--body);margin-bottom:var(--space-3)}
+.andrew-block .credentials{font-size:var(--fs-body-sm);color:var(--muted);font-style:italic;margin-top:var(--space-2)}
+
+/* CTA */
+.cta-box{background:linear-gradient(135deg,var(--navy) 0%,var(--role) 100%);border-radius:var(--radius-lg);padding:var(--space-10) var(--space-8);text-align:center;color:var(--white);max-width:800px;margin:var(--space-8) auto 0}
+.cta-box h2{color:var(--white);margin-bottom:var(--space-2)}
+.cta-box p{color:var(--white);font-size:var(--fs-body-lg);margin-bottom:var(--space-6)}
+.cta-book-btn{background:var(--amber);color:var(--navy);border:none;padding:var(--space-3) var(--space-8);border-radius:var(--radius-lg);font-family:inherit;font-size:var(--fs-body-lg);font-weight:var(--fw-heavy);cursor:pointer;min-height:48px}
+.next-steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-4);margin-top:var(--space-6);text-align:left}
+.next-step-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius-lg);padding:var(--space-4)}
+.next-step-card h4{color:var(--white);font-size:var(--fs-body);font-weight:var(--fw-heavy);margin-bottom:var(--space-1)}
+.next-step-card p{color:var(--white);font-size:var(--fs-body);line-height:1.55;margin-bottom:0}
+.cta-box p.share-nudge{margin:var(--space-6) 0 0;font-size:var(--fs-body-sm);color:var(--white)}
+
+/* FAQ */
+.faq-section{max-width:800px;margin:0 auto}
+.acc-item{background:var(--white);border-radius:var(--radius-lg);border:1px solid var(--rule);margin-bottom:var(--space-2);overflow:hidden}
+.acc-btn{width:100%;text-align:left;background:none;border:none;padding:var(--space-4) var(--space-5);font-size:var(--fs-body-lg);font-weight:var(--fw-bold);color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--space-3);font-family:inherit}
+.acc-btn::after{content:"+";font-size:var(--fs-h3);font-weight:var(--fw-bold);color:var(--teal);transition:transform .2s}
+.acc-btn[aria-expanded="true"]::after{transform:rotate(45deg)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.acc-body.open{max-height:1200px}
+.acc-body-inner{padding:0 var(--space-5) var(--space-4);font-size:var(--fs-body);line-height:var(--lh-body);color:var(--body)}
+
+/* EMAIL CHOOSER (gps-ai-contact-and-cta-standards Reference 02) */
+#email-overlay{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.45);align-items:center;justify-content:center}
+#email-overlay.open{display:flex}
+.email-modal{background:var(--white);border-radius:var(--radius-lg);padding:var(--space-6);width:min(340px,92vw);box-shadow:var(--shadow-lg)}
+.email-modal-head{font-size:var(--fs-body-lg);font-weight:var(--fw-heavy);color:var(--navy);margin-bottom:var(--space-1)}
+.email-modal-addr{font-size:var(--fs-body-sm);color:var(--muted);margin-bottom:var(--space-4);word-break:break-all}
+.email-modal-opts{display:flex;flex-direction:column;gap:var(--space-2);margin-bottom:var(--space-3)}
+.email-opt{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4);border-radius:var(--radius-lg);border:1px solid var(--rule);background:var(--white);cursor:pointer;font-size:var(--fs-body);font-weight:var(--fw-semibold);color:var(--navy);text-decoration:none;font-family:inherit;text-align:left;width:100%;min-height:44px}
+.email-opt:hover{border-color:var(--teal);background:var(--navy-lt);color:var(--navy)}
+.email-opt-icon{width:22px;height:22px;flex-shrink:0;border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-size:var(--fs-body-lg)}
+#email-copy-confirm{display:none;font-size:var(--fs-body-sm);color:var(--good);background:var(--good-lt);border-radius:var(--radius-md);padding:var(--space-2) var(--space-3);text-align:center;margin-bottom:var(--space-3)}
+.email-cancel{width:100%;padding:var(--space-2);background:transparent;border:none;font-size:var(--fs-body-sm);color:var(--muted);cursor:pointer;font-family:inherit;border-radius:var(--radius-md);min-height:44px}
+.email-cancel:hover{background:var(--light);color:var(--body)}
+
+/* FOOTER */
+footer{background:var(--navy);color:rgba(255,255,255,.82);text-align:center;padding:var(--space-6);font-size:var(--fs-caption)}
+footer p.footer-version{margin-top:var(--space-1)}
+
+/* PDF BUTTON */
+#download-pdf-btn{position:fixed;right:var(--space-5);bottom:var(--space-5);z-index:900;display:inline-flex;align-items:center;gap:var(--space-2);background:var(--navy);color:var(--white);border:none;padding:var(--space-3) var(--space-4);border-radius:var(--radius-pill);font-family:inherit;font-size:var(--fs-body-sm);font-weight:var(--fw-heavy);cursor:pointer;box-shadow:var(--shadow-md);min-height:44px}
+#download-pdf-btn:hover{box-shadow:var(--shadow-lg)}
+
+.section-intro{font-size:var(--fs-body-lg);color:var(--body);margin-bottom:var(--space-4);line-height:var(--lh-body)}
+
+/* V3 STRUCTURES */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[id]{scroll-margin-top:64px}
+.jump-row{max-width:800px;margin:0 auto var(--space-5);text-align:center;font-size:var(--fs-body-sm);color:var(--muted)}
+.jump-row a{font-weight:var(--fw-semibold);white-space:nowrap}
+.sample-table-wrap{max-width:800px;margin:var(--space-6) auto 0;background:var(--white);border:1px solid var(--rule);border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6);overflow-x:auto}
+.sample-note{font-size:var(--fs-caption);color:var(--muted);font-style:italic;margin-bottom:var(--space-3)}
+table.sample{width:100%;border-collapse:collapse;font-size:var(--fs-body-sm);min-width:560px}
+.sample th{text-align:left;padding:var(--space-2) var(--space-3);background:var(--navy-lt);color:var(--navy);font-size:var(--fs-label);font-weight:var(--fw-heavy);text-transform:uppercase;letter-spacing:1px}
+.sample td{padding:var(--space-2) var(--space-3);border-top:1px solid var(--rule);vertical-align:top;line-height:1.5}
+.risk-high{color:var(--bad);font-weight:var(--fw-heavy)}.risk-med{color:var(--warn);font-weight:var(--fw-heavy)}.risk-low{color:var(--good);font-weight:var(--fw-heavy)}
+.selfcheck-box{background:var(--white);border:1px solid var(--rule);border-radius:var(--radius-lg);padding:var(--space-6);max-width:800px;margin:var(--space-5) auto 0}
+.check-item{display:flex;gap:var(--space-3);align-items:flex-start;padding:var(--space-2) 0;font-size:var(--fs-body);line-height:1.55;cursor:pointer}
+.check-item input{margin-top:var(--space-1);width:18px;height:18px;accent-color:var(--teal);flex-shrink:0;cursor:pointer}
+.selfcheck-score{margin-top:var(--space-5);background:var(--navy-lt);border:1px solid var(--teal);border-radius:var(--radius-lg);padding:var(--space-4) var(--space-5);font-size:var(--fs-body);line-height:1.6}
+.selfcheck-score strong{color:var(--navy)}
+.score-bands{margin-top:var(--space-4);font-size:var(--fs-body);color:var(--body);line-height:1.65}
+.qw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-5);max-width:980px;margin:var(--space-5) auto 0}
+.qw-card{background:var(--white);border:1px solid var(--rule);border-left:4px solid var(--role);border-radius:var(--radius-lg);padding:var(--space-6)}
+.qw-card p{font-size:var(--fs-body);color:var(--body);line-height:1.65;margin-top:var(--space-1)}
+.qw-card .qw-time{display:inline-block;background:var(--role-lt);color:var(--navy);font-size:var(--fs-caption);font-weight:var(--fw-heavy);border-radius:var(--radius-pill);padding:2px var(--space-3);margin-top:var(--space-3)}
+.leave-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-4);max-width:800px;margin:var(--space-5) auto 0}
+.leave-card{background:var(--white);border:1px solid var(--rule);border-radius:var(--radius-lg);padding:var(--space-4) var(--space-5);font-size:var(--fs-body);line-height:1.6}
+.leave-card strong{display:block;color:var(--navy);font-size:var(--fs-body-lg);margin-bottom:var(--space-1)}
+@media(max-width:768px){.qw-grid,.leave-grid{grid-template-columns:1fr}}
+@media print{.selfcheck-box,.qw-card,.leave-card{page-break-inside:avoid}.qw-grid,.leave-grid{display:block !important}.jump-row,#sc-score{display:none !important}.sample-table-wrap{page-break-inside:avoid}}
+
+/* RESPONSIVE (gps-ai-html-design-system references/responsive.md Section 12) */
+@media(max-width:768px){
+  .stats-strip,.research-grid,.ffwa-grid,.swot-grid,.stakes-grid,.scenarios-grid,.next-steps-grid{grid-template-columns:1fr}
+  .clarity-row{grid-template-columns:repeat(4,1fr)}
+  section{padding:var(--space-10) var(--space-6)}
+  .cta-box{padding:var(--space-8) var(--space-6)}
+}
+@media(max-width:480px){
+  body{font-size:15px}
+  *{word-break:break-word}
+  section{padding:var(--space-8) var(--space-4)}
+  .clarity-row{grid-template-columns:repeat(2,1fr)}
+  .hero{padding:var(--space-10) var(--space-4) var(--space-8)}
+  .hero-actions,.inline-cta{flex-direction:column;align-items:stretch}
+  .hero-btn,.inline-cta-btn,.cta-book-btn{width:100%;min-height:52px;white-space:normal}
+  .research-card p,.step-body p,.imp-body p,.scenario-card p,.mandate-item,.check-item,.acc-body-inner,.sample td{font-size:var(--fs-body)}
+  .nav-brand{font-size:var(--fs-body-sm)}
+  #email-overlay{align-items:flex-end}
+  .email-modal{width:100%;max-width:100%;border-radius:var(--radius-lg) var(--radius-lg) 0 0;padding:var(--space-6) var(--space-5) var(--space-8)}
+  .email-modal-addr{word-break:break-all}
+  #download-pdf-btn span{display:none}#download-pdf-btn{padding:var(--space-3)}
+}
+@media(hover:none) and (pointer:coarse){
+  .nav-book-btn,.hero-btn,.cta-book-btn,.inline-cta-btn,.acc-btn{min-height:44px;min-width:44px}
+  .email-opt:hover{border-color:var(--rule);background:var(--white)}
+  .email-opt:active{background:var(--navy-lt);border-color:var(--teal)}
+  .acc-btn:active{background:var(--light)}
+  /* tap feedback never fades (gps-ai-html-design-system responsive 7.10): navy ring on amber, navy fill on teal, white border and underline on the see-through button */
+  .hero-btn-primary:active,.cta-book-btn:active,.nav-book-btn:active,.inline-cta.on-dark .inline-cta-btn:active{box-shadow:inset 0 0 0 3px var(--navy)}
+  .hero-btn-secondary:active{border-color:var(--white);text-decoration:underline;text-underline-offset:3px}
+  .inline-cta.on-light .inline-cta-btn:active{background:var(--navy);color:var(--white)}
+  .nav-book-btn:hover:not(:active){box-shadow:none}
+}
+@media print{
+  @page{ size:A4 portrait; margin:18mm 16mm 24mm 16mm; }
+  body{ background:#fff; color:#000; font-size:11pt; }
+  nav, #download-pdf-btn, #nav-book-btn, #hero-book-btn,
+  #mandate-book-btn, #swot-book-btn, #cta-book-btn,
+  .hero-actions, .cta-box, .inline-cta, #email-overlay{ display:none !important; }
+  .hero{ page-break-after:always; }
+  /* dark areas print black on white: printers usually drop dark backgrounds (gps-ai-html-design-system responsive 7.12) */
+  .hero, .clarity-strip, footer{ background:#fff !important; color:#000 !important; border:1px solid #999; }
+  .hero *, .clarity-strip *, footer *{ color:#000 !important; }
+  .step-num, .imp-num{ background:#fff !important; color:#000 !important; border:1px solid #999; }
+  .clarity-card{ border-color:#999 !important; }
+  .summary-card, .research-card, .ffwa-card, .stat,
+  .swot-cell, .scenario-card, .stakes-card, .imp-item,
+  .andrew-block, .clarity-strip, .acc-item, .next-step-card{
+    page-break-inside:avoid;
+  }
+  .research-grid, .ffwa-grid, .swot-grid, .stakes-grid,
+  .stats-strip, .clarity-row, .next-steps-grid{ display:block !important; }
+  .acc-body{ max-height:none !important; display:block !important; }
+  .acc-btn{ pointer-events:none; }
+  body::after{
+    content:"GPS-AI · Andrew Cooke · andrew.cooke@business-gps.com.au · gps-ai.com.au · Bunbury / Perth, WA";
+    position:fixed; bottom:6mm; left:0; right:0;
+    text-align:center; font-size:8pt; color:#555;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="nav-brand">GPS-AI &middot; IT Manager AI Briefing</div>
+  <button class="nav-book-btn" id="nav-book-btn">Book a Discovery Session</button>
+</nav>
+
+<!-- ── HERO ── -->
+<div class="hero">
+  <div class="hero-badge">💻 For IT Managers &amp; Heads of Technology</div>
+  <h1>AI Is Now an IT Governance Issue - Not Just a Tech Decision</h1>
+  <p>Four in five SME employees who use AI bring their own tools to work - so shadow AI is almost certainly already in your network. This briefing gives you the governance framework, the risk map, a self-check, and the first moves you can make this week.</p>
+  <p class="hero-date">Briefing current as at June 2026</p>
+  <div class="hero-actions">
+    <button class="hero-btn hero-btn-primary" id="hero-book-btn">Book a Free 30-Min Session</button>
+    <button class="hero-btn hero-btn-secondary" onclick="openEmail(CONTACT.email,'IT Manager AI Briefing - Discovery Session')">Email Andrew &rarr;</button>
+  </div>
+</div>
+
+<!-- ── SUMMARY ── -->
+<section>
+  <div class="container">
+    <div class="jump-row">On this page: <a href="#self-check">Two-minute self-check</a> &middot; <a href="#mandate">Your legal mandate</a> &middot; <a href="#quick-wins">This week's moves</a> &middot; <a href="#board-brief">Brief your board</a> &middot; <a href="#faq">FAQ</a></div>
+    <div class="summary-card">
+      <p>Every week, another employee signs up for a free AI tool using their work email. Every week, your data boundary gets a little more porous. As the IT Manager, you are now the de facto AI gatekeeper - whether or not anyone gave you that title.</p>
+      <p>GPS-AI works with IT leaders in mid-size Australian businesses to build governance frameworks that are practical, not paralysing. We help you move from reactive firefighting to a structured AI strategy that protects the business, earns board confidence, and positions technology as a strategic enabler - not a risk centre.</p>
+    </div>
+
+    <!-- ── STATS ── -->
+    <div class="stats-strip">
+      <div class="stat"><div class="stat-num">80%</div><div class="stat-label">of AI users in small and mid-size businesses bring their own AI tools to work</div><div class="stat-source">Microsoft &amp; LinkedIn Work Trend Index, 2024</div></div><div class="stat"><div class="stat-num">1 in 3</div><div class="stat-label">data breaches involve 'shadow data' held outside managed systems</div><div class="stat-source">IBM Cost of a Data Breach Report, 2024</div></div><div class="stat"><div class="stat-num">US$4.88M</div><div class="stat-label">global average cost of a data breach - an all-time high</div><div class="stat-source">IBM Cost of a Data Breach Report, 2024</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── RESEARCH ── -->
+<section class="tight-top">
+  <div class="container">
+    <h2>What the Research Says</h2>
+    <div class="research-grid">
+      <div class="research-card"><h3>Shadow AI Is Harder to Find - and Costlier</h3><p>Breaches involving 'shadow data' take 26% longer to identify and cost around 16% more than average (IBM, 2024). The tools you cannot see are precisely the ones doing the damage.</p></div><div class="research-card"><h3>Governance Gaps Are Career-Limiting</h3><p>When a data incident traces back to an unvetted AI tool, the IT Manager is the first person asked why it was allowed. Having no AI usage policy is not a defence.</p></div><div class="research-card"><h3>Boards Want AI Confidence, Not Just Controls</h3><p>Directors increasingly expect IT leaders to articulate AI risk in business terms - not just block tools. The IT Manager who frames governance as an enabler earns strategic credibility.</p></div><div class="research-card"><h3>The Technology Is Outpacing the Policy</h3><p>A new AI capability ships every week. Static acceptable-use policies are obsolete within months. IT needs a living governance framework that adapts without constant rewrites.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── SELF-CHECK (v3) ── -->
+<section class="tight-top" id="self-check">
+  <div class="container">
+    <h2>Your Two-Minute Self-Check</h2>
+    <p class="section-intro">Ten statements. Tick the ones that are true of your organisation today - honestly. Your score updates as you go, and the bands below tell you what it means.</p>
+    <div class="selfcheck-box">
+      <label class="check-item"><input type="checkbox" onchange="scScore()"> We maintain a current list of every AI tool in use across the business - sanctioned and unsanctioned.</label>
+      <label class="check-item"><input type="checkbox" onchange="scScore()"> We have a written AI acceptable-use policy that staff have actually seen.</label>
+      <label class="check-item"><input type="checkbox" onchange="scScore()"> Staff know which categories of data must never be entered into public AI tools.</label>
+      <label class="check-item"><input type="checkbox" onchange="scScore()"> New AI tools go through a defined evaluation before anyone uses them with company data.</label>
+      <label class="check-item"><input type="checkbox" onchange="scScore()"> We know which of our existing vendors have added AI features to products we already use.</label>
+      <label class="check-item"><input type="checkbox" onchange="scScore()"> AI risk appears on our corporate risk register.</label>
+      <label class="check-item"><input type="checkbox" onchange="scScore()"> One named person is clearly accountable for AI governance.</label>
+      <label class="check-item"><input type="checkbox" onchange="scScore()"> We have run at least one governed AI pilot with defined success metrics.</label>
+      <label class="check-item"><input type="checkbox" onchange="scScore()"> The board or executive receives regular reporting on AI use and risk.</label>
+      <label class="check-item"><input type="checkbox" onchange="scScore()"> We could evidence our AI governance posture to a client or auditor today.</label>
+      <div class="selfcheck-score" id="sc-score" aria-live="polite"><strong>Score: 0 / 10.</strong> Tick the statements above to see where you stand.</div>
+      <div class="score-bands"><strong>8-10:</strong> You are ahead of most - the next step is formalising what you have built, and <a href="#how-we-help">ISO/IEC 42001</a> is within reach. &nbsp;<strong>4-7:</strong> Typical for a mid-size business - the gaps are real but <a href="#faq-90day">addressable inside 90 days</a>. &nbsp;<strong>0-3:</strong> You are exposed - start with the <a href="#quick-wins">three moves further down this page</a> this week, not this quarter.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FFWA ── -->
+<section>
+  <div class="container">
+    <h2>Frustrations, Fears, Wants &amp; Aspirations</h2>
+    <p class="section-intro">What IT Managers tell us they are actually experiencing - and where GPS-AI specifically intervenes. If even three of these sound familiar, the rest of this page was written for you.</p>
+    <div class="ffwa-grid">
+      <div class="ffwa-card frustrations">
+        <h3>😤 Frustrations</h3>
+        <ul><li>Shadow AI proliferating across departments with no visibility</li><li>Vendor promises that don't survive first contact with your infrastructure</li><li>Security policies that block innovation and make IT the 'department of no'</li><li>Staff adopting AI tools faster than you can assess or approve them</li><li>No clear AI governance framework - every decision is ad hoc</li></ul>
+        <div class="gps-response"><span>GPS-AI:</span> We run a Shadow AI Audit and build a living Acceptable Use Policy that balances security with speed - so you stop playing catch-up.</div>
+      </div>
+      <div class="ffwa-card fears">
+        <h3>😰 Fears</h3>
+        <ul><li>A data breach traced back to an AI tool you didn't know existed</li><li>Being held personally accountable for AI governance failures</li><li>Choosing the wrong platform and locking the business into a dead end</li><li>Your team lacking the skills to evaluate AI tools competently</li><li>AI regulation changing faster than you can update policy</li></ul>
+        <div class="gps-response"><span>GPS-AI:</span> GPS-AI's governance-first approach means every tool is assessed before deployment. We build your AI risk register and train your team to evaluate, not just react.</div>
+      </div>
+      <div class="ffwa-card wins">
+        <h3>🏆 Wants</h3>
+        <ul><li>A clear AI governance framework endorsed by the board</li><li>Visibility over every AI tool in use across the organisation</li><li>A structured evaluation process for new AI requests</li><li>Confidence that your data boundaries are secure and auditable</li><li>IT positioned as a strategic AI enabler, not a blocker</li></ul>
+        <div class="gps-response"><span>GPS-AI:</span> The C.L.A.R.I.T.Y. framework gives you exactly this: a stage-gated path from audit to policy to pilot to documented wins that earn board endorsement.</div>
+      </div>
+      <div class="ffwa-card aspirations">
+        <h3>🚀 Aspirations</h3>
+        <ul><li>AI strategy that IT co-owns with the executive team</li><li>Recognised internally as the leader who made AI safe and practical</li><li>A technology function that attracts talent because of its AI maturity</li><li>Infrastructure and governance ready for agentic AI when it arrives</li><li>ISO/IEC 42001 certification as proof of world-class AI governance</li></ul>
+        <div class="gps-response"><span>GPS-AI:</span> GPS-AI's ISO/IEC 42001 pathway gives you the governance credential. We help you build the AI Council, write the policy suite, and position IT as the strategic function it should be.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── HELP STEPS ── -->
+<section id="how-we-help">
+  <div class="container">
+    <h2>How GPS-AI Helps You Get Real Results, Safely</h2>
+    <div class="help-steps">
+      <div class="help-step"><div class="step-num">1</div><div class="step-body"><h3>Shadow AI Audit</h3><p>We map every AI tool currently in use across your organisation - sanctioned and unsanctioned - and score each for data risk, compliance exposure, and business value.</p></div></div><div class="help-step"><div class="step-num">2</div><div class="step-body"><h3>AI Governance Framework</h3><p>A living Acceptable Use Policy, tool evaluation criteria, and escalation pathways - practical enough to use on Monday morning, robust enough to survive an audit.</p></div></div><div class="help-step"><div class="step-num">3</div><div class="step-body"><h3>AI Literacy Programme</h3><p>Role-specific training for your IT team and key stakeholders. Not 'what is AI' - but how to evaluate, procure, and govern AI tools competently.</p></div></div><div class="help-step"><div class="step-num">4</div><div class="step-body"><h3>Pilot Design &amp; Stage-Gate</h3><p>We scope your first AI pilot with clear success metrics, data boundaries, and a kill switch. No open-ended experiments.</p></div></div><div class="help-step"><div class="step-num">5</div><div class="step-body"><h3>Risk Register &amp; Board Reporting</h3><p>A living AI risk register that feeds directly into your board reporting cycle. Risks quantified, mitigations documented, progress tracked.</p></div></div><div class="help-step"><div class="step-num">6</div><div class="step-body"><h3>ISO/IEC 42001 Readiness</h3><p>For organisations ready to formalise: we build the AI Management System documentation and prepare you for certification.</p></div></div>
+    </div>
+    <div class="clarity-strip">
+      <div class="clarity-strip-title">The GPS-AI C.L.A.R.I.T.Y. Framework - How We Work</div>
+      <p class="clarity-strip-intro">For IT leaders, this means a structured path from chaos to confidence. We clarify your real governance gaps, build literacy before capability, align AI policy to your security strategy, and yield documented wins that give you board-level credibility. No shortcuts. No guesswork.</p>
+      <div class="clarity-row">
+        <div class="clarity-card"><span class="clarity-letter">C</span><span class="clarity-name">Clarify</span><span class="clarity-desc">Define the problem, not the platform</span></div>
+        <div class="clarity-card"><span class="clarity-letter">L</span><span class="clarity-name">Learn</span><span class="clarity-desc">Build literacy before capability</span></div>
+        <div class="clarity-card"><span class="clarity-letter">A</span><span class="clarity-name">Align</span><span class="clarity-desc">Connect AI to your strategy</span></div>
+        <div class="clarity-card"><span class="clarity-letter">R</span><span class="clarity-name">Reinforce</span><span class="clarity-desc">Governance as enabler</span></div>
+        <div class="clarity-card"><span class="clarity-letter">I</span><span class="clarity-name">Invest</span><span class="clarity-desc">People, not just tools</span></div>
+        <div class="clarity-card"><span class="clarity-letter">T</span><span class="clarity-name">Test</span><span class="clarity-desc">Stage-gate pilots</span></div>
+        <div class="clarity-card"><span class="clarity-letter">Y</span><span class="clarity-name">Yield</span><span class="clarity-desc">Share wins, build momentum</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MANDATE ── -->
+<section id="mandate">
+  <div class="container">
+    <h2>Your AI Mandate - What the Law Already Expects</h2>
+    <p class="section-intro">Six obligations, triaged: the first two apply to almost every business your size; the rest depend on your sector and data. None of them is waiting for AI-specific legislation to arrive.</p>
+    <div class="mandate-list">
+      <div class="mandate-item"><strong>Privacy Act 1988 (APPs):</strong> AI tools processing personal information must comply with the Australian Privacy Principles. Your organisation is liable for data handled by third-party AI services.</div><div class="mandate-item"><strong>Notifiable Data Breaches Scheme:</strong> If an AI tool causes a data breach affecting personal information, you must notify the OAIC and affected individuals. 'We didn't know the tool existed' is not a valid defence.</div><div class="mandate-item"><strong>Consumer Data Right (CDR):</strong> Organisations in designated sectors must ensure AI systems handling CDR data meet accreditation and consent requirements.</div><div class="mandate-item"><strong>WHS Act 2011 - Psychosocial Hazards:</strong> AI-driven monitoring, performance management, or workload allocation can create psychosocial risks. IT infrastructure enabling these tools carries WHS obligations.</div><div class="mandate-item"><strong>Corporations Act s.180 - Director Duties:</strong> Directors must exercise due diligence over AI risk. IT Managers are often the first source of assurance the board relies on.</div><div class="mandate-item"><strong>APRA CPS 234 (if applicable):</strong> For regulated entities, AI tools touching information assets must meet APRA's information security standard - including third-party AI services.</div>
+    </div>
+    <div class="inline-cta on-light">
+      <p class="inline-cta-text">Not sure where your organisation stands against these obligations? Let's map it together.</p>
+      <button class="inline-cta-btn" id="mandate-book-btn">Book a Free 30-Min Session &rarr;</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── QUICK WINS (v3) ── -->
+<section class="tight-top" id="quick-wins">
+  <div class="container">
+    <h2>Three Moves You Can Make This Week - No Consultant Required</h2>
+    <p class="section-intro">Use these whether or not we ever speak. They are the genuine first steps of the work, and each one makes the next conversation - with your executive, your board, or with us - better informed.</p>
+    <div class="qw-grid">
+      <div class="qw-card"><h3>1. Pull your OAuth and SSO app report</h3><p>In Microsoft 365 (Entra &rarr; Enterprise applications) or Google Workspace (Security &rarr; API controls &rarr; App access), export the list of third-party apps staff have authorised against their work accounts. The AI tools you did not know about are in that list. That export is the seed of your shadow AI register.</p><span class="qw-time">~30 minutes</span></div>
+      <div class="qw-card"><h3>2. Issue a one-page interim AI note</h3><p>Do not wait for the full policy. Send staff one page: which tools are approved today, which data must never be pasted into public AI tools (client records, personal information, credentials, commercials), and who to ask before adopting something new. Imperfect guidance now beats perfect guidance after an incident.</p><span class="qw-time">~1 hour</span></div>
+      <div class="qw-card"><h3>3. Ask your top three vendors the AI question</h3><p>Email your three most data-sensitive vendors: "Have AI features been added to the product we use? Is our data used for model training, and where is it processed?" Vendor AI creep is how AI enters your environment without anyone choosing it - their answers belong in your risk register.</p><span class="qw-time">~20 minutes</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SWOT ── -->
+<section>
+  <div class="container">
+    <h2>Your AI SWOT - IT Manager Perspective</h2>
+    <div class="swot-grid">
+      <div class="swot-cell"><h3>💪 Strengths</h3><ul><li>Technical authority to set AI tool standards and access controls</li><li>Visibility across systems, data flows, and integration points</li><li>Existing security and governance infrastructure to extend to AI</li><li>Trusted adviser status with executive leadership on technology risk</li></ul></div>
+      <div class="swot-cell"><h3>⚠️ Weaknesses</h3><ul><li>Limited capacity - AI governance competes with BAU infrastructure demands</li><li>Skills gap - team trained on traditional IT, not AI evaluation and governance</li><li>No formal AI policy - every decision is ad hoc and undocumented</li><li>Perception as a cost centre, not a strategic function</li></ul></div>
+      <div class="swot-cell"><h3>💡 Opportunities</h3><ul><li>Position IT as the AI governance authority across the business</li><li>Build an AI Council with cross-functional representation</li><li>Demonstrate measurable value through governed AI pilots</li><li>Achieve ISO/IEC 42001 certification - a significant competitive differentiator</li></ul></div>
+      <div class="swot-cell"><h3>⚡ Threats</h3><ul><li>Shadow AI expanding faster than IT can assess or control</li><li>A data breach traced to an unvetted AI tool - career-defining risk</li><li>Vendor lock-in from hasty AI platform decisions made by other departments</li><li>Regulatory change (EU AI Act flow-through, Australian AI mandatory guardrails) catching you unprepared</li></ul></div>
+    </div>
+    <div class="inline-cta on-dark">
+      <p class="inline-cta-text on-dark-text">Your SWOT picture becoming clearer? A Discovery Session turns this analysis into a concrete action plan.</p>
+      <button class="inline-cta-btn" id="swot-book-btn">Book Your 30-Min Session &rarr;</button>
+    </div>
+  </div>
+</section>
+
+<!-- ── STAKES ── -->
+<section>
+  <div class="container">
+    <h2>What's at Stake</h2>
+    <div class="stakes-grid">
+      <div class="stakes-card good"><h3>✅ If You Act Now</h3><p>You establish AI governance before a breach forces it. IT earns a seat at the strategy table. The board sees you as the leader who made AI safe and practical. Your team develops AI evaluation skills that make them more valuable. Pilots deliver measurable results because they were governed from day one.</p></div>
+      <div class="stakes-card bad"><h3>❌ If You Wait</h3><p>Shadow AI proliferates until an incident forces a crisis response. IT becomes the scapegoat for AI governance failures it was never resourced to prevent. The board loses confidence. Talent leaves for organisations with clearer AI strategies. You spend the next two years cleaning up what could have been prevented in two months.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── IMPERATIVES ── -->
+<section>
+  <div class="container">
+    <h2>Five Imperatives for IT Managers</h2>
+    <div class="imp-item"><span class="imp-num">1</span><div class="imp-body"><h3>Run a Shadow AI Audit</h3><p>Map every AI tool in use across the business - sanctioned and unsanctioned. You cannot govern what you cannot see. GPS-AI provides the audit methodology and risk-scoring framework.</p></div></div><div class="imp-item"><span class="imp-num">2</span><div class="imp-body"><h3>Establish an AI Acceptable Use Policy</h3><p>A living policy document that covers tool evaluation criteria, data classification rules, approved use cases, and escalation pathways. GPS-AI writes this with you, not for you.</p></div></div><div class="imp-item"><span class="imp-num">3</span><div class="imp-body"><h3>Build AI Evaluation Capability in Your Team</h3><p>Train your IT staff to assess AI tools against security, privacy, integration, and business-value criteria. GPS-AI's AI Literacy Programme is role-specific and practical.</p></div></div><div class="imp-item"><span class="imp-num">4</span><div class="imp-body"><h3>Scope and Govern Your First AI Pilot</h3><p>Choose a high-value, low-risk use case. Define success metrics, data boundaries, and a stage gate. GPS-AI designs the pilot so it produces evidence, not just enthusiasm.</p></div></div><div class="imp-item"><span class="imp-num">5</span><div class="imp-body"><h3>Create an AI Council with Board Reporting</h3><p>Establish cross-functional AI governance with IT as the secretariat. Build a risk register that feeds the board cycle. GPS-AI provides the AI Council playbook and reporting templates.</p></div></div>
+  </div>
+</section>
+
+
+<!-- ── BOARD BRIEF (v3) ── -->
+<section class="tight-top" id="board-brief">
+  <div class="container">
+    <h2>Taking This Upward - Briefing Your CEO and Board</h2>
+    <p class="section-intro">The hardest part of this job is often translation. Here is the four-point version of this briefing in the language your executive and board need to hear - use it in your next leadership meeting.</p>
+    <div class="mandate-list">
+      <div class="mandate-item"><strong>The exposure:</strong> "Staff are already using AI tools with company data - across most businesses our size, four in five AI users bring their own tools. Our current controls were not designed for this, and a breach traced to an unvetted tool is a notifiable event."</div>
+      <div class="mandate-item"><strong>The duty:</strong> "Directors' due-diligence obligations under the Corporations Act extend to foreseeable AI risk. The board will be asked what oversight it had - and IT is the first source of assurance it relies on."</div>
+      <div class="mandate-item"><strong>The ask:</strong> "I need a mandate and modest resourcing to run a shadow AI audit, issue an acceptable-use policy, and stand up light-weight AI governance - a 90-day programme, not a transformation project."</div>
+      <div class="mandate-item"><strong>The upside:</strong> "Done early, this is a commercial asset: governed AI adoption is faster than ad hoc use, clients are starting to ask about AI governance in vendor assessments, and a certifiable standard (ISO/IEC 42001) is available when we are ready."</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SCENARIOS ── -->
+<section>
+  <div class="container">
+    <h2>Three Scenarios - Where This Is Heading</h2>
+    <div class="scenarios-grid">
+      <div class="scenario-card"><div class="year">2027</div><h3>AI Governance as Procurement Criterion</h3><p>Major clients and partners are already starting to ask for evidence of AI governance in vendor assessments - by 2027 it is standard practice. Organisations without a documented AI policy lose tenders.</p><div class="planning-q">Can you demonstrate your AI governance posture to a prospective client today?</div></div><div class="scenario-card"><div class="year">2028</div><h3>Agentic AI Hits Enterprise IT</h3><p>AI agents that take autonomous actions across systems - booking, ordering, approving - arrive in mainstream enterprise tools. IT teams without governance frameworks face exponentially larger attack surfaces.</p><div class="planning-q">Is your infrastructure ready for AI systems that act, not just recommend?</div></div><div class="scenario-card"><div class="year">2029+</div><h3>AI Governance Officers Become Mandatory</h3><p>Australian regulators follow the EU's lead towards designated AI accountability roles. IT Managers who built governance early are positioned for these roles. Those who didn't are scrambling to retrofit.</p><div class="planning-q">Will you be leading AI governance - or catching up to it?</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ANDREW ── -->
+<section>
+  <div class="container">
+    <div class="andrew-block">
+      <h3>Who Is Andrew Cooke?</h3>
+      <p>Andrew works with IT leaders who know AI governance can't wait but aren't sure where to start.</p>
+      <p>Andrew Cooke is the Founder and Managing Director of GPS-AI (Growth &amp; Profit Solutions AI), a boutique AI transformation and governance consultancy based in Bunbury/Perth, Western Australia. He brings 40 years of cross-sector experience across IBM, Oracle, Ernst &amp; Young and Australian SMEs, holds an MBA from London Business School, is a Graduate of the Australian Institute of Company Directors (GAICD), and is an ISO/IEC 42001 AI Management Systems Lead Implementer. Andrew is a keynote speaker for CA ANZ, CPA Australia, IPA, AICD, RDA, Innovative Industries of the Future 2026 (iiF2026), South Regional TAFE and Mindshop International, and has been published in Accountants Daily, Lawyers Weekly and The Brief (the Law Society of WA).</p>
+      <div class="credentials">Founder &amp; Managing Director, GPS-AI &middot; Bunbury / Perth, Western Australia</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── LEAVE-BEHIND (v3) ── -->
+<section class="tight-top">
+  <div class="container">
+    <h2>What an Engagement Actually Leaves Behind</h2>
+    <p class="section-intro">Not slideware. A typical 90-day GPS-AI engagement for a mid-size business leaves these working artefacts in your hands - owned by you, usable without us.</p>
+    <div class="leave-grid">
+      <div class="leave-card"><strong>Shadow AI register</strong>Every AI tool in use, risk-scored for data exposure, compliance, and business value - with a remediation priority order.</div>
+      <div class="leave-card"><strong>AI Acceptable Use Policy</strong>A living policy your staff can follow and your auditors can test - tool criteria, data classification rules, escalation paths.</div>
+      <div class="leave-card"><strong>Tool evaluation scorecard</strong>The repeatable framework your team uses to assess every new AI request - so decisions stop being ad hoc.</div>
+      <div class="leave-card"><strong>AI risk register</strong>Quantified risks with owners and mitigations, formatted to drop straight into your existing risk reporting.</div>
+      <div class="leave-card"><strong>Board reporting pack</strong>A one-page template that turns AI activity into the assurance language directors need - refreshed each cycle.</div>
+      <div class="leave-card"><strong>90-day roadmap</strong>Policy, pilot, AI Council, and reporting milestones - sequenced, resourced, and ready to execute.</div>
+    </div>
+    <div class="sample-table-wrap" tabindex="0" role="region" aria-label="Sample shadow AI register">
+      <h3>What artefact #1 looks like in practice</h3>
+      <p class="sample-note">Illustrative rows only - your register is built from your own OAuth/SSO data and workshop findings.</p>
+      <table class="sample">
+        <thead><tr><th scope="col">Tool &amp; use</th><th scope="col">Surfaced via</th><th scope="col">Risk</th><th scope="col">Action</th></tr></thead>
+        <tbody>
+          <tr><td><strong>ChatGPT (free tier)</strong><br>Marketing - drafting client copy</td><td>OAuth app report</td><td class="risk-high">HIGH</td><td>Client data leaving managed systems with no enterprise controls. Migrate users to an approved enterprise tier; brief team on data rules.</td></tr>
+          <tr><td><strong>Otter.ai</strong><br>Operations - meeting transcription</td><td>SSO app list</td><td class="risk-med">MED</td><td>Records client conversations; your consent wording and retention settings have not yet been reviewed. Assess consent, retention configuration, and data location before approving.</td></tr>
+          <tr><td><strong>Copilot in Microsoft 365</strong><br>Finance - report drafting</td><td>Vendor AI question</td><td class="risk-low">LOW</td><td>Operates inside your existing tenancy. Approve, with your data-classification rule applied.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section>
+  <div class="container">
+    <div class="cta-box">
+      <h2>Ready to Move Forward?</h2>
+      <p>Book a 30-minute GPS-AI Discovery Session. No pitch. No obligation. Just a clear-eyed look at where you stand and what to do next.</p>
+      <button class="cta-book-btn" id="cta-book-btn">Book Your Free 30-Min Session &rarr;</button>
+      <div class="next-steps-grid">
+        <div class="next-step-card"><h4>Step 1: Discovery</h4><p>A 30-minute session to map your current AI landscape and identify the highest-priority governance gaps.</p></div><div class="next-step-card"><h4>Step 2: Shadow AI Audit</h4><p>A structured audit of AI tools in use, with risk scoring and a prioritised remediation plan.</p></div><div class="next-step-card"><h4>Step 3: Governance Roadmap</h4><p>A 90-day plan covering policy, pilot, AI Council setup, and board reporting.</p></div>
+      </div>
+      <p class="share-nudge">Know another IT leader wrestling with this? Send them this page - it travels well as a PDF too.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section id="faq">
+  <div class="container faq-section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)" aria-expanded="false">What happens in a 30-minute Discovery Session?</button><div class="acc-body"><div class="acc-body-inner">In 30 minutes, we map your current AI landscape, identify the biggest governance gaps, and outline practical next steps. No pitch, no obligation - just a clear-eyed assessment of where you stand.</div></div></div>
+    <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)" aria-expanded="false">We already have an IT security policy - isn't that enough?</button><div class="acc-body"><div class="acc-body-inner">Traditional IT security policies were not designed for AI-specific risks: model hallucination, training data leakage, prompt injection, vendor model changes. An AI-specific governance layer is needed alongside - not instead of - your existing security framework.</div></div></div>
+    <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)" aria-expanded="false">How much does this cost?</button><div class="acc-body"><div class="acc-body-inner">Every engagement is scoped to your situation. A Shadow AI Audit for a 50-200 person business typically takes 2-3 weeks. We'll give you a clear scope and fixed fee after the Discovery Session.</div></div></div>
+    <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)" aria-expanded="false">Can't we just block AI tools and avoid the risk?</button><div class="acc-body"><div class="acc-body-inner">You can try - but history shows that blocking productive tools drives them underground. The goal is governed adoption, not prohibition. Staff will use AI whether you sanction it or not. Better to lead it than chase it.</div></div></div>
+    <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)" aria-expanded="false">What do you need from us to get started?</button><div class="acc-body"><div class="acc-body-inner">Less than you would expect. For the Discovery Session: nothing but 30 minutes. For a Shadow AI Audit: read-only access to your SSO/OAuth app reports (or the exports themselves), a copy of any existing IT and data policies, and a short workshop with you and one or two stakeholders. We do not need admin access to your systems, and nothing leaves your control.</div></div></div>
+    <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)" aria-expanded="false">How is this different from what our MSP or security provider does?</button><div class="acc-body"><div class="acc-body-inner">Your MSP secures infrastructure; your security provider monitors threats. Neither typically covers AI-specific governance: usage policy, tool evaluation criteria, staff literacy, model and vendor risk, board reporting, and the ISO/IEC 42001 pathway. We work alongside them - the audit output often becomes their work order - but the governance layer is a different discipline, closer to risk and board assurance than to network security.</div></div></div>
+    <div class="acc-item" id="faq-90day"><button class="acc-btn" onclick="toggleAcc(this)" aria-expanded="false">What does the 90-day programme actually look like?</button><div class="acc-body"><div class="acc-body-inner">Weeks 1-3: Shadow AI Audit - your OAuth/SSO exports plus a stakeholder workshop become the risk-scored register. Weeks 3-6: the Acceptable Use Policy is drafted with you and replaces the interim note, with a staff briefing. Weeks 6-10: your first governed pilot runs with metrics and a stage gate. Weeks 8-12: the AI Council stands up and the risk register feeds its first board report. A tangible artefact lands roughly every fortnight - nothing waits for a final reveal.</div></div></div>
+    <div class="acc-item"><button class="acc-btn" onclick="toggleAcc(this)" aria-expanded="false">What if we think we've already had an AI-related incident?</button><div class="acc-body"><div class="acc-body-inner">Triage first, governance second. Contain it - revoke the tool's access. Then assess whether personal information was involved: under the Notifiable Data Breaches scheme you must assess a suspected eligible breach within 30 days, and notify the OAIC and affected individuals as soon as practicable if it qualifies. Document what you find, and get advice before deciding it was 'nothing' - quietly fixing it without assessing the notification duty is the most common mistake. The governance work then follows fast, because the incident has already made your business case.</div></div></div>
+  </div>
+</section>
+
+<!-- ── EMAIL OVERLAY ── -->
+<div id="email-overlay" role="dialog" aria-modal="true" aria-label="Choose email app" onclick="if(event.target===this)closeEmail()">
+  <div class="email-modal">
+    <div class="email-modal-head">Send email via&hellip;</div>
+    <div class="email-modal-addr" id="em-addr"></div>
+    <div class="email-modal-opts">
+      <a class="email-opt" id="em-gmail" target="_blank" rel="noopener noreferrer"><div class="email-opt-icon" style="background:#EA4335;color:#fff;font-weight:800;font-size:12px">G</div>Gmail</a>
+      <a class="email-opt" id="em-yahoo" target="_blank" rel="noopener noreferrer"><div class="email-opt-icon" style="background:#6001D2;color:#fff;font-weight:800;font-size:12px">Y!</div>Yahoo Mail</a>
+      <a class="email-opt" id="em-outlook" target="_blank" rel="noopener noreferrer"><div class="email-opt-icon" style="background:#0078D4;color:#fff;font-weight:700;font-size:12px">O</div>Outlook.com</a>
+      <button class="email-opt" onclick="openDefault()"><div class="email-opt-icon">✉️</div>Default mail app</button>
+      <button class="email-opt" onclick="copyEmail()"><div class="email-opt-icon">📋</div><span id="em-copy-lbl">Copy email address</span></button>
+    </div>
+    <div id="email-copy-confirm">✓ Copied to clipboard</div>
+    <button class="email-cancel" onclick="closeEmail()">Cancel</button>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; Andrew Cooke 2026</p>
+  <p class="footer-version">IT Manager AI Briefing &middot; v3.4 &middot; June 2026</p>
+</footer>
+
+<button id="download-pdf-btn" onclick="window.print()" aria-label="Download as PDF" title="Download this briefing as a PDF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg><span>Download PDF</span></button>
+
+<script>
+const CONTACT={
+  email:'andrew.cooke@business-gps.com.au',
+  calendlyBase:'https://calendly.com/growth-and-profit/gps-ai-discovery-session',
+  website:'https://gps-ai.com.au',
+  name:'Andrew Cooke',
+  titleShort:'Founder & MD, GPS-AI',
+  titleLong:'Founder & Managing Director, GPS-AI',
+  location:'Bunbury / Perth, Western Australia',
+  brand:'GPS-AI'
+};
+const CALENDLY=CONTACT.calendlyBase+'?utm_source=landing&utm_medium=web&utm_campaign=it-manager-briefing';
+
+document.getElementById('nav-book-btn').addEventListener('click',()=>window.open(CALENDLY,'_blank'));
+document.getElementById('hero-book-btn').addEventListener('click',()=>window.open(CALENDLY,'_blank'));
+document.getElementById('mandate-book-btn').addEventListener('click',()=>window.open(CALENDLY,'_blank'));
+document.getElementById('swot-book-btn').addEventListener('click',()=>window.open(CALENDLY,'_blank'));
+document.getElementById('cta-book-btn').addEventListener('click',()=>window.open(CALENDLY,'_blank'));
+
+function toggleAcc(btn){const body=btn.nextElementSibling;const open=btn.getAttribute('aria-expanded')==='true';document.querySelectorAll('.acc-btn').forEach(b=>b.setAttribute('aria-expanded','false'));document.querySelectorAll('.acc-body').forEach(b=>b.classList.remove('open'));if(!open){btn.setAttribute('aria-expanded','true');body.classList.add('open');}}
+
+let _emAddr='',_emSubj='';
+function openEmail(addr,subj){_emAddr=addr;_emSubj=subj||'';const enc=encodeURIComponent(addr),encS=encodeURIComponent(_emSubj);document.getElementById('em-addr').textContent=addr;document.getElementById('em-gmail').href=`https://mail.google.com/mail/?view=cm&to=${enc}&su=${encS}`;document.getElementById('em-yahoo').href=`https://compose.mail.yahoo.com/?to=${enc}&subject=${encS}`;document.getElementById('em-outlook').href=`https://outlook.live.com/mail/0/deeplink/compose?to=${enc}&subject=${encS}`;document.getElementById('email-copy-confirm').style.display='none';document.getElementById('em-copy-lbl').textContent='Copy email address';document.getElementById('email-overlay').classList.add('open');document.body.style.overflow='hidden';}
+function openDefault(){window.open(`mailto:${_emAddr}${_emSubj?'?subject='+encodeURIComponent(_emSubj):''}`);closeEmail();}
+function copyEmail(){navigator.clipboard.writeText(_emAddr).then(()=>{document.getElementById('email-copy-confirm').style.display='block';document.getElementById('em-copy-lbl').textContent='Copied!';setTimeout(closeEmail,1800);}).catch(()=>{const ta=document.createElement('textarea');ta.value=_emAddr;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);document.getElementById('email-copy-confirm').style.display='block';setTimeout(closeEmail,1800);});}
+function closeEmail(){document.getElementById('email-overlay').classList.remove('open');document.body.style.overflow='';}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeEmail();});
+
+/* ── V3 ADDITIONS ── */
+function scScore(){const boxes=document.querySelectorAll('.check-item input');let n=0;boxes.forEach(b=>{if(b.checked)n++;});let msg;if(n>=8){msg='You are ahead of most - formalise it. <a href="#how-we-help">ISO/IEC 42001</a> is within reach.';}else if(n>=4){msg='Typical for a mid-size business - the gaps are <a href="#faq-90day">addressable inside 90 days</a>.';}else{msg='You are exposed - start with <a href="#quick-wins">the three moves below</a> this week.';}document.getElementById('sc-score').innerHTML='<strong>Score: '+n+' / 10.</strong> '+msg;}
+let __lastFocus=null;const __oe=openEmail;openEmail=function(a,s){__lastFocus=document.activeElement;__oe(a,s);const f=document.querySelector('#email-overlay .email-opt');if(f)f.focus();};const __ce=closeEmail;closeEmail=function(){__ce();if(__lastFocus&&__lastFocus.focus){__lastFocus.focus();__lastFocus=null;}};
+
+function openHashFaq(){const id=location.hash.replace('#','');if(!id)return;const item=document.getElementById(id);if(item&&item.classList.contains('acc-item')){const btn=item.querySelector('.acc-btn');if(btn&&btn.getAttribute('aria-expanded')!=='true')toggleAcc(btn);}}
+window.addEventListener('hashchange',openHashFaq);openHashFaq();
+
+</script>
+
+</body>
+</html>

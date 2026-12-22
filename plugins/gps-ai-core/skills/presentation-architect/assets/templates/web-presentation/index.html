@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentation Title</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/white.min.css">
+    <style>
+        /* GPS-AI tokens: copied verbatim from gps-ai-html-design-system Section 2.
+           Colour pairs follow that skill's Section 4 (the only GPS-AI contrast table):
+           amber is a fill or border on light slides, never text; teal text on white only. */
+        :root {
+          /* ── BRAND COLOURS ────────────────────────────────────────── */
+          --navy:       #1F3864;   /* Primary - headers, dark sections    */
+          --teal:       #007C8A;   /* Secondary - CTAs, links, accents    */
+          --amber:      #F5A623;   /* Accent - amber text on --navy only  */
+
+          /* ── SUPPORT COLOURS ──────────────────────────────────────── */
+          --navy-lt:    #EAF0F8;   /* Light navy - callout backgrounds    */
+          --light:      #F4F6F9;   /* Page / card backgrounds             */
+          --body:       #2D3748;   /* All body text                       */
+          --muted:      #64748B;   /* Secondary / caption text            */
+          --rule:       #DDE3EC;   /* Borders and dividers only           */
+          --white:      #FFFFFF;
+
+          /* ── TYPOGRAPHY ───────────────────────────────────────────── */
+          --font-primary:  'Barlow', sans-serif;   /* ONLY GPS-AI font   */
+          --font-mono:     'JetBrains Mono', monospace;  /* Code only    */
+
+          /* ── TYPE SCALE - DESKTOP ─────────────────────────────────── */
+          --fs-display:  36px;
+          --fs-h1:       28px;
+          --fs-h2:       22px;
+          --fs-h3:       18px;
+          --fs-h4:       15px;
+          --fs-body-lg:  15px;
+          --fs-body:     14px;    /* ★ Default - all body/narrative copy  */
+          --fs-body-sm:  13px;
+          --fs-caption:  12px;
+          --fs-label:    10px;    /* UPPERCASE + letter-spacing always    */
+          --fs-micro:    8.5px;   /* Pills, tags - decorative only        */
+
+          /*
+           * MINIMUM BODY TEXT RULE:
+           * --fs-body (14px) is the absolute minimum for narrative text.
+           * --fs-micro and --fs-label are decorative - must always be
+           * UPPERCASE with letter-spacing to maintain legibility.
+           * On mobile body text must INCREASE - see Sections 5 and 7.
+          */
+
+          /* ── LINE HEIGHTS ─────────────────────────────────────────── */
+          --lh-tight:    1.15;
+          --lh-heading:  1.25;
+          --lh-body:     1.75;
+          --lh-relaxed:  1.85;
+
+          /* ── FONT WEIGHTS ─────────────────────────────────────────── */
+          --fw-regular:  400;
+          --fw-medium:   500;
+          --fw-semibold: 600;
+          --fw-bold:     700;
+          --fw-heavy:    800;
+          --fw-black:    900;
+
+          /* ── SPACING - 8px BASE GRID ──────────────────────────────── */
+          --space-1:   4px;
+          --space-2:   8px;
+          --space-3:   12px;
+          --space-4:   16px;
+          --space-5:   20px;
+          --space-6:   24px;
+          --space-8:   32px;
+          --space-10:  40px;
+          --space-12:  48px;
+          --space-16:  64px;
+          --space-20:  80px;
+
+          /* ── BORDER RADIUS ────────────────────────────────────────── */
+          --radius-sm:   2px;
+          --radius-md:   4px;
+          --radius-lg:   8px;
+          --radius-pill: 20px;
+
+          /* ── SHADOWS ──────────────────────────────────────────────── */
+          --shadow-sm:  0 2px 8px rgba(31,56,100,0.10);
+          --shadow-md:  0 4px 20px rgba(31,56,100,0.14);
+          --shadow-lg:  0 8px 48px rgba(0,0,0,0.18);
+        }
+
+        .reveal {
+            --r-main-font: var(--font-primary);
+            --r-heading-font: var(--font-primary);
+            --r-main-color: var(--body);
+            --r-heading-color: var(--navy);
+            --r-link-color: var(--teal);
+            --r-heading-text-transform: none;
+            font-family: var(--font-primary);
+            color: var(--body);
+        }
+
+        .reveal h1, .reveal h2, .reveal h3 {
+            font-family: var(--font-primary);
+            text-transform: none;
+        }
+
+        .reveal h1 {
+            color: var(--navy);
+            font-size: 2.5em;
+            font-weight: var(--fw-bold);
+            margin-bottom: 0.5em;
+        }
+        
+        .reveal h2 {
+            color: var(--navy);
+            font-size: 1.8em;
+            font-weight: var(--fw-bold);
+            margin-bottom: 0.3em;
+        }
+        
+        .reveal h3 {
+            color: var(--teal);
+            font-size: 1.3em;
+            font-weight: var(--fw-semibold);
+        }
+        
+        .reveal ul, .reveal ol {
+            font-size: 0.9em;
+            line-height: 1.6;
+        }
+        
+        .reveal .slide-number {
+            color: var(--white);
+            background-color: var(--navy);
+            padding: var(--space-1) var(--space-2);
+            border-radius: var(--radius-md);
+        }
+        
+        .reveal .highlight {
+            color: var(--teal);
+            font-weight: var(--fw-bold);
+        }
+        
+        .reveal .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2em;
+            align-items: start;
+        }
+        
+        .reveal .emphasis-box {
+            background-color: var(--navy-lt);
+            color: var(--body);
+            padding: 1em;
+            border-left: 4px solid var(--amber);
+            margin: 1em 0;
+        }
+        
+        .reveal .stat {
+            font-size: 2em;
+            color: var(--navy);
+            font-weight: var(--fw-heavy);
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            
+            <!-- Title Slide -->
+            <section>
+                <h1>Presentation Title</h1>
+                <h3>Subtitle or Context</h3>
+                <p>Presenter Name | Date</p>
+            </section>
+            
+            <!-- Agenda/Overview -->
+            <section>
+                <h2>Today's Agenda</h2>
+                <ol>
+                    <li>Context and objectives</li>
+                    <li>Key insights</li>
+                    <li>Recommendations and next steps</li>
+                </ol>
+            </section>
+            
+            <!-- Content Slide Example -->
+            <section>
+                <h2>Key Message Headline</h2>
+                <ul>
+                    <li>First key point with supporting detail</li>
+                    <li>Second key point with supporting detail</li>
+                    <li>Third key point with supporting detail</li>
+                </ul>
+            </section>
+            
+            <!-- Two Column Slide Example -->
+            <section>
+                <h2>Comparison or Dual Concept</h2>
+                <div class="two-column">
+                    <div>
+                        <h3>Left Side</h3>
+                        <ul>
+                            <li>Point one</li>
+                            <li>Point two</li>
+                            <li>Point three</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Right Side</h3>
+                        <ul>
+                            <li>Point one</li>
+                            <li>Point two</li>
+                            <li>Point three</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Data/Stat Slide Example -->
+            <section>
+                <h2>Key Finding Headline</h2>
+                <p class="stat">75%</p>
+                <p>Supporting context for the statistic</p>
+                <div class="emphasis-box">
+                    <strong>Implication:</strong> What this means for the audience
+                </div>
+            </section>
+            
+            <!-- Quote Slide Example -->
+            <section>
+                <blockquote>
+                    "A powerful quote that reinforces your message and resonates with the audience."
+                </blockquote>
+                <p>Attribution</p>
+            </section>
+            
+            <!-- Call to Action / Next Steps -->
+            <section>
+                <h2>Next Steps</h2>
+                <ol>
+                    <li><strong>Action Item 1</strong> - Owner, Timeline</li>
+                    <li><strong>Action Item 2</strong> - Owner, Timeline</li>
+                    <li><strong>Action Item 3</strong> - Owner, Timeline</li>
+                </ol>
+            </section>
+            
+            <!-- Thank You / Q&A -->
+            <section>
+                <h1>Thank You</h1>
+                <h3>Questions?</h3>
+                <p>Contact Information</p>
+            </section>
+            
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            slideNumber: true,
+            transition: 'slide',
+            width: 1280,
+            height: 720,
+            margin: 0.1,
+            
+            // Optional features
+            controls: true,
+            progress: true,
+            center: true,
+            
+            // Plugins can be added here
+        });
+    </script>
+</body>
+</html>

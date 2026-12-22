@@ -1,0 +1,168 @@
+{
+  "_comment": "GPS-AI Sector Intelligence Briefing registry (v2.0, 11 October 2026). One row per sector: accent colour, UTM campaign, audience badge, matrix term, status. No two active sectors share an accent. Tags: the Legal page's live tags are recorded as legacy and stay until that page is next edited; every other sector has a proposed source tag that mailchimp-journey-builder confirms or renames when the capture brief is handed over.",
+  "sectors": {
+    "legal": {
+      "label": "Legal",
+      "accent_hex": "#2C5F8A",
+      "accent_hex_raw": "2C5F8A",
+      "utm_campaign": "legal-sector-briefing",
+      "audience_badge": "For Principals & Partners of Australian Law Firms",
+      "matrix_term": "Practice Area",
+      "status": "built (live)",
+      "built_date": "2026-06-08",
+      "legacy_capture": {
+        "tags": [
+          "legal-governance-checklist",
+          "ai-business-newsletter"
+        ],
+        "source_field": "legal-sector-briefing",
+        "note": "Applied by the live page's own form and subscribe function (built before v2.0). Keep unchanged until the page is next edited; then netlify-diagnostic-app-builder rebuilds the capture (Mode C review, then D) and mailchimp-journey-builder decides whether the tag moves to the source- convention without breaking the live Journey."
+      },
+      "notes": "Master design: assets/legal-briefing-master.html (exact copy of the live page, recovered from Netlify on 11 October 2026)."
+    },
+    "accounting": {
+      "label": "Accounting",
+      "accent_hex": "#1A5276",
+      "accent_hex_raw": "1A5276",
+      "utm_campaign": "accounting-sector-briefing",
+      "audience_badge": "For Partners & Principals of Australian Accounting Firms",
+      "matrix_term": "Service Line",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-accounting-sector-briefing",
+      "notes": ""
+    },
+    "healthcare": {
+      "label": "Healthcare",
+      "accent_hex": "#0E6655",
+      "accent_hex_raw": "0E6655",
+      "utm_campaign": "healthcare-sector-briefing",
+      "audience_badge": "For Practice Principals & Clinical Directors",
+      "matrix_term": "Clinical Area",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-healthcare-sector-briefing",
+      "notes": ""
+    },
+    "construction": {
+      "label": "Construction",
+      "accent_hex": "#784212",
+      "accent_hex_raw": "784212",
+      "utm_campaign": "construction-sector-briefing",
+      "audience_badge": "For CEOs & MDs of Australian Construction Firms",
+      "matrix_term": "Project Type",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-construction-sector-briefing",
+      "notes": ""
+    },
+    "aged-care": {
+      "label": "Aged Care",
+      "accent_hex": "#6C3483",
+      "accent_hex_raw": "6C3483",
+      "utm_campaign": "aged-care-sector-briefing",
+      "audience_badge": "For CEOs & Executive Directors of Aged Care Providers",
+      "matrix_term": "Care Division",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-aged-care-sector-briefing",
+      "notes": ""
+    },
+    "manufacturing": {
+      "label": "Manufacturing",
+      "accent_hex": "#17202A",
+      "accent_hex_raw": "17202A",
+      "utm_campaign": "manufacturing-sector-briefing",
+      "audience_badge": "For CEOs & Operations Directors of Australian Manufacturers",
+      "matrix_term": "Operation Type",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-manufacturing-sector-briefing",
+      "notes": ""
+    },
+    "education": {
+      "label": "Education / RTO",
+      "accent_hex": "#1B4F72",
+      "accent_hex_raw": "1B4F72",
+      "utm_campaign": "education-sector-briefing",
+      "audience_badge": "For CEOs, Principals & RTOs",
+      "matrix_term": "Learning Division",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-education-sector-briefing",
+      "notes": ""
+    },
+    "government": {
+      "label": "Government",
+      "accent_hex": "#2E4053",
+      "accent_hex_raw": "2E4053",
+      "utm_campaign": "government-sector-briefing",
+      "audience_badge": "For CEOs & Directors-General of Australian Government Agencies",
+      "matrix_term": "Service Division",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-government-sector-briefing",
+      "notes": ""
+    },
+    "not-for-profit": {
+      "label": "Not-for-Profit",
+      "accent_hex": "#1E8449",
+      "accent_hex_raw": "1E8449",
+      "utm_campaign": "nfp-sector-briefing",
+      "audience_badge": "For CEOs & Boards of Australian Not-for-Profit Organisations",
+      "matrix_term": "Programme Area",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-not-for-profit-sector-briefing",
+      "notes": ""
+    },
+    "technology": {
+      "label": "Technology",
+      "accent_hex": "#1A237E",
+      "accent_hex_raw": "1A237E",
+      "utm_campaign": "technology-sector-briefing",
+      "audience_badge": "For CEOs & CTOs of Australian Technology Companies",
+      "matrix_term": "Product / Service Area",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-technology-sector-briefing",
+      "notes": ""
+    },
+    "resources": {
+      "label": "Resources / Mining",
+      "accent_hex": "#4A235A",
+      "accent_hex_raw": "4A235A",
+      "utm_campaign": "resources-sector-briefing",
+      "audience_badge": "For CEOs & Operations Directors of Australian Resources Companies",
+      "matrix_term": "Operation Type",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-resources-sector-briefing",
+      "notes": ""
+    },
+    "agriculture": {
+      "label": "Agriculture",
+      "accent_hex": "#196F3D",
+      "accent_hex_raw": "196F3D",
+      "utm_campaign": "agriculture-sector-briefing",
+      "audience_badge": "For CEOs & Agribusiness Leaders",
+      "matrix_term": "Farming / Production Area",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-agriculture-sector-briefing",
+      "notes": ""
+    },
+    "retail": {
+      "label": "Retail",
+      "accent_hex": "#922B21",
+      "accent_hex_raw": "922B21",
+      "utm_campaign": "retail-sector-briefing",
+      "audience_badge": "For CEOs & Retail Directors",
+      "matrix_term": "Channel / Format",
+      "status": "reserved",
+      "built_date": null,
+      "proposed_source_tag": "source-retail-sector-briefing",
+      "notes": ""
+    }
+  }
+}
