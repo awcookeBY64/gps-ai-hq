@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__ - GPS-AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, practical, expert; a working tool for leaders and business owners, no hype
+   IDEA: the FFWA grid as a question generator, with the iceberg's depth on every card
+   PICTURE: the grid in Andrew's layout (pain and gain across, now and later down) with its four arrows, and a detail panel beside it
+   COLOUR and TYPE: GPS-AI navy for the pain column, teal for the gain column, on white and light; Barlow only
+   LAYOUT: title, industry switch, grid and panel, then why, when, how, mistakes, practice and copy; stacks on phones */
+:root {
+  /* ── BRAND COLOURS ────────────────────────────────────────── */
+  --navy:       #1F3864;   /* Primary - headers, dark sections    */
+  --teal:       #007C8A;   /* Secondary - CTAs, links, accents    */
+  --amber:      #F5A623;   /* Accent - amber text on --navy only  */
+
+  /* ── SUPPORT COLOURS ──────────────────────────────────────── */
+  --navy-lt:    #EAF0F8;   /* Light navy - callout backgrounds    */
+  --light:      #F4F6F9;   /* Page / card backgrounds             */
+  --body:       #2D3748;   /* All body text                       */
+  --muted:      #64748B;   /* Secondary / caption text            */
+  --rule:       #DDE3EC;   /* Borders and dividers only           */
+  --white:      #FFFFFF;
+
+  /* ── TYPOGRAPHY ───────────────────────────────────────────── */
+  --font-primary:  'Barlow', sans-serif;   /* ONLY GPS-AI font   */
+  --font-mono:     'JetBrains Mono', monospace;  /* Code only    */
+
+  /* ── TYPE SCALE - DESKTOP ─────────────────────────────────── */
+  --fs-display:  36px;
+  --fs-h1:       28px;
+  --fs-h2:       22px;
+  --fs-h3:       18px;
+  --fs-h4:       15px;
+  --fs-body-lg:  15px;
+  --fs-body:     14px;    /* ★ Default - all body/narrative copy  */
+  --fs-body-sm:  13px;
+  --fs-caption:  12px;
+  --fs-label:    10px;    /* UPPERCASE + letter-spacing always    */
+  --fs-micro:    8.5px;   /* Pills, tags - decorative only        */
+
+  /*
+   * MINIMUM BODY TEXT RULE:
+   * --fs-body (14px) is the absolute minimum for narrative text.
+   * --fs-micro and --fs-label are decorative - must always be
+   * UPPERCASE with letter-spacing to maintain legibility.
+   * On mobile body text must INCREASE - see Sections 5 and 7.
+  */
+
+  /* ── LINE HEIGHTS ─────────────────────────────────────────── */
+  --lh-tight:    1.15;
+  --lh-heading:  1.25;
+  --lh-body:     1.75;
+  --lh-relaxed:  1.85;
+
+  /* ── FONT WEIGHTS ─────────────────────────────────────────── */
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+  --fw-heavy:    800;
+  --fw-black:    900;
+
+  /* ── SPACING - 8px BASE GRID ──────────────────────────────── */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-20:  80px;
+
+  /* ── BORDER RADIUS ────────────────────────────────────────── */
+  --radius-sm:   2px;
+  --radius-md:   4px;
+  --radius-lg:   8px;
+  --radius-pill: 20px;
+
+  /* ── SHADOWS ──────────────────────────────────────────────── */
+  --shadow-sm:  0 2px 8px rgba(31,56,100,0.10);
+  --shadow-md:  0 4px 20px rgba(31,56,100,0.14);
+  --shadow-lg:  0 8px 48px rgba(0,0,0,0.18);
+}
+:root{--good:#047857;--caution:#92400E;--problem:#B91C1C;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth;background:var(--white)}
+body{font-family:var(--font-primary);font-size:16px;line-height:1.65;color:var(--body);background:var(--white);overflow-x:clip}
+.page{width:100%;max-width:1180px;margin:0 auto;padding:var(--space-10) var(--space-10) var(--space-8)}
+.brand{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-4);font-size:14px;font-weight:800;color:var(--navy)}
+.brand a,.note a,footer a{color:var(--teal);font-weight:600}
+.kicker{margin-top:var(--space-6);font-size:15px;font-weight:800;color:var(--teal)}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.1;font-weight:900;color:var(--navy);margin-top:var(--space-2);text-wrap:balance}
+h2{font-size:24px;font-weight:800;color:var(--navy);line-height:1.25}
+.rule{width:120px;height:5px;background:var(--teal);margin:var(--space-4) 0}
+.lede{font-size:18px;max-width:70ch}
+.toc{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-5);margin-top:var(--space-4);font-size:15px}
+.toc a{color:var(--teal);font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.ind{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2);margin-top:var(--space-6)}
+.ind span{font-size:15px;font-weight:700;color:var(--navy);margin-right:var(--space-2)}
+.ind button,.opts button{font:600 14px var(--font-primary);color:var(--navy);background:var(--white);border:1px solid var(--muted);border-radius:var(--radius-pill);padding:var(--space-1) var(--space-4);min-height:44px;cursor:pointer}
+.ind button[aria-pressed=true],.opts button[aria-pressed=true]{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.stage{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--space-8);margin-top:var(--space-6);align-items:start}
+.grid{display:grid;grid-template-columns:92px minmax(0,1fr) 84px minmax(0,1fr);gap:0}
+.colh{font-size:16px;font-weight:800;text-align:center;padding-bottom:var(--space-2);line-height:1.2}
+.colh.p{color:var(--navy)}.colh.g{color:var(--teal)}
+.colh span{display:block;font-size:14px;font-weight:500;color:var(--muted)}
+.rowh{align-self:center;padding-right:var(--space-3);font-size:18px;font-weight:800;color:var(--navy);line-height:1.2}
+.rowh span{display:block;font-size:14px;font-weight:500;color:var(--muted);margin-top:var(--space-1)}
+.q{background:var(--white);border:2px solid var(--teal);border-radius:var(--radius-lg);padding:var(--space-4);text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:156px;display:flex;flex-direction:column;gap:var(--space-2)}
+.q.p{border-color:var(--navy)}
+.q[aria-pressed=true]{background:var(--light);box-shadow:inset 0 0 0 3px var(--navy)}
+.q .top{display:flex;align-items:center;gap:var(--space-3)}
+.dot{width:44px;height:44px;flex:none;border-radius:50%;background:var(--teal);color:var(--white);font-weight:800;font-size:22px;display:flex;align-items:center;justify-content:center}
+.q.p .dot{background:var(--navy)}
+.q b{font-size:20px;font-weight:800;color:var(--navy);line-height:1.2}
+.q .d{font-size:15px}
+.depth{font-size:14px;font-weight:700;color:var(--navy);background:var(--navy-lt);border-radius:var(--radius-pill);padding:2px var(--space-3);align-self:flex-start}
+.harr,.varr{display:flex;align-items:center;justify-content:center;color:var(--navy);font-size:14px;font-weight:800;text-align:center;line-height:1.15}
+.harr{flex-direction:column;gap:var(--space-1);padding:0 var(--space-1)}
+.varr{gap:var(--space-2);padding:var(--space-2) 0;min-height:64px}
+.harr svg,.varr svg{flex:none}
+.exbar{margin-top:var(--space-6);background:var(--light);border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6)}
+.exbar h2{font-size:20px}
+.exbar .ind{margin-top:var(--space-3)}
+.exline{margin-top:var(--space-3);font-size:17px;color:var(--navy);max-width:80ch}
+.controls{display:flex;flex-wrap:wrap;gap:var(--space-2);align-items:center;margin-top:var(--space-6)}
+.ctl,.sb{font:700 15px var(--font-primary);color:var(--navy);background:var(--white);border:2px solid var(--navy);border-radius:var(--radius-md);padding:var(--space-2) var(--space-4);min-height:44px;cursor:pointer}
+.sb.g{border-color:var(--teal)}
+.ctl[aria-pressed=true],.sb[aria-pressed=true]{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.ctl-lab{font-size:15px;font-weight:700;color:var(--navy);margin-left:var(--space-3)}
+.steps{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.narr{margin-top:var(--space-3);background:var(--navy-lt);border-left:5px solid var(--navy);border-radius:0;padding:var(--space-3) var(--space-4);font-size:17px;font-weight:600;color:var(--navy)}
+.narr:empty{display:none}
+.map{display:grid;grid-template-columns:92px minmax(0,1fr) 96px minmax(0,1fr);grid-template-areas:". c0 . c1" "r0 fr at wa" ". al . ar" "r1 fe ab as";margin-top:var(--space-4)}
+.qc{background:var(--white);border:2px solid var(--teal);border-radius:var(--radius-lg);padding:var(--space-5);display:flex;flex-direction:column;gap:var(--space-2);align-self:start}
+.qc.active .lead{display:none}
+.qc.p{border-color:var(--navy)}
+.qc.active{box-shadow:inset 0 0 0 3px var(--navy);background:var(--white)}
+.qc.dim{background:var(--white);border-color:var(--rule)}
+.qh{display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap}
+.qh b{font-size:21px;font-weight:800;color:var(--navy);line-height:1.2}
+.seqn{width:36px;height:36px;flex:none;border-radius:50%;background:var(--teal);color:var(--white);font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
+.qc.p .seqn{background:var(--navy)}
+.axis{font-size:14px;font-weight:700;color:var(--muted)}
+.qc .desc{font-size:15px}
+.lead{display:none;font-size:15px;font-style:italic;color:var(--navy)}
+.says,.under{font-size:16px;background:var(--light);border-radius:var(--radius-md);padding:var(--space-2) var(--space-3)}
+.says span,.under span{display:block;font-size:14px;font-weight:800;color:var(--navy)}
+.says ul{padding-left:var(--space-5)}
+.det{display:none;border-top:1px solid var(--rule);padding-top:var(--space-3);margin-top:var(--space-1)}
+.det.show{display:block}
+.det h4{font-size:15px;font-weight:800;color:var(--navy);margin-top:var(--space-3)}
+.det h4:first-child{margin-top:0}
+.ladder{list-style:none;margin-top:var(--space-2);display:grid;gap:var(--space-2)}
+.ladder li{border-left:4px solid var(--teal);border-radius:0;padding:var(--space-1) var(--space-3);background:var(--white)}
+.ladder li b{display:block;font-size:14px;font-weight:800;color:var(--teal)}
+.det ul.lf{padding-left:var(--space-5);margin-top:var(--space-1);font-size:15px}
+.ifs{margin-top:var(--space-2);font-size:15px}
+.ifs b{color:var(--navy)}
+.harr.off,.varr.off{color:var(--muted)}
+.harr.on,.varr.on{color:var(--teal)}
+.key{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-5);margin-top:var(--space-4);font-size:15px}
+.key>b{color:var(--navy)}
+.key span b{color:var(--navy);margin-right:var(--space-1)}
+.eg{margin-top:var(--space-4);border:1px solid var(--rule);border-radius:var(--radius-lg);padding:var(--space-3) var(--space-5);background:var(--white)}
+.eg summary{font-weight:800;color:var(--navy);cursor:pointer;min-height:44px;display:flex;align-items:center}
+.egrid,.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"fr wa" "fe as";gap:var(--space-3);margin-top:var(--space-3)}
+.egc{border:2px solid var(--teal);border-radius:var(--radius-md);padding:var(--space-3);font-size:15px}
+.egc.p,.pq.p{border-color:var(--navy)}
+.egc b{color:var(--navy)}
+.egc ul{padding-left:var(--space-5);margin-top:var(--space-1)}
+.egc em{color:var(--muted);font-style:normal;font-weight:700}
+.pform{margin-top:var(--space-4);background:var(--light);border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6)}
+.pform select{font:16px var(--font-primary);color:var(--body);border:1px solid var(--muted);border-radius:var(--radius-md);min-height:44px;padding:0 var(--space-2);background:var(--white)}
+.pform>select{width:100%;margin-top:var(--space-1)}
+.pq{border:2px solid var(--teal);border-radius:var(--radius-lg);padding:var(--space-3) var(--space-4) var(--space-4);background:var(--white);min-width:0}
+.pq legend{background:var(--white);display:flex;align-items:center;gap:var(--space-2);font-weight:800;color:var(--navy);font-size:17px;padding:0 var(--space-1)}
+.pq legend small{font-weight:600;color:var(--muted);font-size:14px}
+.pq .seqn{width:28px;height:28px;font-size:15px}
+.pq.p .seqn{background:var(--navy)}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:var(--space-2);margin-top:var(--space-2)}
+.radio{display:inline-flex;align-items:center;gap:var(--space-2);min-height:44px;margin-right:var(--space-4);font-size:16px}
+.radio input{width:20px;height:20px;accent-color:var(--teal)}
+.evid{margin-top:var(--space-4);font-weight:700;color:var(--navy)}
+.panel{background:var(--light);border-radius:var(--radius-lg);padding:var(--space-6);position:sticky;top:var(--space-4)}
+.panel .kick{font-size:14px;font-weight:800;color:var(--teal)}
+.panel h2{margin:var(--space-1) 0 var(--space-2)}
+.panel h3{font-size:15px;font-weight:800;color:var(--navy);margin-top:var(--space-4)}
+.panel ul{padding-left:var(--space-5);margin-top:var(--space-1)}
+.panel li{margin-top:2px}
+.inq{margin-top:var(--space-2);background:var(--white);border-radius:var(--radius-md);padding:var(--space-3);font-size:15px}
+.inq b{color:var(--navy)}
+.ask{background:var(--white);border-left:5px solid var(--teal);padding:var(--space-3) var(--space-4);margin-top:var(--space-2);font-size:18px;font-weight:700;color:var(--navy)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-3);margin-top:var(--space-2)}
+.fit,.miss{border-radius:var(--radius-md);padding:var(--space-3);background:var(--white);font-size:15px}
+.fit{border:2px solid var(--good)}.miss{border:2px solid var(--problem)}
+.fit strong{color:var(--good)}.miss strong{color:var(--problem)}
+.links{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-4)}
+.links button,.btn{font:700 15px var(--font-primary);color:var(--navy);background:var(--white);border:2px solid var(--navy);border-radius:var(--radius-md);padding:var(--space-2) var(--space-4);min-height:44px;cursor:pointer}
+.btn.primary{background:var(--teal);border-color:var(--teal);color:var(--white)}
+.band{margin-top:var(--space-12);padding-top:var(--space-8);border-top:1px solid var(--rule)}
+.band>p{max-width:72ch;margin-top:var(--space-2)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-4);margin-top:var(--space-4)}
+.cards.five{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.card{background:var(--light);border-radius:var(--radius-lg);padding:var(--space-5)}
+.card b{display:block;color:var(--navy);font-weight:800;font-size:17px;line-height:1.3;margin-bottom:var(--space-1)}
+.num{counter-reset:m}
+.num .card::before{counter-increment:m;content:counter(m);display:flex;width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--white);font-weight:800;align-items:center;justify-content:center;margin-bottom:var(--space-2)}
+.warn .card{background:var(--white);border:1px solid var(--rule);border-top:4px solid var(--problem);border-radius:0}
+.comment{font-size:22px;font-weight:800;color:var(--navy);margin:var(--space-3) 0 var(--space-2)}
+.sort{margin-top:var(--space-4);display:grid;gap:var(--space-3)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--space-4);align-items:center;background:var(--light);border-radius:var(--radius-lg);padding:var(--space-3) var(--space-4)}
+.item p{font-size:17px;font-weight:600;color:var(--navy)}
+.opts{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.res{grid-column:1/-1;font-size:15px;font-weight:600}
+.res.ok{color:var(--good)}.res.no{color:var(--problem)}
+.actions{display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:center;margin-top:var(--space-4)}
+.err{color:var(--problem);font-size:15px;font-weight:600}
+.okmsg{color:var(--good);font-size:15px;font-weight:600}
+textarea,input[type=text]{width:100%;font:16px/1.5 var(--font-primary);color:var(--body);border:1px solid var(--muted);border-radius:var(--radius-md);padding:var(--space-2) var(--space-3);background:var(--white)}
+input[type=text]{min-height:44px}
+textarea{min-height:240px;margin-top:var(--space-3)}
+.build{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-6);margin-top:var(--space-4)}
+.fset{border:0;margin-top:var(--space-4)}
+.fset legend{font-size:17px;font-weight:800;color:var(--navy)}
+.fset legend span{font-size:14px;font-weight:500;color:var(--muted);margin-left:var(--space-2)}
+.fset input{margin-top:var(--space-2)}
+.flab{display:block;font-size:14px;font-weight:700;color:var(--navy);margin-top:var(--space-3)}
+.out{background:var(--light);border-radius:var(--radius-lg);padding:var(--space-6);position:sticky;top:var(--space-4)}
+.out p.st{font-size:17px;line-height:1.7;margin-top:var(--space-3);white-space:pre-line}
+.meter{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-5);font-size:15px;font-weight:700;color:var(--navy)}
+.checks{margin-top:var(--space-4)}
+.checks label{display:flex;gap:var(--space-2);align-items:flex-start;font-size:15px;margin-top:var(--space-2);min-height:32px}
+.checks input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--teal)}
+.flag{font-size:15px;font-weight:600;color:var(--caution);margin-top:var(--space-2)}
+.note{margin-top:var(--space-10);font-size:15px;color:var(--muted);max-width:84ch}
+footer{margin-top:var(--space-8);padding-top:var(--space-4);border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:var(--space-4);font-size:14px;color:var(--muted)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--navy);outline-offset:3px;box-shadow:0 0 0 3px var(--white)}
+@media (max-width:768px){.stage,.build{grid-template-columns:minmax(0,1fr)}.panel,.out{position:static}.cards.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:768px){.page{padding:var(--space-6)}.cards{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:768px){
+  .egrid,.pgrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"fr" "fe" "wa" "as"}
+  .prow{grid-template-columns:minmax(0,1fr) 110px}
+  .map{grid-template-columns:minmax(0,1fr);grid-template-areas:"fr" "fe" "wa" "as";gap:var(--space-4)}
+  .colh,.rowh,.harr,.varr{display:none}
+  .lead{display:block}
+  .ctl-lab{margin-left:0;width:100%}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:minmax(0,1fr) 48px minmax(0,1fr)}
+  .rowh,.corner{display:none}
+  .harr span,.varr span{display:none}
+  .q{min-height:120px;padding:var(--space-3)}.q .d{display:none}.q b{font-size:16px;word-break:keep-all;overflow-wrap:normal}.q .dot{display:none}.depth{font-size:14px}
+  .item{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:480px){body{font-size:15px}*{word-break:break-word}.page{padding:var(--space-6) var(--space-4)}.cards.five{grid-template-columns:minmax(0,1fr)}footer{flex-direction:column}.colh{font-size:14px}.actions .btn{width:100%}}
+@media (hover:none) and (pointer:coarse){.q:active,.btn:active,.opts button:active,.ind button:active{box-shadow:inset 0 0 0 3px var(--navy)}}
+@media print{body.printplan .page>*:not(#how),body.printplan #how>*:not(#tool),body.printplan .planner>p,body.printplan .planner .cards,body.printplan .eg,body.printplan .actions{display:none!important}body.printplan .pform{background:none}.ind,.links,.actions,.opts,.toc{display:none}.panel,.out{position:static}.num .card::before{background:none;color:var(--navy);border:2px solid var(--navy)}}
+</style>
+<style>
+/* Kit engine: use modes, lens links, next step, AI slot */
+body.mode-workshop{font-size:18px}
+body.mode-workshop .lede{font-size:20px}
+.client-line{margin-top:var(--space-2);font-size:15px;font-weight:700;color:var(--navy)}
+.ai-slot{margin-top:var(--space-4)}
+.ai-slot .ai-msg{display:block;margin-top:var(--space-2);font-size:15px;color:var(--body)}
+.lens-card a{font-weight:700;color:var(--navy)}
+.nextstep{background:var(--navy-lt);border-radius:var(--radius-lg);padding:var(--space-5)}
+.foot-copy{font-size:14px}
+:root{--muted:#2D3748} /* brand rule: no grey text on light backgrounds */
+textarea.grow{min-height:44px;margin-top:0;resize:vertical;overflow:hidden;display:block}
+.fset textarea.grow{margin-top:var(--space-2)}
+select:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.btn.confirm{border-color:var(--problem);color:var(--problem)}
+input.needs{border:2px solid var(--caution)}
+.warmup{margin-top:var(--space-3);max-width:70ch;background:var(--navy-lt);border-left:5px solid var(--teal);padding:var(--space-3) var(--space-4);font-size:16px}
+.warmup b{color:var(--navy)}
+.warmup a{color:var(--navy);font-weight:700;text-decoration:underline}
+.kit-carried{margin:var(--space-5) 0}
+.kit-carried p{margin:0 0 var(--space-2)}
+</style>
+<!--KIT:HEAD-->
+</head>
+<body>
+<div class="page">
+  <div class="brand"><span>GPS-AI (Growth &amp; Profit Solutions AI)</span><a href="https://gps-ai.com.au">gps-ai.com.au</a></div>
+  <p class="client-line" id="client-line" hidden></p>
+  <p class="kicker" id="kicker"></p>
+  <h1 id="h1"></h1>
+  <div class="rule"></div>
+  <p class="lede" id="lede"></p>
+  <p class="warmup" id="warmup" hidden></p>
+  <nav class="toc" aria-label="On this page"><a href="#grid">The map</a><a href="#why">Why it matters</a><a href="#when">When to use it</a><a href="#how">How to use it</a><a href="#mistakes">Common mistakes</a><a href="#practice">Practise</a></nav>
+
+  <section class="exbar" aria-labelledby="h-ex">
+    <h2 id="h-ex"></h2>
+    <div class="ind" role="group" aria-label="Choose an industry"><span>Industry:</span></div>
+    <div class="ind" id="stagebox" role="group" aria-label="Choose a stage of the change"><span>Stage of the change:</span></div>
+    <p class="exline" id="exline" aria-live="polite"></p>
+  </section>
+
+  <div class="controls" id="grid">
+    <button type="button" class="ctl" id="m-all" aria-pressed="true">See the whole map</button>
+    <span class="ctl-lab">Walk it in order:</span>
+    <span class="steps" id="stepbtns"></span>
+    <button type="button" class="ctl" id="m-next">Next step</button>
+    <button type="button" class="ctl" id="m-q" aria-pressed="false">Show the questions</button>
+  </div>
+  <p class="narr" id="narr" aria-live="polite"></p>
+
+  <div class="map" id="map" role="group" aria-label="The FFWA map">
+    <div class="colh p" style="grid-area:c0" id="c0"></div><div class="colh g" style="grid-area:c1" id="c1"></div>
+    <div class="rowh" style="grid-area:r0" id="r0"></div><div class="rowh" style="grid-area:r1" id="r1"></div>
+    <article class="qc p" data-k="fr" style="grid-area:fr"></article>
+    <article class="qc" data-k="wa" style="grid-area:wa"></article>
+    <article class="qc p" data-k="fe" style="grid-area:fe"></article>
+    <article class="qc" data-k="as" style="grid-area:as"></article>
+    <div class="harr" style="grid-area:at" id="a-top"></div>
+    <div class="harr" style="grid-area:ab" id="a-bottom"></div>
+    <div class="varr" style="grid-area:al" id="a-left"></div>
+    <div class="varr" style="grid-area:ar" id="a-right"></div>
+  </div>
+
+  <section class="band" id="why" aria-labelledby="h-why"><h2 id="h-why">Why it matters</h2><div class="cards" id="whyc"></div></section>
+  <section class="band" id="when" aria-labelledby="h-when"><h2 id="h-when">When to use it</h2><div class="cards five" id="whenc"></div></section>
+  <section class="band" id="how" aria-labelledby="h-how"><h2 id="h-how"></h2><p id="howp"></p><div class="cards five num" id="howc"></div><div id="tool"></div></section>
+  <section class="band" id="mistakes" aria-labelledby="h-mis"><h2 id="h-mis">Common mistakes</h2><div class="cards five warn" id="misc"></div></section>
+  <section class="band" id="practice" aria-labelledby="h-pr">
+    <h2 id="h-pr">Practise: one comment, four possible meanings</h2>
+    <p class="comment" id="pcomment"></p>
+    <p>Four people say the same words. Here's what might sit underneath for each of them. Which quadrant is each one?</p>
+    <div class="sort" id="sort"></div>
+    <div class="actions"><button class="btn primary" id="check" type="button">Check my answers</button><button class="btn" id="reset" type="button">Start again</button><span class="err" id="err" role="alert"></span></div>
+  </section>
+
+  <section class="band" id="lenses" aria-labelledby="h-lens" hidden><h2 id="h-lens">Go deeper with a related lens</h2><div class="cards" id="lensc"></div></section>
+  <section class="band" id="nextstep" aria-labelledby="h-next" hidden><div class="nextstep"><h2 id="h-next"></h2><p id="nextp"></p></div></section>
+  <!--KIT:BEFORE_FOOTER-->
+  <p class="note" id="bg"></p>
+  <footer><span>GPS-AI. AI that works for people.</span><span class="foot-copy" id="foot-copy"></span><a href="https://gps-ai.com.au">gps-ai.com.au</a></footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+const DATA = __DATA__;
+/* The first words of the page's own example lines are ordinary words: lower-case them mid-sentence (names and acronyms still keep their capitals) */
+window.KIT_EXTRA_WORDS = (function () {
+  const out = [], KEYS = new Set(['fr', 'fe', 'wa', 'as', 'niche', 'no', 'sd', 'tf', 'pa', 'ga', 'role', 'who']);
+  const take = s => { const w = String(s).trim().split(/[\s,.;:]/)[0]; if (w && !/^[A-Z]{2}/.test(w) && !/^["\x27]/.test(w)) out.push(w.toLowerCase()); };
+  const walk = (o, keyed) => { if (Array.isArray(o)) o.forEach(x => walk(x, keyed)); else if (o && typeof o === 'object') Object.keys(o).forEach(k => walk(o[k], keyed || KEYS.has(k))); else if (keyed && typeof o === 'string') take(o); };
+  try { walk(DATA, false); } catch (e) {}
+  return out;
+})();
+/*KIT:SCRIPTS*/
+const KS = Object.assign({mode: 'workshop', ai: {enabled: false}, lenses: [], next_step: null, client: null, kit: ''}, DATA.settings || {});
+document.body.classList.add('mode-' + KS.mode);
+{
+const V = DATA.version, C = DATA.common, IND = DATA.industries, isC = !!V.statement;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const $ = id => document.getElementById(id);
+const SEQ = ['fr', 'fe', 'wa', 'as'], NUM = {fr:1, fe:2, wa:3, as:4};
+const AXIS = {fr:'Pain, now', wa:'Gain, now', fe:'Pain, later', as:'Gain, later'};
+const ARROW = {1:null, 2:'a-left', 3:'a-top', 4:'a-right'};
+const WALK = Object.fromEntries(V.steps_walk);
+let ind = IND[0][0], stage = 'during', mode = 0, showQ = false;
+
+$('kicker').textContent = 'FFWA: ' + V.label;
+$('h1').textContent = V.title;
+$('lede').textContent = V.lede;
+$('c0').innerHTML = `${C.cols[0][0]}<span>${C.cols[0][1]}</span>`;
+$('c1').innerHTML = `${C.cols[1][0]}<span>${C.cols[1][1]}</span>`;
+$('r0').innerHTML = `${C.rows[0][0]}<span>${C.rows[0][1]}</span>`;
+$('r1').innerHTML = `${C.rows[1][0]}<span>${C.rows[1][1]}</span>`;
+const H = '<svg width="44" height="14" viewBox="0 0 44 14" aria-hidden="true"><path d="M10 7H34" stroke="currentColor" stroke-width="3"/><path d="M10 1L2 7L10 13Z M34 1L42 7L34 13Z" fill="currentColor"/></svg>';
+const D = '<svg width="14" height="40" viewBox="0 0 14 40" aria-hidden="true"><path d="M7 2V30" stroke="currentColor" stroke-width="3"/><path d="M1 30L7 38L13 30Z" fill="currentColor"/></svg>';
+$('a-top').innerHTML = `<span>${C.arrows.top}</span>${H}`;
+$('a-bottom').innerHTML = `<span>${C.arrows.bottom}</span>${H}`;
+$('a-left').innerHTML = `${D}<span>${C.arrows.left}</span>`;
+$('a-right').innerHTML = `${D}<span>${C.arrows.right}</span>`;
+
+$('h-ex').textContent = isC ? 'Worked example: one client segment' : 'Worked example: one person, one change';
+const indBox = document.querySelector('.exbar .ind');
+IND.forEach(([k, n], i) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.i = k; b.textContent = n; b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false'); indBox.appendChild(b); });
+indBox.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { ind = b.dataset.i; indBox.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); render(); }));
+const stBox = $('stagebox');
+if (isC) stBox.remove();
+else {
+  V.stages.forEach(([k, n]) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.s = k; b.textContent = n; b.setAttribute('aria-pressed', k === stage ? 'true' : 'false'); stBox.appendChild(b); });
+  stBox.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { stage = b.dataset.s; stBox.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); render(); }));
+}
+const sb = $('stepbtns');
+SEQ.forEach(k => { const b = document.createElement('button'); b.type = 'button'; b.className = 'sb' + (k === 'wa' || k === 'as' ? ' g' : ''); b.dataset.n = NUM[k]; b.textContent = NUM[k] + ' ' + C.names[k]; b.setAttribute('aria-pressed', 'false'); sb.appendChild(b); });
+sb.querySelectorAll('.sb').forEach(b => b.addEventListener('click', () => { mode = +b.dataset.n; render(); }));
+$('m-all').addEventListener('click', () => { mode = 0; render(); });
+$('m-next').addEventListener('click', () => { mode = (mode + 1) % 5; render(); });
+$('m-q').addEventListener('click', () => { showQ = !showQ; render(); });
+
+function cardHTML(k) {
+  const q = V.q[k];
+  const head = `<div class="qh"><span class="seqn" aria-hidden="true">${NUM[k]}</span><b>${C.names[k]}</b><span class="depth">${C.depth[k]}</span></div>
+    <div class="axis">${AXIS[k]}</div><p class="desc">${esc(V.desc[k])}.</p><p class="lead">${esc(WALK[k])}</p>`;
+  if (isC) {
+    const s = V.statement[ind];
+    return head + `<div class="says"><span>For ${esc(s.niche)}</span><ul>${s[k].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+      <div class="det"><h4>Discovery question</h4><ol class="ladder"><li><b>Ask</b>${esc(q.ask)}</li></ol>
+      <h4>Where to find it</h4><ul class="lf">${q.see.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <div class="pair"><div class="fit"><strong>In your statement:</strong> ${esc(q.fit)}</div><div class="miss"><strong>Avoid:</strong> ${esc(q.miss)}</div></div></div>`;
+  }
+  const p = V.people[ind], first = p.who.split(',')[0], ex = p.st[stage][k];
+  return head + `<div class="says"><span>What ${esc(first)} says or does</span>${esc(ex[0])}</div>
+    <div class="under"><span>Underneath</span>${esc(ex[1])}</div>
+    <div class="det"><h4>Questions to ask</h4>
+      <ol class="ladder"><li><b>1. Open</b>${esc(q.open)}</li><li><b>2. Go deeper</b>${esc(q.deeper)}</li><li><b>3. Check</b>${esc(q.check)}</li></ol>
+      <h4>Listen for</h4><ul class="lf">${q.listen.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <p class="ifs"><b>If they say</b> ${esc(q.ifsay[0])} <b>try</b> ${esc(q.ifsay[1])}</p>
+      <h4>Respond at the same depth</h4>
+      <div class="pair"><div class="fit"><strong>Fits:</strong> ${esc(q.fit)}</div><div class="miss"><strong>Avoid:</strong> ${esc(q.miss)}</div></div></div>`;
+}
+
+function render() {
+  if (isC) { const s = V.statement[ind]; $('exline').innerHTML = `<b>Segment:</b> ${esc(s.niche)}. Every point is written from their side, and none mentions you or your service.`; }
+  else { const p = V.people[ind], st = V.stages.find(x => x[0] === stage);
+    $('exline').innerHTML = `<b>${esc(p.who)}.</b> The change: ${esc(p.change)}. Stage: ${esc(st[1].toLowerCase())}, ${esc(st[2])}.`; }
+  document.querySelectorAll('.qc').forEach(c => {
+    const k = c.dataset.k, active = mode === NUM[k];
+    c.innerHTML = cardHTML(k);
+    c.classList.toggle('active', active); c.classList.toggle('dim', mode > 0 && !active);
+    c.querySelector('.det').classList.toggle('show', showQ || active);
+  });
+  ['a-top', 'a-bottom', 'a-left', 'a-right'].forEach(id => { $(id).classList.toggle('on', mode > 0 && ARROW[mode] === id); $(id).classList.toggle('off', mode > 0 && ARROW[mode] !== id); });
+  $('m-all').setAttribute('aria-pressed', mode === 0 ? 'true' : 'false');
+  sb.querySelectorAll('.sb').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === mode ? 'true' : 'false'));
+  $('m-next').textContent = mode === 0 ? 'Start the walk' : mode === 4 ? 'Back to the whole map' : 'Next step';
+  $('m-q').setAttribute('aria-pressed', showQ ? 'true' : 'false');
+  $('m-q').textContent = showQ ? 'Hide the questions' : 'Show the questions';
+  $('narr').textContent = mode ? `Step ${mode} of 4, ${C.names[SEQ[mode-1]]}: ${WALK[SEQ[mode-1]]}` : '';
+  if (isC && window.loadExampleLabel) window.loadExampleLabel();
+  if (!isC && window.__plannerExample) window.__plannerExample();
+}
+
+const cardsHTML = arr => arr.map(([t, d]) => `<div class="card"><b>${esc(t)}</b>${esc(d)}</div>`).join('');
+$('whyc').innerHTML = cardsHTML(V.why);
+$('whenc').innerHTML = cardsHTML(V.when);
+$('misc').innerHTML = cardsHTML(V.mistakes);
+$('bg').textContent = V.background;
+
+function copyText(text, msg, el) {
+  const done = ok => { msg.className = ok ? 'okmsg' : 'err'; msg.textContent = ok ? 'Copied.' : 'Copy didn\x27t work here. Select the text and copy it yourself.'; };
+  try { navigator.clipboard.writeText(text).then(() => done(true), () => { if (el && el.select) el.select(); done(false); }); }
+  catch (e) { if (el && el.select) el.select(); done(false); }
+}
+
+if (!isC) {
+  $('h-how').textContent = 'Getting inside their head, in five steps';
+  $('howp').textContent = 'FFWA works best as a short habit you repeat, not a one-off exercise. Use it with one person or a whole team, before, during and after the change.';
+  $('howc').innerHTML = cardsHTML(V.guide);
+  buildPlanner();
+} else {
+  $('h-how').textContent = 'How to use it: the positioning statement, in five steps';
+  $('howp').textContent = 'Fill the map entirely from their side, with three points in each quadrant. None of the twelve mentions you or your service. Then walk it in order, Frustrations, Fears, Wants, Aspirations, and check in. It takes one to two minutes to say.';
+  $('howc').innerHTML = cardsHTML(V.steps);
+  buildTool();
+}
+
+
+const NAVYc = [31,56,100], TEALc = [0,124,138], MUTEDc = [45,55,72], BODYc = [45,55,72];
+const dlPromise = (window.claude && typeof window.claude.use === 'function') ? window.claude.use('downloads').catch(() => null) : Promise.resolve(null);
+const slugify = s => (s || 'map').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'map';
+const today = () => new Date().toLocaleDateString('en-AU', {day: 'numeric', month: 'long', year: 'numeric'});
+const isoDay = () => new Date().toISOString().slice(0, 10);
+/* Copy keeps every character (names in any language); only quotes and dashes become plain. The PDF's built-in font covers Latin-1 only, so accents outside it are simplified there, never dropped. */
+const clean = s => String(s).replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"').replace(/\u2026/g, '...').replace(/[\u2013\u2014]/g, '-');
+/* First letter lower-cased mid-sentence, but names and acronyms keep their capitals (Bunbury, NDIS, Ng\u0101ti) */
+function lowFirst(t) { if (!t) return t; const S = lowFirst.S || (lowFirst.S = new Set((window.KIT_EXTRA_WORDS || []).concat(['managers', 'leaders', 'care', 'burnout', 'cheaper', 'owners', 'staff', 'council', 'rules', 'rents', 'prices', 'sales', 'margins']).concat(["a", "accountable", "after", "all", "also", "always", "an", "and", "another", "anxious", "any", "are", "arguments", "as", "at", "bad", "be", "because", "become", "been", "before", "being", "better", "big", "blamed", "both", "bringing", "building", "busy", "but", "by", "can", "chasing", "choose", "cleaning", "clear", "clients", "compliance", "costs", "could", "creating", "customers", "did", "do", "does", "doing", "each", "enrolments", "even", "every", "fast", "fear", "fears", "few", "fewer", "finding", "first", "for", "from", "frustrated", "get", "gets", "getting", "giving", "good", "got", "had", "has", "have", "having", "he", "her", "here", "high", "his", "hope", "hours", "how", "i", "if", "in", "into", "is", "it", "its", "just", "keep", "keeping", "last", "later", "least", "less", "long", "lose", "losing", "lost", "low", "machines", "made", "make", "makes", "making", "many", "may", "might", "money", "more", "most", "much", "must", "never", "new", "next", "no", "not", "now", "of", "often", "old", "on", "one", "only", "or", "other", "our", "over", "own", "owners", "paperwork", "pay", "paying", "people", "queues", "quotes", "rechecking", "rosters", "running", "same", "seen", "she", "short", "should", "small", "so", "some", "sometimes", "stable", "staff", "start", "starting", "staying", "steady", "still", "stretched", "such", "taking", "team", "teams", "than", "that", "the", "their", "them", "then", "there", "these", "they", "they'll", "they're", "they've", "this", "those", "three", "time", "tired", "to", "today", "tomorrow", "too", "trying", "two", "under", "until", "using", "very", "want", "wants", "was", "we", "weekdays", "weekends", "were", "what", "when", "where", "which", "while", "who", "whom", "whose", "why", "will", "with", "without", "wondering", "work", "works", "worried", "worry", "would", "you", "your"]))); const w = t.split(/[\s,.;:]/)[0]; if (/^(I|I'.*)$/.test(w) || /^[A-Z]{2}/.test(w)) return t; return S.has(w.toLowerCase()) ? t.charAt(0).toLowerCase() + t.slice(1) : t; }
+const PDFMAP = {'\u0141': 'L', '\u0142': 'l', '\u0110': 'D', '\u0111': 'd', '\u0152': 'OE', '\u0153': 'oe', '\u0131': 'i', '\u0126': 'H', '\u0127': 'h'};
+const pdfClean = s => clean(s).split('').map(ch => PDFMAP[ch] || (/[\n\x20-\x7E\u00A0-\u00FF]/.test(ch) ? ch : ch.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\x20-\x7E\u00A0-\u00FF]/g, '?'))).join('');
+let PF = 'helvetica'; /* v1.9: Barlow when the brand assets are present (assets/pdf/pdf-brand.js) */
+function pdfDoc(title, sub) {
+  if (!window.jspdf) return null;
+  const doc = new window.jspdf.jsPDF({unit: 'mm', format: 'a4'});
+  PF = typeof pdfFont === 'function' ? pdfFont(doc) : 'helvetica';
+  const W = 210, M = 18; let y = 0;
+  const footer = () => { doc.setFont(PF, 'normal'); doc.setFontSize(9); doc.setTextColor(...MUTEDc); doc.text('GPS-AI (Growth & Profit Solutions AI). AI that works for people.   gps-ai.com.au   \u00A9 Andrew Cooke ' + new Date().getFullYear(), M, 289); };
+  const top = () => { if (typeof pdfBand === 'function') pdfBand(doc, W, M, pdfClean('FFWA: ' + V.label), PF, NAVYc); else { doc.setFillColor(...NAVYc); doc.rect(0, 0, W, 18, 'F'); doc.setTextColor(255, 255, 255); doc.setFont(PF, 'bold'); doc.setFontSize(11); doc.text('GPS-AI', M, 11); } footer(); y = 28; };
+  top();
+  const ensure = h => { if (y + h > 280) { doc.addPage(); top(); } };
+  const api = {
+    doc, M, W,
+    title(t) { doc.setFont(PF, 'bold'); doc.setFontSize(20); doc.setTextColor(...NAVYc); const L = doc.splitTextToSize(pdfClean(t), W - 2*M); ensure(L.length * 8); doc.text(L, M, y); y += L.length * 8; doc.setFillColor(...TEALc); doc.rect(M, y - 2, 28, 1.4, 'F'); y += 6; },
+    meta(label, val) { doc.setFontSize(11); const L = doc.splitTextToSize(pdfClean(val), W - 2*M - 32); ensure(L.length * 5.5); doc.setFont(PF, 'bold'); doc.setTextColor(...NAVYc); doc.text(pdfClean(label), M, y); doc.setFont(PF, 'normal'); doc.setTextColor(...BODYc); doc.text(L, M + 32, y); y += L.length * 5.5 + 1; },
+    heading(t, col, sub) { y += 3; ensure(16); doc.setFillColor(...col); doc.rect(M, y - 5, 2, 8, 'F'); doc.setFont(PF, 'bold'); doc.setFontSize(13); doc.setTextColor(...NAVYc); doc.text(pdfClean(t), M + 5, y + 1); if (sub) { doc.setFont(PF, 'normal'); doc.setFontSize(9.5); doc.setTextColor(...MUTEDc); doc.text(pdfClean(sub), M + 5 + doc.getTextWidth(pdfClean(t)) * 13 / 9.5 * 0 + 0, y + 6); y += 5; } y += 8; },
+    bullet(t, tag) { doc.setFontSize(11); doc.setFont(PF, 'normal'); const tagW = tag ? 26 : 0; const L = doc.splitTextToSize(pdfClean(t), W - 2*M - 10 - tagW); ensure(L.length * 5.5 + 1); doc.setTextColor(...BODYc); doc.text('•', M + 4, y); doc.text(L, M + 9, y); if (tag) { doc.setFont(PF, 'bold'); doc.setFontSize(9.5); doc.setTextColor(...(tag === 'Assumed' ? MUTEDc : TEALc)); doc.text(tag, W - M, y, {align: 'right'}); } y += L.length * 5.5 + 1.5; },
+    para(t, size) { doc.setFont(PF, 'normal'); doc.setFontSize(size || 11); doc.setTextColor(...BODYc); pdfClean(t).split('\n').forEach(p => { if (!p.trim()) { y += 3; return; } const L = doc.splitTextToSize(p, W - 2*M); L.forEach(line => { ensure(6); doc.text(line, M, y); y += (size || 11) * 0.5; }); }); y += 2; },
+    space(h) { y += h; },
+    keep(h) { ensure(h); },
+    at() { return y; }, move(n) { y = n; },
+    item(n, lead, t) { doc.setFontSize(10.5); const LL = doc.splitTextToSize(pdfClean(lead), W - 2*M - 9), L = t ? doc.splitTextToSize(pdfClean(t), W - 2*M - 9) : []; ensure((LL.length + L.length) * 5 + 2); doc.setFont(PF, 'bold'); doc.setTextColor(...NAVYc); doc.text(n, M + 2, y); doc.text(LL, M + 9, y); y += LL.length * 5; if (L.length) { doc.setFont(PF, 'normal'); doc.setTextColor(...BODYc); doc.text(L, M + 9, y); y += L.length * 5; } y += 1.5; },
+    rule() { y += 2; ensure(8); doc.setFillColor(...TEALc); doc.rect(M, y, W - 2*M, 0.6, 'F'); y += 8; },
+    qr(cap) { if (!(typeof pdfHasQr === 'function' && pdfHasQr())) return; ensure(32); try { doc.addImage(PDFB.qr, 'PNG', W - M - 28, y - 4, 28, 28); } catch (e) { return; } doc.setFont(PF, 'bold'); doc.setFontSize(11.5); doc.setTextColor(...NAVYc); const L = doc.splitTextToSize(pdfClean(cap), W - 2*M - 34); doc.text(L, M, y + 8); y += 28; }
+  };
+  api.title(title); if (sub) { doc.setFont(PF, 'normal'); doc.setFontSize(10.5); doc.setTextColor(...MUTEDc); doc.text(pdfClean(sub), M, y); y += 8; }
+  if (typeof pdfIntro === 'function') pdfIntro(api, V.lede, V.why, V.guide || V.steps, TEALc, V.when); /* v1.9 opening section; v1.10: When to use it, and the customers edition's five steps as How to use it */
+  return api;
+}
+/* v1.9: lead magnet PDFs end with the booking line and the discovery QR code, as the sequence layout does.
+   The plain booking link prints (contact standards); the wording defaults to the empathy map's approved line. */
+function leadClose(plain) {
+  if (KS.mode !== 'leadmagnet' || typeof CALENDLY === 'undefined' || typeof CONTACT === 'undefined') return '';
+  return (C.lm_close || 'Want to talk it through? Book a free 30-minute discovery session with ' + CONTACT.name + ': ') + (plain ? CONTACT.calendlyBase.replace(/^https:\/\//, '') : CALENDLY) + '. ' + (C.lm_email || 'Or email ') + CONTACT.email + '.';
+}
+function pdfInvite(api) {
+  if (KS.mode !== 'leadmagnet' || typeof CONTACT === 'undefined' || typeof pdfBooking !== 'function') return false;
+  const cta = V.cta || {}, url = (typeof CALENDLY !== 'undefined' ? CALENDLY : CONTACT.calendlyBase).replace('utm_medium=web', 'utm_medium=pdf');
+  pdfBooking(api, {font: PF, navy: NAVYc, teal: TEALc, body: BODYc, clean: pdfClean, url,
+    heading: cta.heading || 'Want to talk it through?', body_text: cta.body || '',
+    who: 'Book a free 30-minute online discovery session with ' + CONTACT.name + ', ' + CONTACT.titleLong + '.',
+    benefits: ['Free, focused, 30 minutes and online', 'Specific to your organisation: no vendor agenda, no sales pitch', 'A clear-eyed view of where you are and what to do next'],
+    button: 'Book your free session', link_text: CONTACT.calendlyBase.replace(/^https:\/\//, ''), email_pre: 'Or email ', email: CONTACT.email,
+    qr_caption: 'Scan to book your session with ' + CONTACT.name});
+  return true;
+}
+function pdfClose(api) { if (!leadClose(true)) return; api.space(6); if (!pdfInvite(api)) api.para(leadClose(true), 10); }
+async function savePdf(api, filename, msg) {
+  msg.className = ''; msg.textContent = 'Preparing your PDF';
+  const blob = api.doc.output('blob');
+  const dl = await dlPromise;
+  if (dl) {
+    try { await dl.save({filename, data: blob}); msg.className = 'okmsg'; msg.textContent = 'PDF saved. Open it to print or keep.'; }
+    catch (e) { const c = e && e.code; msg.className = 'err'; msg.textContent = c === 'declined' ? 'Download cancelled.' : c === 'rate_limited' ? 'A download prompt is already open. Try again in a moment.' : 'Downloads aren\x27t available here. Use Copy instead.'; }
+    return;
+  }
+  try { const url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 4000); msg.className = 'okmsg'; msg.textContent = 'PDF downloaded. Open it to print or keep.'; }
+  catch (e) { msg.className = 'err'; msg.textContent = 'Downloads aren\x27t available here. Use Copy instead.'; }
+}
+
+function buildPlanner() {
+  const TAGS = ['Assumed', 'Heard', 'Observed'];
+  const row = (k, i) => `<div class="prow"><textarea class="grow" rows="1" id="p_${k}${i}" aria-label="${C.names[k]} ${i+1}" autocomplete="off" placeholder="${i === 0 ? 'Type what you think, or what you heard' : ''}"></textarea><select id="t_${k}${i}" aria-label="Evidence for ${C.names[k]} ${i+1}">${TAGS.map(t => `<option>${t}</option>`).join('')}</select></div>`;
+  const qset = k => `<fieldset class="pq ${k === 'fr' || k === 'fe' ? 'p' : ''}" style="grid-area:${k}"><legend><span class="seqn" aria-hidden="true">${NUM[k]}</span>${C.names[k]}<small>${AXIS[k]}; ${C.depth[k].toLowerCase()}</small></legend>${[0,1,2].map(i => row(k, i)).join('')}</fieldset>`;
+  $('tool').innerHTML = `<div class="planner" id="planner">
+    <h2 style="margin-top:40px">Plan a conversation: your FFWA map</h2>
+    <p>Use this to get inside the head of one person, or one team, you're leading through the change. Fill it in on this page, then copy it into your own notes (Word, OneNote, Notion, your phone, or an email to yourself). <b>Nothing is saved here, so copy it before you close the page.</b></p>
+    <div class="cards num" style="margin-top:16px">
+      <div class="card"><b>Before you talk</b>Write your best guess for each quadrant. Mark a line Heard or Observed only if they said it or you saw it.</div>
+      <div class="card"><b>During the conversation</b>Walk it in order: Frustrations, Fears, Wants, Aspirations. Use the Open, Go deeper and Check questions in the map above. When you learn something, change Assumed to Heard or Observed.</div>
+      <div class="card"><b>Afterwards</b>Decide which future is compounding, choose your next question, and copy the map into your notes. Come back to it at the next milestone.</div>
+    </div>
+    <p class="key"><b>Key:</b> <span><b>Assumed</b> your guess</span><span><b>Heard</b> they told you</span><span><b>Observed</b> you saw it in what they did</span></p>
+    <details class="eg" id="eg"><summary id="egsum"></summary><div id="egbody"></div><div class="actions"><button class="btn" id="useeg" type="button">Start from this example</button></div></details>
+    <div class="pform">
+      <label class="flab" for="p_who">Who it's about (a role label, not a name)</label><input type="text" id="p_who" autocomplete="off" placeholder="For example: payroll team, or new starter in accounts">
+      <label class="flab" for="p_change">The change</label><textarea class="grow" rows="1" id="p_change" autocomplete="off"></textarea>
+      <label class="flab" for="p_stage">Stage of the change</label><select id="p_stage">${V.stages.map(s => `<option value="${s[0]}">${s[1]} (${s[2]})</option>`).join('')}</select>
+      <div class="pgrid">${['fr','wa','fe','as'].map(qset).join('')}</div>
+      <fieldset class="fset"><legend>Which future is compounding?</legend>
+        <div class="opts" role="radiogroup" aria-label="Which future is compounding">${['The fears', 'The aspirations', 'Too early to tell'].map((t, i) => `<label class="radio"><input type="radio" name="fut" value="${t}" ${i === 2 ? 'checked' : ''}> ${t}</label>`).join('')}</div>
+        <label class="flab" for="p_why">Why you think so</label><input type="text" id="p_why" autocomplete="off"></fieldset>
+      <label class="flab" for="p_next">My next question</label><input type="text" id="p_next" autocomplete="off" placeholder="Pick one from the map above">
+      <p class="evid" id="evid" aria-live="polite"></p>
+      <div class="actions"><button class="btn primary" id="pcopy" type="button">Copy my map</button><button class="btn" id="ppdf" type="button">Download PDF</button><button class="btn" id="pclear" type="button">Clear</button><span id="pmsg" role="status"></span></div>
+      <div class="ai-slot" id="ai-slot" hidden></div>
+    </div></div>`;
+  const ids = ['who', 'change', 'why', 'next', ...SEQ.flatMap(k => [0,1,2].map(i => k + i))];
+  const gv = id => $('p_' + id).value.trim();
+  const stageLabel = () => { const s = V.stages.find(x => x[0] === $('p_stage').value); return s[1] + ' (' + s[2] + ')'; };
+  function evidence() {
+    const c = {Assumed: 0, Heard: 0, Observed: 0}; let n = 0;
+    SEQ.forEach(k => [0,1,2].forEach(i => { if (gv(k + i)) { c[$('t_' + k + i).value]++; n++; } }));
+    if (!n) { $('evid').textContent = 'Your map is empty so far. Start with your best guesses.'; return c; }
+    const share = c.Assumed / n;
+    $('evid').textContent = `${n} line${n > 1 ? 's' : ''}: ${c.Assumed} Assumed, ${c.Heard} Heard, ${c.Observed} Observed. ` + (share >= 0.6 ? 'Mostly guesswork so far: listen more before you act.' : share > 0.3 ? 'A mix of guesswork and evidence: keep asking, especially about the Assumed lines.' : 'Mostly evidence: you\x27re ready to respond at the right depth.');
+    return c;
+  }
+  function text() {
+    const c = evidence(), fut = document.querySelector('input[name=fut]:checked').value;
+    const date = new Date().toLocaleDateString('en-AU', {day: 'numeric', month: 'long', year: 'numeric'});
+    const q = k => { const lines = [0,1,2].filter(i => gv(k + i)).map(i => `- ${gv(k + i)} (${$('t_' + k + i).value})`); return lines.length ? lines.join('\n') : '- (not yet filled in)'; };
+    return `FFWA MAP: ${gv('who')}\nDate: ${date}\nThe change: ${gv('change') || '(not stated)'}\nStage: ${stageLabel()}\n\n` +
+      SEQ.map(k => `${NUM[k]} ${C.names[k].toUpperCase()} (${AXIS[k].toLowerCase()})\n${q(k)}`).join('\n\n') +
+      `\n\nWhich future is compounding? ${fut}.${gv('why') ? ' ' + gv('why') : ''}\nMy next question: ${gv('next') || '(not yet chosen)'}\nEvidence: ${c.Assumed} Assumed, ${c.Heard} Heard, ${c.Observed} Observed.`;
+  }
+  function example() {
+    const p = V.people[ind], st = V.stages.find(x => x[0] === stage), first = p.who.split(',')[0];
+    $('egsum').textContent = `See a filled-in example: ${p.who}, ${st[1].toLowerCase()}`;
+    $('egbody').innerHTML = `<p style="margin-top:12px">The change: ${esc(p.change)}. What ${esc(first)} said or did is marked Heard or Observed; what sits underneath is still the leader's guess, so it's marked Assumed until it's checked.</p><div class="egrid">` +
+      ['fr','wa','fe','as'].map(k => { const e = p.st[stage][k]; const tag = /^"|^\x22/.test(e[0]) || e[0].startsWith('A joke') ? 'Heard' : 'Observed';
+        return `<div class="egc ${k === 'fr' || k === 'fe' ? 'p' : ''}" style="grid-area:${k}"><b>${NUM[k]} ${C.names[k]}</b><ul><li>${esc(e[0])} <em>(${tag})</em></li><li>${esc(e[1])} <em>(Assumed)</em></li></ul></div>`; }).join('') + '</div>';
+  }
+  window.__plannerExample = example;
+  $('useeg').addEventListener('click', () => {
+    const p = V.people[ind];
+    $('p_who').value = p.who.split(', ')[1] || p.who; $('p_change').value = p.change; $('p_stage').value = stage;
+    SEQ.forEach(k => { const e = p.st[stage][k], tag = /^"|^\x22/.test(e[0]) || e[0].startsWith('A joke') ? 'Heard' : 'Observed';
+      $('p_' + k + '0').value = e[0].replace(/^"|"$/g, ''); $('t_' + k + '0').value = tag; $('p_' + k + '1').value = e[1]; $('t_' + k + '1').value = 'Assumed'; $('p_' + k + '2').value = ''; $('t_' + k + '2').value = 'Assumed'; });
+    evidence(); $('pmsg').textContent = '';
+  });
+  document.querySelectorAll('#planner input, #planner select, #planner textarea').forEach(e => e.addEventListener('input', () => { evidence(); $('pmsg').textContent = ''; }));
+  $('pcopy').addEventListener('click', () => {
+    const filled = SEQ.some(k => [0,1,2].some(i => gv(k + i)));
+    if (!gv('who') || !filled) { $('pmsg').className = 'err'; $('pmsg').textContent = !gv('who') ? 'Add a role label in "Who it\x27s about" first.' : 'Fill in at least one line first.'; return; }
+    const ev = window.KIT_EV || [];
+    copyText(text() + (ev.length ? '\n\nEvidence from the empathy map (what you have seen and heard):\n' + ev.map(x => '- ' + x).join('\n') : ''), $('pmsg'), null);
+  });
+  const plannerReady = () => { const filled = SEQ.some(k => [0,1,2].some(i => gv(k + i))); if (!gv('who') || !filled) { $('pmsg').className = 'err'; $('pmsg').textContent = !gv('who') ? 'Add a role label in "Who it\x27s about" first.' : 'Fill in at least one line first.'; return false; } return true; };
+  $('ppdf').addEventListener('click', () => {
+    if (!plannerReady()) return;
+    /* LEAD MAGNET EMAIL STEP: the site that hosts a lead magnet page sets window.KIT_PDF_GATE(done) to ask for an email
+       before the PDF (gps-ai-lead-magnet-builder). Without it, the PDF downloads straight away. Copy is never gated.
+       Added v1.8, the same hook as page_template_sequence.html; one email unlocks every PDF on the page. */
+    if (typeof window.KIT_PDF_GATE === 'function' && !window.KIT_PDF_OK) { window.KIT_PDF_GATE(() => { window.KIT_PDF_OK = true; $('ppdf').click(); }); return; }
+    const api = pdfDoc('FFWA map: ' + gv('who'), today());
+    if (!api) { $('pmsg').className = 'err'; $('pmsg').textContent = 'The PDF tool didn\x27t load. Check your connection, or use Copy.'; return; }
+    const c = evidence(), fut = document.querySelector('input[name=fut]:checked').value;
+    api.meta('The change', gv('change') || 'Not stated'); api.meta('Stage', stageLabel());
+    SEQ.forEach(k => { api.heading(NUM[k] + '  ' + C.names[k] + '  (' + AXIS[k].toLowerCase() + '; ' + C.depth[k].toLowerCase() + ')', (k === 'fr' || k === 'fe') ? NAVYc : TEALc);
+      const lines = [0,1,2].filter(i => gv(k + i)); if (!lines.length) api.bullet('Not yet filled in'); lines.forEach(i => api.bullet(gv(k + i), $('t_' + k + i).value)); });
+    api.heading('Which future is compounding?', NAVYc); api.para(fut + '.' + (gv('why') ? ' ' + gv('why') : ''));
+    api.heading('My next question', TEALc); api.para(gv('next') || 'Not yet chosen');
+    if ((window.KIT_EV || []).length) { api.heading('Evidence from the empathy map', NAVYc); window.KIT_EV.forEach(x => api.bullet(x)); }
+    api.heading('Evidence', NAVYc); api.para(`${c.Assumed} Assumed, ${c.Heard} Heard, ${c.Observed} Observed. Assumed: your guess. Heard: they told you. Observed: you saw it in what they did.`, 10);
+    pdfClose(api);
+    savePdf(api, `FFWA-map_${slugify(gv('who'))}_${isoDay()}.pdf`, $('pmsg'));
+  });
+  let armed = false;
+  $('pclear').addEventListener('click', () => {
+    if (!armed) { armed = true; $('pclear').textContent = 'Click again to clear everything'; $('pclear').classList.add('confirm'); setTimeout(() => $('pclear').classList.remove('confirm'), 4000); setTimeout(() => { armed = false; $('pclear').textContent = 'Clear'; }, 4000); return; }
+    armed = false; $('pclear').textContent = 'Clear';
+    document.querySelectorAll('#planner input[type=text], #planner textarea').forEach(e => e.value = ''); document.querySelectorAll('#planner select[id^=t_]').forEach(e => e.value = 'Assumed');
+    document.querySelector('input[name=fut][value="Too early to tell"]').checked = true; evidence(); $('pmsg').textContent = '';
+  });
+  example(); evidence();
+}
+
+function buildTool() {
+  const field = (id, label) => `<label class="flab" for="${id}">${label}</label><input type="text" id="${id}" autocomplete="off">`;
+  const set = (k, hint) => `<fieldset class="fset"><legend>${NUM[k]} ${C.names[k]}<span>${hint}</span></legend>${[0,1,2].map(i => `<textarea class="grow" rows="1" id="${k}${i}" aria-label="${C.names[k]} ${i+1}" autocomplete="off"></textarea>`).join('')}</fieldset>`;
+  $('tool').innerHTML = `<h2 style="margin-top:40px">Build your statement</h2>
+    <p>Start from an example, then make it yours. Use their words, not yours.</p>
+    <div class="actions"><button class="btn" id="loadex" type="button"></button><button class="btn" id="clearall" type="button">Clear all</button></div>
+    <div class="build"><div>
+        ${field('niche', 'Who it\x27s for (the client, segment or niche)')}
+        ${field('short', 'A short name for them (for example, owners)')}
+        ${set('fr', 'Full sentences, in their words')}
+        ${set('fe', 'Each completes \x22they start to worry that [the fear]\x22')}
+        ${set('wa', 'Each frustration reversed and made bigger')}
+        ${set('as', 'If the wants kept building, what becomes possible?')}
+      </div>
+      <div class="out" aria-live="polite"><div class="meter"><span id="wc"></span><span id="tm"></span></div><p class="st" id="st"></p><div class="checks" id="checks"></div>
+        <div class="actions"><button class="btn primary" id="copyst" type="button">Copy the statement</button><button class="btn" id="pdfst" type="button">Download PDF</button><span id="stmsg" role="status"></span></div></div></div>`;
+  const ids = ['niche','short', ...SEQ.flatMap(k => [0,1,2].map(i => k + i))];
+  const val = id => $(id).value.trim();
+  const low = s => lowFirst(s);
+  const dot = s => s && !/[.!?][\x22\x27]?$/.test(s) ? s + '.' : s;
+  const list = a => a.length === 3 ? `${a[0]}; ${a[1]}; and ${a[2]}` : a.join('; ');
+  function load() { const s = V.statement[ind]; $('niche').value = s.niche; $('short').value = s.short; SEQ.forEach(k => s[k].forEach((t, i) => $(k + i).value = t)); out(); }
+  window.loadExampleLabel = () => { $('loadex').textContent = 'Load the ' + IND.find(x => x[0] === ind)[1].toLowerCase() + ' example'; };
+  function out() {
+    const g = k => [0,1,2].map(i => val(k + i)).filter(Boolean);
+    const fr = g('fr').map(dot), fe = g('fe'), wa = g('wa'), as = g('as'), who = val('niche') || '[who it\x27s for]', sh = val('short') || 'people';
+    const missing = ids.filter(id => !val(id)).length;
+    const p1 = `From my experience, working with ${who}, three things tend to wear people down. ` + (fr.length ? fr.slice(0, -1).join(' ') + (fr.length > 1 ? ' And ' + low(fr[fr.length-1]) : fr[0]) : '[three frustrations]');
+    const p2 = `Our experience is that if these aren't addressed, ${sh} start to worry that ` + (fe.length ? list(fe) : '[three fears]') + '.';
+    const p3 = `When we work with ${sh}, we look to create ` + (wa.length ? list(wa) : '[three wants]') + '.';
+    const p4 = `Over time, that's what makes it possible to ` + (as.length ? list(as) : '[three aspirations]') + '. The difference between those two futures is what we work on.';
+    const text = [p1, p2, p3, p4, `How does that compare with what you're seeing? What have I missed?`].join('\n\n');
+    $('st').textContent = text;
+    const words = text.split(/\s+/).filter(Boolean).length, secs = Math.round(words / 140 * 60);
+    $('wc').textContent = words + ' words';
+    $('tm').textContent = 'About ' + (secs < 60 ? secs + ' seconds' : Math.floor(secs/60) + ' min ' + String(secs % 60).padStart(2, '0') + ' sec') + ' to say';
+    const prev = {}; document.querySelectorAll('#checks input').forEach(c => prev[c.dataset.f] = c.checked);
+    $('checks').innerHTML = '<b style="color:var(--navy)">Fear check: does at least one aspiration answer each fear?</b>' + fe.map(f => `<label><input type="checkbox" data-f="${esc(f)}" ${prev[f] ? 'checked' : ''}> ${esc(f)}</label>`).join('') + `<p class="flag" id="flag"></p>` + (missing ? `<p class="flag">${missing} field${missing > 1 ? 's' : ''} still empty.</p>` : '') + (words > 280 ? '<p class="flag">That\x27s over two minutes. Shorten each point to a phrase.</p>' : '');
+    const upd = () => { const n = [...document.querySelectorAll('#checks input')].filter(c => !c.checked).length; $('flag').textContent = n ? n + ' fear' + (n > 1 ? 's' : '') + ' not yet answered. Never leave a fear hanging.' : ''; };
+    document.querySelectorAll('#checks input').forEach(c => c.addEventListener('change', upd)); upd();
+    window.__st = text; window.__missing = missing;
+  }
+  ids.forEach(id => $(id).addEventListener('input', out));
+  $('loadex').addEventListener('click', load);
+  $('clearall').addEventListener('click', () => { ids.forEach(id => $(id).value = ''); $('stmsg').textContent = ''; out(); });
+  $('copyst').addEventListener('click', () => { if (window.__missing) { $('stmsg').className = 'err'; $('stmsg').textContent = 'Fill in all the fields first.'; return; } copyText(window.__st, $('stmsg'), null); });
+  $('pdfst').addEventListener('click', () => {
+    if (window.__missing) { $('stmsg').className = 'err'; $('stmsg').textContent = 'Fill in all the fields first.'; return; }
+    if (typeof window.KIT_PDF_GATE === 'function' && !window.KIT_PDF_OK) { window.KIT_PDF_GATE(() => { window.KIT_PDF_OK = true; $('pdfst').click(); }); return; } /* v1.8 email step, as above */
+    const api = pdfDoc('FFWA positioning statement', 'For ' + val('niche') + '   |   ' + today());
+    if (!api) { $('stmsg').className = 'err'; $('stmsg').textContent = 'The PDF tool didn\x27t load. Check your connection, or use Copy.'; return; }
+    api.heading('The statement', TEALc, null); api.para(window.__st, 11.5);
+    api.para($('wc').textContent + '. ' + $('tm').textContent + '.', 10);
+    api.heading('Their FFWA, from their side', NAVYc);
+    SEQ.forEach(k => { api.heading(NUM[k] + '  ' + C.names[k], (k === 'fr' || k === 'fe') ? NAVYc : TEALc); [0,1,2].forEach(i => api.bullet(val(k + i))); });
+    const unanswered = [...document.querySelectorAll('#checks input')].filter(c => !c.checked).map(c => c.dataset.f);
+    if ((window.KIT_EV || []).length) { api.heading('Evidence from the empathy map', NAVYc); window.KIT_EV.forEach(x => api.bullet(x)); }
+    api.heading('Fear check', NAVYc); api.para(unanswered.length ? 'Not yet answered by an aspiration: ' + unanswered.join('; ') + '.' : 'Every fear is answered by at least one aspiration.', 10.5);
+    pdfClose(api);
+    savePdf(api, `FFWA-statement_${slugify(val('niche'))}_${isoDay()}.pdf`, $('stmsg'));
+  });
+  window.loadExampleLabel(); load();
+}
+render();
+
+const ITEMS = V.sort.items, picks = {}, NM = {fr:'Frustration', fe:'Fear', wa:'Want', as:'Aspiration'};
+$('pcomment').textContent = '"' + V.sort.comment + '"';
+function renderSort() {
+  $('sort').innerHTML = ITEMS.map((it, i) => `<div class="item"><p>${esc(it[0])}</p><div class="opts" role="group" aria-label="Choose for statement ${i+1}">${Object.keys(NM).map(k => `<button type="button" data-i="${i}" data-k="${k}" aria-pressed="${picks[i] === k}">${NM[k]}</button>`).join('')}</div><div class="res" id="res${i}"></div></div>`).join('');
+  $('sort').querySelectorAll('.opts button').forEach(b => b.addEventListener('click', () => { picks[b.dataset.i] = b.dataset.k; $('err').textContent = ''; renderSort(); }));
+}
+renderSort();
+$('check').addEventListener('click', () => {
+  if (Object.keys(picks).length < ITEMS.length) { $('err').textContent = 'Choose one for each statement first.'; return; }
+  let right = 0;
+  ITEMS.forEach((it, i) => { const ok = picks[i] === it[1]; if (ok) right++; const r = $('res' + i); r.className = 'res ' + (ok ? 'ok' : 'no'); r.textContent = (ok ? 'Right. ' : 'Not quite. ') + it[2]; });
+  $('check').textContent = right + ' of 4. Check again';
+});
+$('reset').addEventListener('click', () => { Object.keys(picks).forEach(k => delete picks[k]); $('err').textContent = ''; $('check').textContent = 'Check my answers'; renderSort(); });
+}
+
+/* ---- Kit engine wiring (framework kit builder) ---- */
+(function kitWire() {
+  const esc2 = t => String(t).replace(/[&<>\x22\x27]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '\x22': '&quot;', '\x27': '&#39;'}[c]));
+  const fc = document.getElementById('foot-copy'); if (fc) fc.textContent = '© Andrew Cooke ' + new Date().getFullYear();
+  if (KS.client && KS.client.name) { const cl = document.getElementById('client-line'); cl.textContent = 'Prepared for ' + KS.client.name; cl.hidden = false; }
+  if (KS.next_step && KS.next_step.heading) {
+    document.getElementById('h-next').textContent = KS.next_step.heading;
+    document.getElementById('nextp').textContent = KS.next_step.body || '';
+    document.getElementById('nextstep').hidden = false;
+  }
+  /* Warm-up pointer: a lens that comes before this framework (for example the empathy map before FFWA) */
+  (function warmup() {
+    const w = (KS.lenses || []).find(l => l.role === 'warmup' && l.status === 'live'), W = (DATA.common || {}).warmup, el = document.getElementById('warmup');
+    if (!w || !w.url || !W || !el) return;
+    el.innerHTML = '<b>' + esc2(W.lead) + '</b> ' + esc2(W.text) + ' <a href="' + esc2(w.url) + '" id="warmup-link">' + esc2(W.link) + '</a>';
+    el.hidden = false;
+    document.addEventListener('input', e => { if (e.isTrusted && e.target.closest && e.target.closest('#tool')) window.KIT_TYPED = true; });
+    document.getElementById('warmup-link').addEventListener('click', e => {
+      const busy = !!window.KIT_TYPED || !!(window.KIT_EV || []).length || !!document.querySelector('.kit-carried');
+      if (busy) { e.preventDefault(); window.open(e.currentTarget.href, '_blank', 'noopener'); }
+    });
+  })();
+  /* Answers that travel to a lens: the planner fields grouped by element */
+  function answers() {
+    const a = {};
+    document.querySelectorAll('#planner .pgrid input[type=text], #planner .pgrid textarea').forEach(e => { const k = e.id.replace(/^p_/, '').replace(/\d+$/, ''); const t = document.getElementById('t_' + e.id.slice(2)); if (e.value.trim()) (a[k] = a[k] || []).push([e.value.trim(), t ? t.value : '']); });
+    return a;
+  }
+  const live = (KS.lenses || []).filter(l => l.url && l.role !== 'warmup');
+  if (live.length) {
+    document.getElementById('lensc').innerHTML = live.map((l, i) => `<div class="card lens-card"><b>${esc2(l.name)}</b>${esc2(l.when || '')}<br><a href="${esc2(l.url)}" data-lens="${i}" target="_blank" rel="noopener">Open ${esc2(l.name)}</a></div>`).join('');
+    document.getElementById('lenses').hidden = false;
+    document.getElementById('lensc').addEventListener('click', e => {
+      const a = e.target.closest('a[data-lens]'); if (!a) return;
+      const l = live[+a.dataset.lens], same = !/^https?:/i.test(l.url) || new URL(l.url, location.href).origin === location.origin;
+      if (same) { a.href = l.url.split('#')[0] + '#from=' + encodeURIComponent(JSON.stringify({kit: KS.kit, edition: DATA.version.key, answers: answers()})); }
+    });
+  }
+  /* Text boxes grow to fit their notes */
+  const fit = el => { el.style.height = 'auto'; el.style.height = (el.scrollHeight + 2) + 'px'; };
+  const fitAll = () => document.querySelectorAll('textarea.grow').forEach(fit);
+  document.addEventListener('input', e => { if (e.target.matches && e.target.matches('textarea.grow')) fit(e.target); });
+  document.addEventListener('click', () => setTimeout(fitAll, 0)); window.addEventListener('resize', fitAll); setTimeout(fitAll, 0);
+  /* Notes carried in from a lens (for example the empathy map): fill the planner, then show where they came from */
+  (function receive() {
+    const m = location.hash.match(/#from=(.+)$/); if (!m) return;
+    let d;
+    if (m[1] === 'tab') { try { d = JSON.parse(sessionStorage.getItem('kit-carry') || 'null'); sessionStorage.removeItem('kit-carry'); } catch (e) { d = null; } }
+    else { try { d = JSON.parse(decodeURIComponent(m[1])); } catch (e) { d = null; } }
+    if (!d) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} return; }
+    const set = (id, v) => { const el = document.getElementById(id); if (el && v && !el.value) { el.value = v; el.dispatchEvent(new Event('input', {bubbles: true})); } };
+    set('p_who', d.who); set('p_change', d.change);
+    const force = (id, v) => { const el = document.getElementById(id); if (el && v) { el.value = v; el.dispatchEvent(new Event('input', {bubbles: true})); } };
+    const lowc = t => lowFirst(t);
+    if (d.who) force('niche', lowc(d.who));
+    else { const ni = document.getElementById('niche'); if (ni) { ni.value = ''; ni.placeholder = 'Add who this is for, for example: owners of family-run cafes'; ni.classList.add('needs'); ni.dispatchEvent(new Event('input', {bubbles: true})); } }
+    { const sh = document.getElementById('short'); if (sh && (d.who || document.getElementById('niche'))) { sh.value = d.short || ''; sh.dispatchEvent(new Event('input', {bubbles: true})); if (!d.short) { sh.placeholder = 'Add a short name, for example: owners'; sh.classList.add('needs'); } } }
+    ['fr', 'fe', 'wa', 'as'].forEach(k => [0, 1, 2].forEach(i => { const el = document.getElementById('p_' + k + i) || document.getElementById(k + i); if (el) { el.value = ''; el.dispatchEvent(new Event('input', {bubbles: true})); } }));
+    let placed = 0; const extra = [];
+    ['fr', 'fe', 'wa', 'as'].forEach(k => ((d.items && d.items[k]) || []).forEach((x, i) => {
+      const el = document.getElementById('p_' + k + i) || document.getElementById(k + i);
+      if (!el) { extra.push(x[0]); return; }
+      el.value = x[0]; el.dispatchEvent(new Event('input', {bubbles: true}));
+      const t = document.getElementById('t_' + k + i); if (t && x[1]) t.value = x[1];
+      placed++;
+    }));
+    const ev = ((d.items && d.items.ev) || []).map(x => x[0] + (x[1] ? ' (' + x[1] + ')' : ''));
+    window.KIT_EV = ev;
+    const nNotes = n => n === 1 ? '1 note has' : n + ' notes have';
+    const tool = document.getElementById('tool'); if (!tool) return;
+    const box = document.createElement('div'); box.className = 'nextstep kit-carried'; box.setAttribute('role', 'status');
+    const stmt = !!document.getElementById('niche');
+    box.innerHTML = (stmt ? (placed ? '<p><b>Your empathy map notes are in.</b> ' + nNotes(placed) + ' been placed in the statement builder below. The Assumed, Heard and Observed marks stay on your empathy map, so check each line, and that it reads well in the statement, before you use it.</p>' : '<p><b>Your empathy map notes are in.</b> Only your evidence came across: fill in more of the map to place notes in the quadrants.</p>')
+      : placed ? '<p><b>Your empathy map notes are in.</b> ' + nNotes(placed) + ' been placed below, ' + (placed === 1 ? 'with its' : 'each with its') + ' Assumed, Heard or Observed mark. ' + (placed === 1 ? 'Check it: it may belong in another quadrant.' : 'Check each one: some pains may really be fears, and some gains may be aspirations.') + '</p>' : '<p><b>Your empathy map notes are in.</b> Only your evidence came across: fill in more of the map to place notes in the quadrants.</p>') +
+      (ev.length ? '<p><b>Your evidence (what you have seen and heard):</b> ' + ev.map(esc2).join('; ') + '. ' + (stmt ? 'It is included in the statement PDF.' : 'It is included when you copy the map or download the PDF.') + '</p>' : '') +
+      (stmt && placed ? '<p>The statement needs a line in every box before you can copy it. Where you have fewer notes than boxes, add your own line or reword one you have.</p>' : '') +
+      (extra.length ? '<p><b>Notes that did not fit:</b> ' + extra.map(esc2).join('; ') + '</p>' : '');
+    tool.insertBefore(box, tool.firstChild);
+    /* Once notes have arrived, loading an example or clearing needs a second click */
+    const guard = {loadex: 'Click again to replace your notes', clearall: 'Click again to clear your notes', useeg: 'Click again to replace your notes'}; let armedId = null;
+    document.addEventListener('click', e => {
+      const b = e.target.closest && e.target.closest('button'); if (!b || !guard[b.id]) return;
+      if (armedId === b.id) { armedId = null; b.classList.remove('confirm'); b.textContent = b.dataset.label; return; }
+      e.preventDefault(); e.stopImmediatePropagation(); armedId = b.id; b.dataset.label = b.textContent; b.textContent = guard[b.id]; b.classList.add('confirm');
+      setTimeout(() => { if (armedId === b.id) { armedId = null; b.textContent = b.dataset.label; b.classList.remove('confirm'); } }, 4000);
+    }, true);
+    setTimeout(fitAll, 0);
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    setTimeout(() => box.scrollIntoView({block: 'start'}), 50);
+  })();
+  /* Reserved place for a future AI helper: off unless the content file switches it on */
+  const slot = document.getElementById('ai-slot');
+  if (slot && KS.ai && KS.ai.enabled) {
+    slot.innerHTML = `<button class="btn" type="button" id="ai-draft">${esc2(KS.ai.button_label || 'Help me draft')}</button><span class="ai-msg" id="ai-msg" role="status"></span>`;
+    slot.hidden = false;
+    document.getElementById('ai-draft').addEventListener('click', () => { document.getElementById('ai-msg').textContent = 'This helper is not available yet.'; });
+  }
+})();
+</script>
+</body>
+</html>

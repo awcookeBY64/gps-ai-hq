@@ -1,0 +1,40 @@
+/* COPIED VERBATIM from contact standards Reference 04 s4. Do not edit here: change the source skill, then re-copy. */
+.r-andrew{
+  background:var(--white);border-radius:var(--radius-lg);
+  padding:var(--space-6) var(--space-6) var(--space-5);margin-bottom:var(--space-4);
+  border:1.5px solid var(--rule);
+  display:flex;align-items:flex-start;gap:var(--space-5);
+}
+.r-andrew-avatar{
+  width:56px;height:56px;border-radius:50%;
+  background:var(--navy);color:var(--amber);
+  font-size:var(--fs-h3);font-weight:800;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  position:relative;overflow:hidden;
+}
+.r-andrew-body{flex:1;min-width:0}
+.r-andrew-name{
+  font-size:var(--fs-h3);font-weight:700;color:var(--navy);margin-bottom:var(--space-1);
+}
+.r-andrew-title{
+  font-size:var(--fs-body-sm);color:var(--muted);margin-bottom:var(--space-2);line-height:1.4;
+}
+.r-andrew-creds{
+  font-size:var(--fs-caption);color:var(--body);line-height:1.6;
+  padding:var(--space-2) var(--space-3);background:var(--navy-lt);
+  border-radius:var(--radius-lg);margin-bottom:var(--space-3);
+}
+.r-andrew-email{
+  display:inline-flex;align-items:center;gap:var(--space-1);min-height:44px;
+  font-family:inherit;font-size:var(--fs-body-lg);font-weight:700;color:var(--teal);
+  background:none;border:0;padding:0;cursor:pointer;text-align:left;
+  text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;
+  overflow-wrap:anywhere;
+}
+.r-andrew-email:hover{color:var(--navy)}
+.r-andrew-links{
+  display:flex;gap:var(--space-4);align-items:center;margin-top:var(--space-2);flex-wrap:wrap;
+}
+.r-andrew-site{font-size:var(--fs-body-sm);color:var(--muted)}
+.r-andrew-site a{color:var(--muted);font-weight:600;text-decoration:none}
+.r-andrew-site a:hover{color:var(--navy)}

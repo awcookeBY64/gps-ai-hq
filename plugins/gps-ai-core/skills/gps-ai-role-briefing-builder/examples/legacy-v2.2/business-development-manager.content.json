@@ -1,0 +1,247 @@
+{
+  "a": "#047857",
+  "am": "#10b981",
+  "al": "#d1fae5",
+  "title": "AI Briefing for Business Development Managers | GPS-AI",
+  "meta": "A strategic AI briefing for Business Development and Sales leaders in Australian mid-size businesses. Governance, risk, and practical next steps.",
+  "utm": "business-development-manager-briefing",
+  "tag": "gps-ai-business-development-manager-briefing",
+  "navbrand": "GPS-AI &middot; Business Development AI Briefing",
+  "badge": "🤝 For Business Development &amp; Sales Leaders",
+  "h1": "AI Can Multiply Your Pipeline &mdash; or Quietly Put Your Brand and Compliance at Risk",
+  "herosub": "Your team is already using AI to research prospects, draft outreach, and write proposals. Done well, it is a force multiplier. Done carelessly, it breaches the Spam Act and damages trust. This briefing shows you how to get the upside safely.",
+  "emailsubj": "Business Development AI Briefing — Discovery Session",
+  "summary1": "AI-written cold emails. Prospect lists enriched from who-knows-where. Proposals drafted in seconds with claims nobody verified. Your BD team is moving faster than ever &mdash; but speed without rules is exactly how a business ends up with Spam Act breaches, misleading claims, and prospect data handled in ways that would not survive scrutiny.",
+  "summary2": "GPS-AI works with sales and business development leaders in mid-size Australian businesses to turn AI into a genuine growth engine &mdash; with consent, accuracy, and data handling built in. We help you move from risky, inconsistent AI use to a governed approach that wins more work without putting your brand or your compliance on the line.",
+  "stats": [
+    [
+      "50%",
+      "more qualified leads reported by AI-assisted sales teams",
+      "McKinsey, 2024"
+    ],
+    [
+      "67%",
+      "of B2B buyers expect timely, personalised, relevant outreach",
+      "Salesforce, 2024"
+    ],
+    [
+      "24%",
+      "of sales organisations have any rules for AI in client communications",
+      "Gartner, 2024"
+    ]
+  ],
+  "research": [
+    [
+      "AI Is Already Writing Your Outreach",
+      "Prospecting, first-touch emails, and follow-ups are the first tasks BD teams hand to AI. Most of it goes out with no check on consent, accuracy, or whether the claims are defensible."
+    ],
+    [
+      "The Spam Act Does Not Care That AI Wrote It",
+      "Unsolicited commercial messages without consent and a working unsubscribe breach the Spam Act 2003 &mdash; at up to substantial daily penalties. AI makes it trivially easy to send more of them, faster."
+    ],
+    [
+      "Unverified Claims Become Legal Exposure",
+      "An AI-drafted proposal that overstates a capability or result can amount to misleading or deceptive conduct under Australian Consumer Law. The buyer relies on it; the business owns it."
+    ],
+    [
+      "Trust Is the Real Conversion Lever",
+      "Buyers can tell mass-generated, generic AI outreach from genuine relevance. The teams that win use AI to be faster and sharper &mdash; not to flood inboxes with low-trust noise."
+    ]
+  ],
+  "ffwa_intro": "What Business Development leaders are actually experiencing &mdash; and where GPS-AI specifically intervenes.",
+  "ffwa": {
+    "frustrations": [
+      "Reps using different AI tools with no shared standard for outreach or proposals",
+      "AI-drafted claims and figures you have to fact-check before they reach a buyer",
+      "No clear line on what prospect data is safe to load into AI tools",
+      "Pressure to grow pipeline fast while owning the brand and compliance risk",
+      "Generic AI outreach that lands flat and erodes the relationships you have built"
+    ],
+    "frustrations_r": "We help you set a clear standard for AI-assisted selling &mdash; approved tools, consent rules, claim-verification, and a brand voice that keeps outreach genuinely relevant.",
+    "fears": [
+      "A Spam Act breach from AI-generated outreach sent without consent",
+      "A misleading AI-drafted claim in a proposal triggering a complaint or dispute",
+      "Prospect or client data loaded into an unapproved AI tool",
+      "A generic, off-brand AI message damaging a relationship you spent years building",
+      "Competitors out-selling you because their AI use is faster and better governed"
+    ],
+    "fears_r": "GPS-AI builds consent, data, and claim-verification rules into your sales process, with a human review gate so nothing reaches a buyer that the business can not stand behind.",
+    "wants": [
+      "A clear standard for how AI is used across outreach and proposals",
+      "More qualified pipeline without raising brand or compliance risk",
+      "Confidence that consent and prospect data are handled within the law",
+      "On-brand, relevant AI outreach that strengthens relationships",
+      "Recognition as the BD leader who scaled growth the right way"
+    ],
+    "wants_r": "The C.L.A.R.I.T.Y. framework gives you exactly this: a stage-gated path from clarifying where AI adds real selling value to governed, documented wins in your numbers.",
+    "aspirations": [
+      "AI-accelerated selling that is the team standard, not a few reps’ hack",
+      "A pipeline engine where every rep prospects and proposes the same governed way",
+      "Capability that makes onboarding new BD hires dramatically faster",
+      "A sales function ready for AI agents that research, draft, and follow up",
+      "A growth track record that positions you for sales leadership"
+    ],
+    "aspirations_r": "GPS-AI helps you build the AI selling playbook, train your team, and put the guardrails in place so AI maturity becomes a real competitive advantage in your market."
+  },
+  "help": [
+    [
+      "AI Selling Audit",
+      "We map how AI is used across your BD function &mdash; tools, tasks, and data &mdash; and score each use for compliance risk, data exposure, and revenue value."
+    ],
+    [
+      "AI Selling Standard",
+      "A practical standard covering approved tools, consent and Spam Act rules, what prospect data can be used, claim-verification, and brand voice. Usable on Monday, defensible in a dispute."
+    ],
+    [
+      "AI Literacy for Sales Teams",
+      "Role-specific training for BD reps and managers &mdash; not \"what is AI\", but how to prompt, personalise, verify, and stay compliant in outreach and proposals."
+    ],
+    [
+      "Pilot Design &amp; Review Gates",
+      "We scope a focused pilot on one segment or campaign with clear metrics, consent rules, and review checkpoints &mdash; so you prove ROI with evidence, not anecdote."
+    ],
+    [
+      "Pipeline Reporting &amp; Assurance",
+      "Reporting that shows AI-driven pipeline growth with the assurance layer attached &mdash; what was reviewed, what data was used, and how consent was managed."
+    ],
+    [
+      "ISO/IEC 42001 Readiness",
+      "For organisations ready to formalise: we build the AI management system documentation that turns your selling governance into a certifiable standard."
+    ]
+  ],
+  "clarity_intro": "For sales and BD leaders, this means a structured path from risky, scattered AI use to a governed growth engine. We clarify where AI genuinely lifts conversion, build literacy before capability, align AI use to consent and brand rules, and yield documented pipeline wins. No shortcuts. No guesswork.",
+  "mandate": [
+    [
+      "Spam Act 2003:",
+      "Commercial electronic messages need consent, accurate sender identification, and a functional unsubscribe. AI-generated outreach is squarely covered &mdash; the ACMA enforces this with significant penalties."
+    ],
+    [
+      "Australian Consumer Law:",
+      "Claims in AI-drafted proposals, pitches, and marketing must not be misleading or deceptive. Unverified AI output that a buyer relies on can expose the business to action."
+    ],
+    [
+      "Privacy Act 1988 (APPs):",
+      "Prospect and client data fed into AI tools, and AI-driven enrichment or scraping, must comply with the Australian Privacy Principles &mdash; including how the data was collected and used."
+    ],
+    [
+      "Notifiable Data Breaches Scheme:",
+      "If an AI tool used in BD causes a breach of personal information, the OAIC and affected individuals must be notified. An unapproved tool is not a defence."
+    ],
+    [
+      "Corporations Act s.180 &mdash; Due Diligence:",
+      "Revenue forecasts and representations that boards rely on increasingly involve AI. Directors must exercise due diligence over the risk that introduces."
+    ],
+    [
+      "Voluntary AI Safety Standard:",
+      "Australia’s guardrails emphasise transparency and human oversight. Disclosing and supervising AI use in client-facing communication is the practical expression of these expectations."
+    ]
+  ],
+  "mandate_cta": "Not sure where your outreach and proposals sit against these obligations? Let’s map it together.",
+  "swot_persp": "Business Development",
+  "swot": {
+    "s": [
+      "Direct ownership of the revenue engine AI can most accelerate",
+      "Relationships and market insight AI can sharpen but not replace",
+      "Clear conversion metrics to prove AI value with evidence",
+      "Trusted to set how the team sells and represents the brand"
+    ],
+    "w": [
+      "Limited time &mdash; governance competes with hitting the number",
+      "Reps trained to sell, not to assess AI compliance and data risk",
+      "No shared standard &mdash; every rep improvises their AI use",
+      "Outreach quality and consent are hard to see until a complaint lands"
+    ],
+    "o": [
+      "Become the leader who scaled growth with AI the right way",
+      "Lift qualified pipeline while reducing brand and compliance risk",
+      "Build a repeatable AI selling playbook that scales across the team",
+      "Position yourself for broader sales and commercial leadership"
+    ],
+    "t": [
+      "AI outreach spreading across reps faster than you can standardise it",
+      "A Spam Act breach or misleading claim becoming a costly incident",
+      "Prospect data handled in ways that would not survive scrutiny",
+      "Better-governed competitors selling faster and winning your deals"
+    ]
+  },
+  "swot_cta": "Your SWOT picture becoming clearer? A Discovery Session turns this analysis into a concrete growth action plan.",
+  "stakes_good": "AI becomes a governed growth engine &mdash; more qualified pipeline, sharper proposals, faster follow-up &mdash; with consent and claim-verification protecting your brand. Buyers trust your outreach. Your reps build AI skills that lift conversion. You become the BD leader who scaled growth without the blow-ups.",
+  "stakes_bad": "AI outreach spreads unmanaged until a Spam Act breach, a misleading claim, or a data incident becomes a costly problem. BD wears the brand and compliance damage. Buyers tune out generic AI noise. Better-governed competitors win the deals, and you spend the next year rebuilding trust and retrofitting rules.",
+  "imp_h2": "Five Imperatives for Business Development Leaders",
+  "imperatives": [
+    [
+      "Audit AI Use Across Your BD Function",
+      "Map every AI tool and task across prospecting, outreach, and proposals &mdash; sanctioned and not. GPS-AI provides the audit method and risk-scoring framework."
+    ],
+    [
+      "Set an AI Selling Standard",
+      "A living standard covering approved tools, consent and Spam Act rules, allowed prospect data, claim-verification, and brand voice. GPS-AI writes it with you, not for you."
+    ],
+    [
+      "Build AI Capability in Your Team",
+      "Train reps and managers to prompt, personalise, verify, and stay compliant. GPS-AI’s literacy program is role-specific and practical for selling."
+    ],
+    [
+      "Run a Governed Selling Pilot",
+      "Choose one segment or campaign, define metrics and consent rules, and add review gates. GPS-AI designs the pilot so it produces evidence, not just activity."
+    ],
+    [
+      "Make Assurance Part of Pipeline Reporting",
+      "Attach the assurance layer to pipeline reporting &mdash; what was reviewed, what data was used, how consent was managed. GPS-AI provides the templates and cadence."
+    ]
+  ],
+  "scenarios": [
+    [
+      "2027",
+      "AI Governance Becomes a Buyer Question",
+      "Procurement and buyers begin asking how you use and govern AI in selling and data handling. Teams without a documented standard lose trust and deals.",
+      "Could you answer a buyer today on how your team uses AI responsibly?"
+    ],
+    [
+      "2028",
+      "Agentic AI Runs Outreach Autonomously",
+      "AI agents research, draft, and send follow-ups on their own. BD teams without consent rules and review gates face Spam Act and brand risk at machine scale.",
+      "Is your function ready for AI that contacts prospects on its own?"
+    ],
+    [
+      "2029+",
+      "Governed AI Selling Is the Baseline",
+      "AI-accelerated, compliant selling becomes the market standard. Leaders who built it early own the pipeline advantage; those who did not are repairing reputations.",
+      "Will you be setting the growth standard &mdash; or recovering from a breach?"
+    ]
+  ],
+  "andrew_bridge": "Andrew works with sales and business development leaders who want AI to multiply their pipeline without multiplying their brand and compliance risk.",
+  "nextsteps": [
+    [
+      "Step 1: Discovery",
+      "A 30-minute session to map how AI is used across your BD function and identify the highest-priority compliance and data risks."
+    ],
+    [
+      "Step 2: AI Selling Audit",
+      "A structured audit of AI tools and tasks across outreach and proposals, with risk scoring and a prioritised plan."
+    ],
+    [
+      "Step 3: Selling Playbook",
+      "A practical AI selling standard, consent and claim rules, and team training &mdash; built to scale your pipeline safely."
+    ]
+  ],
+  "faq": [
+    [
+      "What happens in a 30-minute Discovery Session?",
+      "In 30 minutes, we map your current AI landscape, identify the biggest governance gaps, and outline practical next steps. No pitch, no obligation &mdash; just a clear-eyed assessment of where you stand."
+    ],
+    [
+      "My reps already use AI &mdash; why do I need a standard?",
+      "Informal use means inconsistent quality, Spam Act and data risk, and no defensible record. A standard keeps the speed and conversion lift while making outreach compliant, on-brand, and safe."
+    ],
+    [
+      "Will governance make us slower or more generic?",
+      "No. The aim is light rules at the points that matter &mdash; consent, claims, data &mdash; plus a brand voice that keeps AI outreach relevant. Governed AI selling typically converts better than the ad hoc version."
+    ],
+    [
+      "How much does this cost?",
+      "Every engagement is scoped to your situation. An AI Selling Audit for a 50&ndash;200 person business typically takes 2&ndash;3 weeks. We give you a clear scope and fixed fee after the Discovery Session."
+    ]
+  ],
+  "slug": "business-development-manager"
+}

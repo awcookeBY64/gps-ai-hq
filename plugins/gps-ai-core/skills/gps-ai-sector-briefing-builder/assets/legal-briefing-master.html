@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI &amp; The Australian Legal Firm — Strategic Intelligence Briefing · GPS-AI</title>
+<meta name="description" content="What the 2026 AI research wave means for principals and partners of Australian law firms. A GPS-AI Strategic Intelligence Briefing by Andrew Cooke.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-M5GSBDZSF5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-M5GSBDZSF5');
+</script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "wzp681748c");
+</script>
+<style>
+:root{
+  --navy:#1F3864;--teal:#007C8A;--amber:#F5A623;
+  --sector:#2C5F8A;--sector-lt:#EBF3FA;
+  --navy-lt:#EAF0F8;--light:#F4F6F9;--body:#2D3748;--muted:#64748B;
+  --rule:#DDE3EC;--white:#FFFFFF;
+  --font-primary:'Barlow',sans-serif;
+  --fs-display:36px;--fs-h1:28px;--fs-h2:22px;--fs-h3:18px;--fs-h4:15px;
+  --fs-body-lg:15px;--fs-body:14px;--fs-body-sm:13px;--fs-caption:12px;
+  --fs-label:10px;--fs-micro:8.5px;
+  --lh-tight:1.15;--lh-heading:1.25;--lh-body:1.75;--lh-relaxed:1.85;
+  --fw-regular:400;--fw-medium:500;--fw-semibold:600;--fw-bold:700;--fw-heavy:800;--fw-black:900;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:20px;--space-6:24px;
+  --space-8:32px;--space-10:40px;--space-12:48px;--space-16:64px;--space-20:80px;
+  --radius-sm:2px;--radius-md:4px;--radius-lg:8px;--radius-pill:20px;
+  --shadow-sm:0 2px 8px rgba(31,56,100,0.10);--shadow-md:0 4px 20px rgba(31,56,100,0.14);
+  --shadow-lg:0 8px 48px rgba(0,0,0,0.18);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{font-family:var(--font-primary);font-size:var(--fs-body);line-height:var(--lh-body);color:var(--body);background:var(--white);-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,video,iframe,embed,object{max-width:100%;height:auto;}
+a{color:var(--teal);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:var(--font-primary);cursor:pointer;}
+.page{width:100%;max-width:900px;margin:0 auto;}
+.section{padding:var(--space-12) var(--space-10);}
+.section-light{background:var(--light);}
+.section-white{background:var(--white);}
+.section-label{font-size:var(--fs-label);font-weight:var(--fw-heavy);text-transform:uppercase;letter-spacing:2.5px;color:var(--muted);margin-bottom:var(--space-2);}
+h2.section-title{font-size:var(--fs-h2);font-weight:var(--fw-heavy);color:var(--navy);letter-spacing:-0.01em;margin-bottom:var(--space-6);}
+/* HEADER */
+.site-header{background:var(--navy);padding:var(--space-4) var(--space-10);display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid var(--amber);}
+.logo{font-size:var(--fs-h3);font-weight:var(--fw-black);color:var(--white);letter-spacing:-0.01em;}
+.logo span{color:var(--amber);}
+.header-tag{font-size:var(--fs-label);font-weight:var(--fw-heavy);letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.55);}
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--sector) 100%);padding:var(--space-16) var(--space-10) var(--space-12);position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 90% 10%,rgba(245,166,35,0.10) 0%,transparent 60%);pointer-events:none;z-index:0;}
+.hero>.page{position:relative;z-index:1;}
+.hero-badge{display:inline-block;background:rgba(245,166,35,0.15);border:1px solid rgba(245,166,35,0.35);color:var(--amber);font-size:var(--fs-label);font-weight:var(--fw-heavy);letter-spacing:2px;text-transform:uppercase;padding:var(--space-1) var(--space-4);border-radius:var(--radius-md);margin-bottom:var(--space-6);}
+.hero-title{font-size:clamp(26px,4.5vw,44px);font-weight:var(--fw-black);color:var(--white);line-height:1.15;letter-spacing:-0.02em;margin-bottom:var(--space-4);}
+.hero-subtitle{font-size:var(--fs-body-lg);color:rgba(255,255,255,0.75);font-style:italic;margin-bottom:var(--space-6);line-height:var(--lh-relaxed);}
+/* T3.6 hero cred strip */
+.hero-cred-strip{display:flex;gap:var(--space-3);flex-wrap:wrap;align-items:center;padding:var(--space-3) var(--space-5);background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--radius-md);margin-bottom:var(--space-6);}
+.hero-cred-name{font-size:var(--fs-body-sm);font-weight:var(--fw-bold);color:var(--white);}
+.hero-cred-sep{color:rgba(255,255,255,0.25);}
+.hero-cred-item{font-size:var(--fs-body-sm);color:rgba(255,255,255,0.70);}
+.hero-intro{font-size:var(--fs-body-lg);color:rgba(255,255,255,0.88);line-height:var(--lh-relaxed);max-width:720px;border-left:3px solid var(--amber);padding-left:var(--space-6);margin-bottom:var(--space-6);}
+/* T2.2 archetype box */
+.archetype-box{background:rgba(255,255,255,0.07);border:1px solid rgba(245,166,35,0.25);border-radius:var(--radius-lg);padding:var(--space-6);margin-bottom:var(--space-6);}
+.archetype-title{font-size:var(--fs-body-sm);font-weight:var(--fw-heavy);color:var(--amber);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:var(--space-3);}
+.archetype-item{font-size:var(--fs-body-sm);color:rgba(255,255,255,0.82);line-height:1.65;padding-left:var(--space-5);position:relative;margin-bottom:var(--space-2);}
+.archetype-item::before{content:'›';position:absolute;left:0;color:var(--amber);font-weight:var(--fw-bold);}
+/* T3.2 how-to-use simplified */
+.how-to-use{background:var(--navy-lt);border:1px solid rgba(31,56,100,0.15);border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6);}
+.how-to-use-title{font-size:var(--fs-caption);font-weight:var(--fw-heavy);color:var(--navy);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:var(--space-2);}
+.how-to-use-text{font-size:var(--fs-body-sm);color:var(--body);line-height:1.65;}
+/* STAT GRID */
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--rule);border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--rule);box-shadow:var(--shadow-sm);}
+.stat-card{background:var(--white);padding:var(--space-6) var(--space-5);display:flex;flex-direction:column;gap:var(--space-2);}
+.stat-icon{font-size:22px;}
+.stat-num{font-size:30px;font-weight:var(--fw-black);color:var(--sector);letter-spacing:-0.03em;line-height:1;}
+.stat-label{font-size:var(--fs-body-sm);color:var(--body);line-height:1.5;}
+.stat-source{font-size:var(--fs-caption);color:var(--muted);font-style:italic;margin-top:auto;}
+/* T1.2 governing argument */
+.argument-block{background:var(--navy);border-radius:var(--radius-lg);padding:var(--space-8);margin-top:var(--space-8);border-left:4px solid var(--amber);}
+.argument-label{font-size:var(--fs-label);font-weight:var(--fw-heavy);letter-spacing:2.5px;text-transform:uppercase;color:var(--amber);margin-bottom:var(--space-3);}
+.argument-text{font-size:var(--fs-body-lg);color:rgba(255,255,255,0.90);line-height:var(--lh-relaxed);}
+/* REGULATORY */
+.reg-banner{background:var(--sector);padding:var(--space-2) var(--space-10);display:flex;align-items:center;gap:var(--space-3);}
+.reg-banner-label{font-size:var(--fs-label);font-weight:var(--fw-black);color:var(--amber);text-transform:uppercase;letter-spacing:2px;white-space:nowrap;}
+.reg-banner-text{font-size:var(--fs-body-sm);color:rgba(255,255,255,0.85);}
+.reg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-4);}
+.reg-card{background:var(--white);border:1px solid var(--rule);border-radius:var(--radius-lg);padding:var(--space-6);border-top:3px solid var(--sector);box-shadow:var(--shadow-sm);}
+.reg-card-title{font-size:var(--fs-h4);font-weight:var(--fw-bold);color:var(--navy);margin-bottom:var(--space-3);line-height:1.3;}
+.reg-card-body{font-size:var(--fs-body-sm);color:var(--body);line-height:1.65;}
+/* PULL QUOTE */
+.pull-quote{border-left:4px solid var(--amber);padding:var(--space-5) var(--space-6);background:var(--navy-lt);border-radius:0 var(--radius-lg) var(--radius-lg) 0;margin:var(--space-6) 0;}
+.pull-quote-bridge{font-size:var(--fs-body-sm);color:var(--muted);font-style:italic;margin-bottom:var(--space-3);}
+.pull-quote p{font-size:var(--fs-body-lg);font-style:italic;line-height:var(--lh-relaxed);color:var(--navy);}
+.pull-quote cite{font-size:var(--fs-body-sm);color:var(--muted);font-style:normal;display:block;margin-top:var(--space-2);}
+/* SWOT */
+.swot-tabs{display:flex;gap:var(--space-1);margin-bottom:var(--space-6);flex-wrap:wrap;}
+.swot-tab{padding:var(--space-3) var(--space-5);border-radius:var(--radius-md);border:1px solid var(--rule);background:var(--white);font-size:var(--fs-body-sm);font-weight:var(--fw-heavy);letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);transition:all .18s;}
+.swot-tab:hover{border-color:var(--teal);color:var(--teal);}
+.swot-tab.active-S{background:rgba(10,100,60,0.07);border-color:#0a7c5e;color:#0a7c5e;}
+.swot-tab.active-W{background:rgba(184,74,0,0.07);border-color:#b84a00;color:#b84a00;}
+.swot-tab.active-O{background:rgba(0,124,138,0.08);border-color:var(--teal);color:var(--teal);}
+.swot-tab.active-T{background:rgba(139,26,26,0.07);border-color:#8b1a1a;color:#8b1a1a;}
+.swot-panel{display:none;}.swot-panel.active{display:block;}
+.swot-panel-inner{border-radius:var(--radius-lg);padding:var(--space-8);border-left-width:4px;border-left-style:solid;}
+.swot-panel-inner.S{background:rgba(10,100,60,0.05);border-color:#12b88a;}
+.swot-panel-inner.W{background:rgba(184,74,0,0.05);border-color:#e86a1a;}
+.swot-panel-inner.O{background:rgba(0,124,138,0.05);border-color:var(--teal);}
+.swot-panel-inner.T{background:rgba(139,26,26,0.05);border-color:#c73030;}
+.swot-panel-label{font-size:var(--fs-label);font-weight:var(--fw-heavy);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:var(--space-1);}
+.swot-panel-label.S{color:#0a7c5e;}.swot-panel-label.W{color:#b84a00;}.swot-panel-label.O{color:var(--teal);}.swot-panel-label.T{color:#8b1a1a;}
+.swot-subtitle{font-size:var(--fs-body-sm);color:var(--muted);font-style:italic;margin-bottom:var(--space-8);}
+.swot-items{display:flex;flex-direction:column;gap:var(--space-6);}
+.swot-item{display:flex;gap:var(--space-4);align-items:flex-start;}
+.swot-item+.swot-item{padding-top:var(--space-6);border-top:1px solid rgba(0,0,0,0.06);}
+.swot-num{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:var(--fs-caption);font-weight:var(--fw-black);flex-shrink:0;margin-top:3px;}
+.swot-num.S{background:rgba(18,184,138,0.15);color:#0a7c5e;}.swot-num.W{background:rgba(232,106,26,0.15);color:#b84a00;}.swot-num.O{background:rgba(0,124,138,0.12);color:var(--teal);}.swot-num.T{background:rgba(199,48,48,0.12);color:#8b1a1a;}
+.swot-item-title{font-size:var(--fs-h4);font-weight:var(--fw-bold);color:var(--navy);margin-bottom:var(--space-2);line-height:1.3;}
+.swot-item-text{font-size:var(--fs-body);color:var(--body);line-height:var(--lh-body);}
+/* T1.3 client implications */
+.client-impl-card{background:var(--white);border:1px solid var(--rule);border-radius:var(--radius-lg);padding:var(--space-6);border-left:4px solid var(--teal);margin-bottom:var(--space-4);}
+.client-impl-num{font-size:var(--fs-caption);font-weight:var(--fw-black);color:var(--teal);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:var(--space-2);}
+.client-impl-title{font-size:var(--fs-h4);font-weight:var(--fw-bold);color:var(--navy);margin-bottom:var(--space-3);line-height:1.3;}
+.client-impl-body{font-size:var(--fs-body);color:var(--body);line-height:var(--lh-body);}
+/* T4.1 practice area matrix */
+.matrix-wrap{overflow-x:auto;border-radius:var(--radius-lg);border:1px solid var(--rule);box-shadow:var(--shadow-sm);}
+.matrix-table{width:100%;border-collapse:collapse;font-size:var(--fs-body-sm);}
+.matrix-table th{background:var(--navy);color:var(--white);padding:var(--space-3) var(--space-4);text-align:left;font-weight:var(--fw-bold);font-size:var(--fs-caption);letter-spacing:0.5px;}
+.matrix-table td{padding:var(--space-3) var(--space-4);border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.5;}
+.matrix-table tr:last-child td{border-bottom:none;}
+.matrix-table tr:nth-child(even) td{background:var(--light);}
+.badge-high{background:rgba(10,100,60,0.10);color:#0a7c5e;font-weight:var(--fw-bold);font-size:var(--fs-caption);padding:2px 8px;border-radius:var(--radius-pill);white-space:nowrap;}
+.badge-med{background:rgba(245,166,35,0.15);color:#a06800;font-weight:var(--fw-bold);font-size:var(--fs-caption);padding:2px 8px;border-radius:var(--radius-pill);white-space:nowrap;}
+.badge-low{background:rgba(139,26,26,0.10);color:#8b1a1a;font-weight:var(--fw-bold);font-size:var(--fs-caption);padding:2px 8px;border-radius:var(--radius-pill);white-space:nowrap;}
+/* ACCORDION */
+.accordion{display:flex;flex-direction:column;gap:var(--space-2);}
+.acc-item{border:1px solid var(--rule);border-radius:var(--radius-lg);overflow:hidden;transition:border-color .2s;}
+.acc-item.open{border-color:var(--sector);}
+.acc-btn{width:100%;text-align:left;background:var(--white);border:none;padding:var(--space-5) var(--space-6);display:flex;align-items:center;gap:var(--space-4);cursor:pointer;}
+.acc-num{font-size:var(--fs-caption);font-weight:var(--fw-black);color:var(--amber);background:var(--navy);width:28px;height:28px;border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.acc-label{font-size:var(--fs-body-lg);font-weight:var(--fw-bold);color:var(--navy);flex:1;line-height:1.3;}
+.acc-arrow{font-size:18px;color:var(--sector);transition:transform .2s;flex-shrink:0;}
+.acc-item.open .acc-arrow{transform:rotate(90deg);}
+.acc-body{display:none;padding:0 var(--space-6) var(--space-5) calc(28px + var(--space-6) + var(--space-4));font-size:var(--fs-body);color:var(--body);line-height:var(--lh-body);background:var(--white);}
+.acc-item.open .acc-body{display:block;}
+/* T1.1 self-diagnostic */
+.diagnostic-box{background:var(--navy-lt);border:1px solid rgba(31,56,100,0.20);border-radius:var(--radius-lg);padding:var(--space-8);}
+.diagnostic-title{font-size:var(--fs-h3);font-weight:var(--fw-heavy);color:var(--navy);margin-bottom:var(--space-2);}
+.diagnostic-sub{font-size:var(--fs-body-sm);color:var(--muted);margin-bottom:var(--space-6);line-height:1.6;}
+.diag-questions{display:flex;flex-direction:column;gap:var(--space-3);margin-bottom:var(--space-6);}
+.diag-q{background:var(--white);border:1px solid var(--rule);border-radius:var(--radius-md);padding:var(--space-4) var(--space-5);display:flex;gap:var(--space-4);align-items:center;}
+.diag-q-text{flex:1;font-size:var(--fs-body);color:var(--body);line-height:1.5;}
+.diag-btns{display:flex;gap:var(--space-2);flex-shrink:0;}
+.diag-btn{padding:var(--space-1) var(--space-4);border-radius:var(--radius-md);border:1px solid var(--rule);background:var(--white);font-size:var(--fs-body-sm);font-weight:var(--fw-bold);cursor:pointer;transition:all .15s;color:var(--muted);}
+.diag-btn.yes.selected{background:#0a7c5e;border-color:#0a7c5e;color:var(--white);}
+.diag-btn.no.selected{background:#c73030;border-color:#c73030;color:var(--white);}
+.diag-btn:hover:not(.selected){border-color:var(--teal);color:var(--teal);}
+.diag-result{display:none;border-radius:var(--radius-md);padding:var(--space-5) var(--space-6);}
+.diag-result.show{display:block;}
+.diag-result.urgent{background:rgba(139,26,26,0.07);border:1px solid rgba(139,26,26,0.25);border-left:4px solid #c73030;}
+.diag-result.review{background:rgba(245,166,35,0.08);border:1px solid rgba(245,166,35,0.30);border-left:4px solid var(--amber);}
+.diag-result.good{background:rgba(10,100,60,0.07);border:1px solid rgba(10,100,60,0.25);border-left:4px solid #0a7c5e;}
+.diag-result-title{font-size:var(--fs-h4);font-weight:var(--fw-heavy);margin-bottom:var(--space-2);line-height:1.3;}
+.diag-result.urgent .diag-result-title{color:#8b1a1a;}
+.diag-result.review .diag-result-title{color:#a06800;}
+.diag-result.good .diag-result-title{color:#0a7c5e;}
+.diag-result-body{font-size:var(--fs-body-sm);color:var(--body);line-height:1.65;margin-bottom:var(--space-4);}
+.diag-cta{display:inline-block;background:var(--sector);color:var(--white);font-size:var(--fs-body-sm);font-weight:var(--fw-heavy);padding:var(--space-3) var(--space-6);border-radius:var(--radius-md);text-decoration:none;transition:opacity .18s;}
+.diag-cta:hover{opacity:.88;text-decoration:none;}
+/* T4.3 transformation narrative */
+.transform-block{background:linear-gradient(135deg,var(--navy) 0%,var(--sector) 100%);border-radius:var(--radius-lg);padding:var(--space-10) var(--space-8);position:relative;overflow:hidden;}
+.transform-block::before{content:'';position:absolute;top:0;right:0;width:200px;height:200px;background:radial-gradient(ellipse,rgba(245,166,35,0.12) 0%,transparent 70%);pointer-events:none;}
+.transform-label{font-size:var(--fs-label);font-weight:var(--fw-heavy);letter-spacing:2px;text-transform:uppercase;color:var(--amber);margin-bottom:var(--space-4);}
+.transform-title{font-size:var(--fs-h2);font-weight:var(--fw-black);color:var(--white);margin-bottom:var(--space-6);line-height:1.25;}
+.transform-body{font-size:var(--fs-body-lg);color:rgba(255,255,255,0.88);line-height:var(--lh-relaxed);}
+.transform-markers{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:var(--space-4);margin-top:var(--space-8);}
+.transform-marker{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--radius-md);padding:var(--space-4) var(--space-5);}
+.transform-marker-num{font-size:var(--fs-label);font-weight:var(--fw-black);color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:var(--space-2);}
+.transform-marker-text{font-size:var(--fs-body-sm);color:rgba(255,255,255,0.82);line-height:1.55;}
+/* ANDREW */
+.andrew-block{background:var(--navy);border-radius:var(--radius-lg);padding:var(--space-8);display:flex;gap:var(--space-6);align-items:flex-start;box-shadow:var(--shadow-md);}
+.andrew-avatar{background:var(--amber);color:var(--navy);font-size:var(--fs-h2);font-weight:var(--fw-black);border-radius:50%;width:64px;height:64px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.andrew-name{font-size:var(--fs-h3);font-weight:var(--fw-black);color:var(--white);margin-bottom:var(--space-1);}
+.andrew-title-line{font-size:var(--fs-body-sm);color:var(--amber);font-weight:var(--fw-semibold);margin-bottom:var(--space-3);}
+.andrew-bio{font-size:var(--fs-body);color:rgba(255,255,255,0.82);line-height:var(--lh-body);margin-bottom:var(--space-4);}
+/* T1.4 vignette */
+.andrew-vignette{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--radius-md);padding:var(--space-5);margin-bottom:var(--space-4);border-left:3px solid var(--amber);}
+.andrew-vignette-label{font-size:var(--fs-caption);font-weight:var(--fw-heavy);color:var(--amber);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:var(--space-2);}
+.andrew-vignette-text{font-size:var(--fs-body-sm);color:rgba(255,255,255,0.80);line-height:1.65;font-style:italic;}
+.cred-badges{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-bottom:var(--space-5);}
+.cred-badge{background:rgba(245,166,35,0.15);border:1px solid rgba(245,166,35,0.35);color:var(--amber);font-size:var(--fs-micro);font-weight:var(--fw-heavy);letter-spacing:1.5px;text-transform:uppercase;padding:3px 10px;border-radius:var(--radius-pill);}
+.andrew-links{display:flex;gap:var(--space-3);flex-wrap:wrap;}
+.andrew-email-btn{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.25);color:var(--white);font-size:var(--fs-body-sm);font-weight:var(--fw-semibold);padding:var(--space-2) var(--space-4);border-radius:var(--radius-md);cursor:pointer;transition:background .18s;}
+.andrew-email-btn:hover{background:rgba(255,255,255,0.18);}
+.andrew-web-link{color:rgba(255,255,255,0.65);font-size:var(--fs-body-sm);text-decoration:none;display:flex;align-items:center;gap:4px;padding:var(--space-2) 0;}
+.andrew-web-link:hover{color:var(--white);}
+/* CTA */
+.cta-box{background:var(--sector);border-radius:var(--radius-lg);padding:var(--space-10) var(--space-8);text-align:center;box-shadow:var(--shadow-md);}
+.cta-heading{font-size:var(--fs-h2);font-weight:var(--fw-black);color:var(--white);margin-bottom:var(--space-4);line-height:var(--lh-heading);}
+.cta-body{font-size:var(--fs-body-lg);color:rgba(255,255,255,0.88);line-height:var(--lh-relaxed);max-width:540px;margin:0 auto var(--space-3);}
+.cta-process{font-size:var(--fs-body-sm);color:rgba(255,255,255,0.70);line-height:1.65;max-width:520px;margin:0 auto var(--space-8);font-style:italic;}
+.cta-btns{display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap;}
+.btn-primary{background:var(--amber);color:var(--navy);font-size:var(--fs-body-lg);font-weight:var(--fw-heavy);border:none;padding:var(--space-4) var(--space-8);border-radius:var(--radius-md);cursor:pointer;text-decoration:none;display:inline-block;transition:opacity .18s;}
+.btn-primary:hover{opacity:.88;text-decoration:none;}
+.btn-secondary{background:transparent;color:var(--white);font-size:var(--fs-body-lg);font-weight:var(--fw-semibold);border:2px solid rgba(255,255,255,0.6);padding:var(--space-4) var(--space-8);border-radius:var(--radius-md);cursor:pointer;transition:border-color .18s;}
+.btn-secondary:hover{border-color:var(--white);}
+/* T3.5 Mailchimp capture */
+.capture-wrap{background:var(--navy-lt);border:1px solid rgba(31,56,100,0.20);border-radius:var(--radius-lg);padding:var(--space-8);margin-top:var(--space-6);}
+.capture-title{font-size:var(--fs-h4);font-weight:var(--fw-heavy);color:var(--navy);margin-bottom:var(--space-2);}
+.capture-sub{font-size:var(--fs-body-sm);color:var(--muted);margin-bottom:var(--space-5);line-height:1.6;}
+.capture-form{display:flex;gap:var(--space-3);flex-wrap:wrap;}
+.capture-input{flex:1;min-width:200px;padding:var(--space-3) var(--space-4);border:1px solid var(--rule);border-radius:var(--radius-md);font-family:var(--font-primary);font-size:var(--fs-body);color:var(--body);outline:none;}
+.capture-input:focus{border-color:var(--teal);box-shadow:0 0 0 2px rgba(0,124,138,0.15);}
+.capture-submit{background:var(--teal);color:var(--white);font-size:var(--fs-body);font-weight:var(--fw-heavy);border:none;padding:var(--space-3) var(--space-6);border-radius:var(--radius-md);cursor:pointer;transition:opacity .18s;white-space:nowrap;}
+.capture-submit:hover{opacity:.88;}
+.capture-submit:disabled{opacity:.55;cursor:not-allowed;}
+.capture-msg{display:none;margin-top:var(--space-4);padding:var(--space-3) var(--space-4);border-radius:var(--radius-md);font-size:var(--fs-body-sm);line-height:1.5;}
+.capture-msg.success{background:rgba(10,100,60,0.08);border:1px solid rgba(10,100,60,0.25);color:#0a7c5e;display:block;}
+.capture-msg.error{background:rgba(139,26,26,0.07);border:1px solid rgba(139,26,26,0.25);color:#8b1a1a;display:block;}
+.capture-spam{font-size:var(--fs-caption);color:var(--muted);margin-top:var(--space-3);}
+/* NEXT STEPS */
+.next-steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--space-4);}
+.next-step-card{background:var(--white);border:1px solid var(--rule);border-radius:var(--radius-lg);padding:var(--space-6);border-top:3px solid var(--sector);box-shadow:var(--shadow-sm);}
+.next-step-num{font-size:var(--fs-display);font-weight:var(--fw-black);color:var(--navy-lt);line-height:1;margin-bottom:var(--space-2);}
+.next-step-title{font-size:var(--fs-h4);font-weight:var(--fw-bold);color:var(--navy);margin-bottom:var(--space-2);line-height:1.3;}
+.next-step-body{font-size:var(--fs-body-sm);color:var(--body);line-height:1.6;}
+.next-steps-note{font-size:var(--fs-body-sm);color:var(--muted);font-style:italic;margin-bottom:var(--space-6);}
+/* FOOTER */
+.site-footer{background:var(--navy);padding:var(--space-8) var(--space-10);border-top:3px solid var(--amber);}
+.footer-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--space-8);flex-wrap:wrap;}
+.footer-logo{font-size:var(--fs-h4);font-weight:var(--fw-black);color:var(--white);}
+.footer-logo span{color:var(--amber);}
+.footer-tagline{font-size:var(--fs-body-sm);color:rgba(255,255,255,0.55);margin-top:var(--space-1);}
+.footer-copy{font-size:var(--fs-caption);color:rgba(255,255,255,0.4);margin-top:var(--space-4);line-height:1.6;}
+.footer-sources{font-size:var(--fs-caption);color:rgba(255,255,255,0.4);line-height:1.7;max-width:480px;}
+.footer-sources strong{color:rgba(255,255,255,0.6);}
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(31,56,100,0.55);z-index:1000;align-items:center;justify-content:center;}
+.modal-overlay.open{display:flex;}
+.modal-box{background:var(--white);border-radius:var(--radius-lg);padding:var(--space-8);width:90%;max-width:360px;box-shadow:var(--shadow-lg);}
+.modal-title{font-size:var(--fs-h3);font-weight:var(--fw-bold);color:var(--navy);margin-bottom:var(--space-2);}
+.modal-sub{font-size:var(--fs-body-sm);color:var(--muted);margin-bottom:var(--space-6);}
+.modal-opts{display:flex;flex-direction:column;gap:var(--space-2);}
+.modal-opt{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4);border:1px solid var(--rule);border-radius:var(--radius-md);font-size:var(--fs-body);font-weight:var(--fw-semibold);color:var(--navy);background:var(--white);cursor:pointer;text-decoration:none;transition:border-color .15s,background .15s;}
+.modal-opt:hover{border-color:var(--teal);background:var(--navy-lt);text-decoration:none;}
+.modal-opt-icon{font-size:18px;width:24px;text-align:center;}
+.modal-close{margin-top:var(--space-4);width:100%;border:none;background:none;color:var(--muted);font-size:var(--fs-body-sm);cursor:pointer;padding:var(--space-2);}
+.modal-close:hover{color:var(--navy);}
+/* RESPONSIVE */
+@media(max-width:768px){
+  .section{padding:var(--space-10) var(--space-6);}
+  .site-header{padding:var(--space-3) var(--space-6);}
+  .hero{padding:var(--space-10) var(--space-6) var(--space-8);}
+  .site-footer{padding:var(--space-8) var(--space-6);}
+  .hero-cred-strip{gap:var(--space-2);}
+  .stat-grid,.next-steps-grid{grid-template-columns:repeat(2,1fr);}
+  .reg-grid{grid-template-columns:1fr 1fr;}
+  .swot-tab{flex:1 1 auto;text-align:center;min-height:44px;display:flex;align-items:center;justify-content:center;}
+  .acc-btn{min-height:52px;}
+  .andrew-block{flex-direction:column;gap:var(--space-4);padding:var(--space-6);}
+  .cta-box{padding:var(--space-8) var(--space-6);}
+  .footer-inner{flex-direction:column;gap:var(--space-6);}
+  .transform-markers{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:480px){
+  .section{padding:var(--space-8) var(--space-4);}
+  .site-header{padding:var(--space-3) var(--space-4);}
+  .hero{padding:var(--space-8) var(--space-4) var(--space-6);}
+  .hero-title{font-size:26px;line-height:1.18;}
+  .stat-grid,.next-steps-grid,.reg-grid{grid-template-columns:1fr;}
+  .swot-tabs{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2);}
+  .swot-item{flex-direction:column;gap:var(--space-2);}
+  .cta-btns{flex-direction:column;align-items:stretch;}
+  .btn-primary,.btn-secondary{text-align:center;display:flex;align-items:center;justify-content:center;min-height:48px;}
+  .diag-q{flex-direction:column;align-items:flex-start;}
+  .diag-btns{width:100%;}
+  .transform-markers{grid-template-columns:1fr;}
+  .capture-form{flex-direction:column;}
+  .capture-input,.capture-submit{width:100%;}
+  .footer-inner{gap:var(--space-5);}
+  .modal-overlay{align-items:flex-end;}
+  .modal-box{width:100%;max-width:100%;border-radius:var(--radius-lg) var(--radius-lg) 0 0;}
+  .reg-banner{padding:var(--space-2) var(--space-4);}
+}
+@media print{
+  .site-header,.swot-tabs,.acc-arrow,.cta-btns,.modal-overlay,.capture-wrap{display:none !important;}
+  .swot-panel,.acc-body{display:block !important;}
+  body{font-size:11pt;color:#000;}
+  .hero{background:#fff;padding:0;}
+  .hero-title{color:#000;font-size:22pt;}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">GPS<span>-AI</span></div>
+  <div class="header-tag">Sector Intelligence · Legal · June 2026</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="page">
+    <div class="hero-badge">For Principals &amp; Partners of Australian Law Firms</div>
+    <h1 class="hero-title">The Legal Profession's AI Reckoning Has Arrived</h1>
+    <p class="hero-subtitle">What the 2026 research wave means for your practice, your pricing, your clients, and your professional obligations</p>
+
+    <!-- T3.6 credibility strip -->
+    <div class="hero-cred-strip">
+      <span class="hero-cred-name">Andrew Cooke</span>
+      <span class="hero-cred-sep">·</span>
+      <span class="hero-cred-item">GAICD</span>
+      <span class="hero-cred-sep">·</span>
+      <span class="hero-cred-item">ISO/IEC 42001 Lead Implementer</span>
+      <span class="hero-cred-sep">·</span>
+      <span class="hero-cred-item">40 years · IBM · Oracle · EY</span>
+      <span class="hero-cred-sep">·</span>
+      <span class="hero-cred-item">Founder &amp; MD, GPS-AI</span>
+    </div>
+
+    <p class="hero-intro">Australia is now one of the most AI-mature legal markets in the world — 98% of Australian legal professionals use AI in some capacity, outpacing the US, UK, and Canada. Yet experimentation is not transformation, and most firms are carrying hidden governance risk they have not yet named. The barriers to AI transformation in law are overwhelmingly human, not technical. The tools work. The ROI is demonstrable. What is missing is leadership.</p>
+
+    <!-- T2.2 archetype differentiation -->
+    <div class="archetype-box">
+      <div class="archetype-title">Who this briefing speaks to</div>
+      <div class="archetype-item"><strong>Managing partner of a commercial or corporate firm?</strong> Your primary exposure is governance and pricing — addressed directly in the regulatory snapshot and the five questions.</div>
+      <div class="archetype-item"><strong>Founding partner of a boutique practice?</strong> Your primary concern is competitive positioning and client retention — start with the SWOT and the practice area matrix.</div>
+      <div class="archetype-item"><strong>Senior partner at a mid-tier firm with national clients?</strong> Your most urgent issue is the AI governance advisory opportunity your clients now need. The "What This Means for Your Clients" section is written for you.</div>
+    </div>
+
+    <!-- T3.2 simplified how-to-use -->
+    <div class="how-to-use">
+      <div class="how-to-use-title">Using this briefing</div>
+      <p class="how-to-use-text">This briefing is written to be read in sequence, shared with your management committee, and used as the basis for a structured conversation about where your firm sits and what decisions need to be made before December 2026. The 60-second self-check near the end will show you how urgently you need to act.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH STATS — resequenced T2.3 -->
+<section class="section section-light">
+  <div class="page">
+    <div class="section-label">The Research Landscape — Legal Sector 2026</div>
+    <h2 class="section-title">Six numbers that tell the story</h2>
+    <div class="stat-grid">
+      <div class="stat-card"><div class="stat-icon">🏛️</div><div class="stat-num">90%+</div><div class="stat-label">Law firm leaders who have experimented with AI — experimentation is now universal, but governance is not</div><div class="stat-source">ALPMA/Dye &amp; Durham Report, 2025</div></div>
+      <div class="stat-card"><div class="stat-icon">🔒</div><div class="stat-num">50%</div><div class="stat-label">Licensees with no policies addressing AI fairness or bias, and no audit mechanisms for AI outputs — half the profession is ungoverned</div><div class="stat-source">ASIC Report 798, 2024</div></div>
+      <div class="stat-card"><div class="stat-icon">⚖️</div><div class="stat-num">98%</div><div class="stat-label">Australian legal professionals now using AI — the highest rate among comparable common-law jurisdictions worldwide</div><div class="stat-source">Clio Legal Trends Report, 2025</div></div>
+      <div class="stat-card"><div class="stat-icon">📊</div><div class="stat-num">61%</div><div class="stat-label">Mid-size firms ranking client satisfaction as their top 2026 priority — what clients mean by "satisfaction" is now changing</div><div class="stat-source">Actionstep Midsize Law Firm Priorities, 2026</div></div>
+      <div class="stat-card"><div class="stat-icon">💰</div><div class="stat-num">45%</div><div class="stat-label">C-suite executives reporting AI ROI below expectations — the gap between experimentation and genuine transformation is costly</div><div class="stat-source">Harvard Business Review, 2025</div></div>
+      <div class="stat-card"><div class="stat-icon">📈</div><div class="stat-num">50%</div><div class="stat-label">Lawyers now calling AI a major threat — up 14 percentage points in a single year. The sense of urgency is accelerating fast.</div><div class="stat-source">Thomson Reuters Institute, 2026</div></div>
+    </div>
+
+    <!-- T1.2 governing argument -->
+    <div class="argument-block">
+      <div class="argument-label">The Argument in Brief</div>
+      <p class="argument-text">Australian law firms are the most AI-exposed professional services sector in the world. They are experimenting broadly and governing almost none of it. A regulatory cliff is approaching — December 2026 — and most practices are not positioned for it. The firms that will define Australian legal practice in three years are not the ones with the most AI tools. They are the ones that made four deliberate decisions in 2026: they governed their AI use, they repriced their value, they developed their people deliberately, and they positioned themselves as the trusted AI governance adviser for their clients. This briefing is about those four decisions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REGULATORY SNAPSHOT -->
+<div class="reg-banner"><div class="page" style="display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap;"><span class="reg-banner-label">⚖️ Regulatory Snapshot</span><span class="reg-banner-text">What Australian law firm principals must understand about AI obligations in 2026</span></div></div>
+<section class="section section-white">
+  <div class="page">
+    <div class="section-label">Compliance &amp; Governance Context</div>
+    <h2 class="section-title">The regulatory environment governing AI in legal practice</h2>
+    <div class="reg-grid">
+      <div class="reg-card"><div class="reg-card-title">⚠️ ASIC REP 798 — AI Governance Failures</div><div class="reg-card-body">ASIC's 2024 review found 50% of licensees had no policies addressing AI fairness or bias, most did not inform clients about AI involvement in decision-making, and many had no monitoring mechanisms for AI outputs. ASIC's May 2026 Letter to Industry urges all licensees to urgently strengthen AI cyber resilience. The message is unambiguous: act now, not when clarity arrives.</div></div>
+      <div class="reg-card"><div class="reg-card-title">🔐 Privacy Act 1988 — ADM Transparency Rule</div><div class="reg-card-body">The Privacy Act's Automated Decision-Making transparency rule takes effect 10 December 2026. Law firms using AI to assist in advice, document review, or client recommendations must document and disclose AI involvement. Most firms are not yet compliant. This is not a future obligation — preparation must begin now.</div></div>
+      <div class="reg-card"><div class="reg-card-title">📋 Professional Conduct Rules — Duty of Competence</div><div class="reg-card-body">Solicitors' professional conduct rules in all Australian jurisdictions require competent practice. As AI tools become standard in legal work, competence increasingly includes understanding how those tools operate, their limitations, and how to supervise their outputs. Relying on AI without understanding it is a conduct risk.</div></div>
+      <div class="reg-card"><div class="reg-card-title">🛡️ Cyber Security Act 2024 — Ransomware Reporting</div><div class="reg-card-body">Firms over $3 million turnover must report ransomware payments within 72 hours. Law firms hold highly sensitive client data and are prime targets. AI tools that process client data add new attack surfaces if not properly governed. Cyber risk and AI risk are now inseparable in legal practice.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PULL QUOTE — reframed T3.1 -->
+<section class="section section-light">
+  <div class="page">
+    <div class="pull-quote">
+      <p class="pull-quote-bridge">The research says the same thing, more plainly than most consultants will:</p>
+      <p>"The only real problem with AI adoption in law firms is the lawyers themselves — not as a criticism, but as recognition that the barriers are overwhelmingly human, not technical. The technology works. The ROI is demonstrable. What is missing is leadership."</p>
+      <cite>— Practice Proof, January 2026 (citing ALPMA/Dye &amp; Durham and Clio research)</cite>
+    </div>
+  </div>
+</section>
+
+<!-- SWOT -->
+<section class="section section-white">
+  <div class="page">
+    <div class="section-label">Strategic Analysis — Legal Sector</div>
+    <h2 class="section-title">SWOT: AI and the Australian Law Firm</h2>
+    <div class="swot-tabs" role="tablist">
+      <button class="swot-tab active-S" onclick="showSwot('S')" id="tab-S" role="tab" aria-selected="true">↑ Strengths</button>
+      <button class="swot-tab" onclick="showSwot('W')" id="tab-W" role="tab" aria-selected="false">↓ Weaknesses</button>
+      <button class="swot-tab" onclick="showSwot('O')" id="tab-O" role="tab" aria-selected="false">→ Opportunities</button>
+      <button class="swot-tab" onclick="showSwot('T')" id="tab-T" role="tab" aria-selected="false">⚠ Threats</button>
+    </div>
+    <div class="swot-panel active" id="panel-S"><div class="swot-panel-inner S"><div class="swot-panel-label S">Strengths</div><div class="swot-subtitle">What AI amplifies in your favour</div><div class="swot-items">
+      <div class="swot-item"><span class="swot-num S">1</span><div><div class="swot-item-title">Legal judgement cannot be automated</div><p class="swot-item-text">AI compresses research, drafting, and document review time — but it cannot exercise the professional judgement, client relationship skills, and ethical reasoning that define excellent legal practice. The more AI handles routine tasks, the more valuable the human layer becomes. Experienced solicitors who use AI as leverage — not as a shortcut — will outperform peers who ignore it or depend on it uncritically.</p></div></div>
+      <div class="swot-item"><span class="swot-num S">2</span><div><div class="swot-item-title">Document-intensive work yields dramatic efficiency gains</div><p class="swot-item-text">Legal work is among the most document-intensive in any profession. Clifford Chance reduced document review from three weeks to four days using AI, whilst flagging 31% more risk items. Contract review, due diligence, discovery, and compliance monitoring are all AI-ready today. Firms that systematically redeploy the hours saved into client advisory work will grow revenue without growing headcount.</p></div></div>
+      <div class="swot-item"><span class="swot-num S">3</span><div><div class="swot-item-title">Trust and confidentiality are structural advantages</div><p class="swot-item-text">Legal professional privilege and the solicitor-client relationship create a trust framework that AI legal tech platforms cannot replicate. Clients in complex, high-stakes matters want a trusted solicitor exercising judgement — not an algorithm. This trust advantage is particularly strong for SME clients and family law, estate, and dispute resolution matters where human judgement and discretion are non-negotiable.</p></div></div>
+      <div class="swot-item"><span class="swot-num S">4</span><div><div class="swot-item-title">SME firms can move faster than large firms</div><p class="swot-item-text">LEAP's 2026 profitability report notes that AI platforms built for large firms are poorly suited to SME legal practice. Boutique and mid-tier firms that deploy AI tools designed for their scale — and reprice accordingly — can now deliver quality indistinguishable from larger competitors at better margins. The infrastructure gap that once protected large firms is closing. The agility advantage now belongs to smaller practices that act first.</p></div></div>
+    </div></div></div>
+    <div class="swot-panel" id="panel-W"><div class="swot-panel-inner W"><div class="swot-panel-label W">Weaknesses</div><div class="swot-subtitle">Internal vulnerabilities AI is now exposing</div><div class="swot-items">
+      <div class="swot-item"><span class="swot-num W">1</span><div><div class="swot-item-title">Billable hours reward inefficiency — and clients know it</div><p class="swot-item-text">The billable-hour model creates a structural disincentive to efficiency. A firm that completes a matter in half the time using AI either bills half as much or fabricates hours. Neither outcome is sustainable. As AI normalises faster delivery, clients will increasingly question invoices for tasks that AI can perform in minutes. Most law firm principals have not yet solved this pricing paradox — and the longer they wait, the harder the conversation becomes.</p></div></div>
+      <div class="swot-item"><span class="swot-num W">2</span><div><div class="swot-item-title">Most firms have no AI governance framework</div><p class="swot-item-text">Despite 90%+ of firm leaders experimenting with AI tools, most Australian law firms have no formal AI governance policy, no AI use register, and no documented protocols for how AI outputs are reviewed before reaching clients. This is not just an internal risk — it is a professional conduct risk. ASIC's finding that 50% of licensees have no AI fairness policies applies directly to legal practices using AI in client-facing work.</p></div></div>
+      <div class="swot-item"><span class="swot-num W">3</span><div><div class="swot-item-title">Junior lawyer development is at risk — and the culture makes it harder to fix</div><p class="swot-item-text">Junior solicitors develop legal reasoning by doing research, drafting arguments, and reviewing documents. When AI handles these tasks, the developmental scaffolding disappears. There is a deeper tension: law firms are intensely hierarchical, and AI adoption creates a legitimacy inversion — junior lawyers often understand the tools better than senior partners but lack the authority to drive adoption decisions. This is not a technology problem. It is a culture and leadership problem, and it requires a principal to own it.</p></div></div>
+      <div class="swot-item"><span class="swot-num W">4</span><div><div class="swot-item-title">Data handling for AI tools is largely ungoverned</div><p class="swot-item-text">Law firms routinely feed confidential client information into AI tools without assessing whether those tools meet the Australian Privacy Principles, whether client data is used to train AI models, or what the vendor's data handling obligations are under the Cyber Security Act 2024. Most AI vendor terms of service do not address these obligations adequately. Most law firms have not read the terms carefully enough to know.</p></div></div>
+    </div></div></div>
+    <div class="swot-panel" id="panel-O"><div class="swot-panel-inner O"><div class="swot-panel-label O">Opportunities</div><div class="swot-subtitle">Strategic moves available to law firm principals right now</div><div class="swot-items">
+      <div class="swot-item"><span class="swot-num O">1</span><div><div class="swot-item-title">Reprice to fixed fees before clients demand it</div><p class="swot-item-text">Fixed-fee, retainer, and subscription legal service models are growing faster than time-and-materials alternatives. Clients already suspicious of inflated hours will become outright hostile once AI pricing transparency tools mature. Firms that proactively introduce fixed-fee models for AI-enabled work capture the margin upside of efficiency gains. Firms that defend billable hours until clients force the issue will negotiate from weakness — at lower margins with damaged trust.</p></div></div>
+      <div class="swot-item"><span class="swot-num O">2</span><div><div class="swot-item-title">Become the AI governance adviser for business clients</div><p class="swot-item-text">Australian businesses face the same AI governance obligations that their lawyers are grappling with internally. The Privacy Act ADM transparency rule, the Cyber Security Act 2024, and ASIC's expectations around AI use in financial decisions all create advisory work that legal practices are well-positioned to provide. The firms that have worked through their own AI governance will be the ones clients trust to guide theirs. Firms that develop this capability in 2026 capture a new revenue stream that did not exist in 2024.</p></div></div>
+      <div class="swot-item"><span class="swot-num O">3</span><div><div class="swot-item-title">Capture mobile demand from larger firms</div><p class="swot-item-text">The Actionstep 2026 report found mid-size firms expect 56% of growth from new clients in existing markets. As large firm fees rise and their AI adoption creates pricing dislocation, cost-sensitive clients — particularly SMEs, family businesses, and not-for-profits — are actively seeking alternatives. A well-positioned boutique practice that delivers faster turnaround and fixed fees is a compelling option for clients questioning their current firm's value.</p></div></div>
+      <div class="swot-item"><span class="swot-num O">4</span><div><div class="swot-item-title">Specialise in sectors that need trusted legal AI guidance</div><p class="swot-item-text">Healthcare, financial services, aged care, and construction are all navigating AI adoption under sector-specific regulatory frameworks. Firms with expertise in these sectors can build AI-advisory overlays into their existing legal work — advising on governance, contracts with AI vendors, liability allocation for AI-related harm, and regulatory compliance. This is high-value, relationship-intensive work that resists commoditisation.</p></div></div>
+    </div></div></div>
+    <div class="swot-panel" id="panel-T"><div class="swot-panel-inner T"><div class="swot-panel-label T">Threats</div><div class="swot-subtitle">Forces that will punish inaction</div><div class="swot-items">
+      <div class="swot-item"><span class="swot-num T">1</span><div><div class="swot-item-title">AI-native legal platforms are targeting your clients directly</div><p class="swot-item-text">Harvey, Luminance, CoCounsel, and a growing cohort of Australian legal AI platforms are not just tools for law firms — they are positioning as direct substitutes for routine legal work. Incorporated legal practices and online legal platforms are already offering AI-generated contracts, compliance reviews, and legal templates at a fraction of traditional firm pricing. The clients most at risk are SMEs that use law firms for high-volume, lower-complexity work — exactly the client base of most boutique Australian practices.</p></div></div>
+      <div class="swot-item"><span class="swot-num T">2</span><div><div class="swot-item-title">Professional conduct liability for AI errors is crystallising</div><p class="swot-item-text">Australian courts and regulators are beginning to address liability for AI-assisted advice. A solicitor who relies on an AI-generated summary without adequate review and that summary contains a material error will not be able to attribute liability to the AI vendor. Professional indemnity claims arising from AI-assisted errors will test existing PI coverage. Most current PI policies were written before AI-assisted practice was contemplated. Principals need to review their coverage now.</p></div></div>
+      <div class="swot-item"><span class="swot-num T">3</span><div><div class="swot-item-title">Regulatory enforcement is imminent</div><p class="swot-item-text">The shift from ASIC's educative approach to enforcement is already underway. The Privacy Act ADM transparency rule deadline is 10 December 2026. Firms that are not compliant by that date face regulatory exposure. Law firms advising financial services clients also face indirect exposure — APRA's April 2026 letter makes clear that AI governance failures at regulated entities will be subject to intensifying scrutiny.</p></div></div>
+      <div class="swot-item"><span class="swot-num T">4</span><div><div class="swot-item-title">The trust advantage erodes if AI is deployed carelessly</div><p class="swot-item-text">Legal professional privilege and client trust are the foundation of private practice. A single high-profile incident — AI-generated advice that causes harm, confidential client data leaked through an AI vendor, or a matter lost because AI output was not adequately reviewed — can destroy a practice's reputation. The reputational risk of careless AI deployment is asymmetric: the upside is incremental efficiency; the downside is practice-ending.</p></div></div>
+    </div></div></div>
+  </div>
+</section>
+
+<!-- T1.3 WHAT THIS MEANS FOR YOUR CLIENTS -->
+<section class="section section-light">
+  <div class="page">
+    <div class="section-label">The Bigger Picture</div>
+    <h2 class="section-title">What this means for your clients</h2>
+    <div class="client-impl-card">
+      <div class="client-impl-num">01 — Your clients are in the same position you are</div>
+      <div class="client-impl-title">Their AI governance obligations are identical — and they are equally unprepared</div>
+      <p class="client-impl-body">The Privacy Act ADM transparency rule, the Cyber Security Act 2024, and ASIC's expectations around AI use in financial decisions apply to your clients, not just to your practice. Most Australian businesses using AI in client-facing work have no governance framework, no AI use register, and no documented review process. The clients who will ask their legal adviser for help navigating this are already forming that question. The only issue is whether your firm is positioned to answer it.</p>
+    </div>
+    <div class="client-impl-card">
+      <div class="client-impl-num">02 — What clients mean by "satisfaction" is changing</div>
+      <div class="client-impl-title">Faster turnaround, transparent pricing, and AI literacy are becoming baseline expectations</div>
+      <p class="client-impl-body">When 61% of firms name client satisfaction as their top priority, the relevant question is: what do clients mean by satisfaction in 2026? The answer increasingly includes faster turnaround enabled by AI, transparent fixed-fee pricing that does not penalise efficiency, and confidence that their legal adviser understands the AI governance landscape they are navigating themselves. Firms that deliver on the 2023 definition of satisfaction whilst ignoring the 2026 version will lose clients to those that do not.</p>
+    </div>
+    <div class="client-impl-card">
+      <div class="client-impl-num">03 — The AI governance advisory opportunity is real and immediate</div>
+      <div class="client-impl-title">The firms that govern their own AI use are the ones clients will trust to advise on theirs</div>
+      <p class="client-impl-body">As AI becomes standard in business practice, clients will increasingly look to their trusted legal adviser for guidance on AI vendor contracts, AI liability allocation, regulatory compliance, and governance frameworks. Healthcare, financial services, construction, and aged care clients are already navigating sector-specific AI obligations. A law firm that has worked through its own AI governance — and can speak to the process from experience — is uniquely credible to advise clients navigating theirs. This is high-value, relationship-intensive advisory work that resists commoditisation and does not yet exist as a formal practice area at most firms.</p>
+    </div>
+  </div>
+</section>
+
+<!-- T4.1 PRACTICE AREA MATRIX -->
+<section class="section section-white">
+  <div class="page">
+    <div class="section-label">By Practice Area</div>
+    <h2 class="section-title">AI impact across Australian legal practice areas</h2>
+    <p style="font-size:var(--fs-body-sm);color:var(--muted);margin-bottom:var(--space-6);line-height:1.65;">Different practice areas have different AI adoption profiles, different regulatory exposures, and different competitive dynamics. Use this as a starting point for your partnership conversation about where your firm is most exposed and most advantaged.</p>
+    <div class="matrix-wrap">
+      <table class="matrix-table">
+        <thead>
+          <tr>
+            <th>Practice Area</th>
+            <th>AI Readiness</th>
+            <th>Key Tools Available</th>
+            <th>Primary Risk / Governance Exposure</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Commercial / Corporate</strong></td><td><span class="badge-high">High</span></td><td>Harvey, CoCounsel, Luminance — contract analysis, due diligence, M&amp;A review</td><td>Data sovereignty with offshore AI vendors; ADM transparency obligations for advice-based outputs</td></tr>
+          <tr><td><strong>Property / Conveyancing</strong></td><td><span class="badge-high">High</span></td><td>Actionstep AI, LEAP AI — title searches, contract preparation, compliance checks</td><td>Fixed-fee pricing pressure is most acute here; efficiency gains are visible to clients immediately</td></tr>
+          <tr><td><strong>Employment Law</strong></td><td><span class="badge-med">Medium</span></td><td>Research and drafting AI; limited specialist tools currently available</td><td>AI-assisted advice on sensitive matters (termination, discrimination) — professional conduct and ADM exposure</td></tr>
+          <tr><td><strong>Family Law</strong></td><td><span class="badge-med">Medium</span></td><td>Document drafting, research AI — limited specialist tools</td><td>Client trust is the moat; AI deployment must be invisible or fully disclosed — no defensible middle ground</td></tr>
+          <tr><td><strong>Personal Injury / Litigation</strong></td><td><span class="badge-med">Medium</span></td><td>Discovery review, case research, document management AI</td><td>Liability for AI-assisted legal strategy; courts are beginning to require AI disclosure in submissions</td></tr>
+          <tr><td><strong>Wills &amp; Estates</strong></td><td><span class="badge-low">Lower</span></td><td>Document automation, will-drafting tools</td><td>Lower competitive threat now; trust and relationship remain dominant — but pricing pressure is coming</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FIVE IMPERATIVES — reframed T2.6, bridge T2.4 -->
+<section class="section section-light">
+  <div class="page">
+    <div class="section-label">For Law Firm Principals &amp; Partners</div>
+    <h2 class="section-title">Five questions every principal must answer in the next 90 days</h2>
+    <p style="font-size:var(--fs-body-sm);color:var(--muted);margin-bottom:var(--space-6);font-style:italic;line-height:1.65;">These five questions address the most acute governance risks and competitive gaps identified in the SWOT analysis above. Each is answerable within your current practice structure. The scope of what answering them well requires — and the professional conduct and commercial exposure created by not answering them — is more complex than most principals anticipate.</p>
+    <div class="accordion">
+      <div class="acc-item open" id="acc-0"><button class="acc-btn" onclick="toggleAcc(0)"><span class="acc-num">01</span><span class="acc-label">Does your AI governance policy actually exist — and would it survive an ASIC inquiry?</span><span class="acc-arrow">›</span></button><div class="acc-body">ASIC's REP 798 finding that 50% of licensees have no AI fairness policies is a preview of future enforcement. The Privacy Act ADM rule takes effect December 2026. The question is not whether your firm uses AI — 90%+ already do. The question is whether your use is documented, reviewed, and defensible. Firms that have answered this question before ASIC asks it are in a fundamentally different position from those that discover the gap after an incident.</div></div>
+      <div class="acc-item" id="acc-1"><button class="acc-btn" onclick="toggleAcc(1)"><span class="acc-num">02</span><span class="acc-label">Have you actually read your AI vendor contracts against the Australian Privacy Principles?</span><span class="acc-arrow">›</span></button><div class="acc-body">Most AI vendor terms of service do not adequately address Australian Privacy Principles, data sovereignty, incident notification, or the ransomware reporting obligations of the Cyber Security Act 2024. If your firm uses any AI tool that processes client data — document review, contract analysis, or research tools — the question is whether that creates a regulatory or professional conduct exposure that the vendor's terms do not protect you from. This is a practical question with a specific answer for each tool your firm uses.</div></div>
+      <div class="acc-item" id="acc-2"><button class="acc-btn" onclick="toggleAcc(2)"><span class="acc-num">03</span><span class="acc-label">Which practice area will you reprice first — before clients initiate the conversation?</span><span class="acc-arrow">›</span></button><div class="acc-body">You do not need to reprice your entire practice overnight. The question is which practice area — the one where AI is already reducing time most dramatically — will you proactively reprice to fixed fees before clients begin questioning invoices. Every firm that waits for clients to initiate the pricing conversation is starting from a weaker negotiating position, with less goodwill and less control over the margin outcome. The firms that move first set the terms of the conversation.</div></div>
+      <div class="acc-item" id="acc-3"><button class="acc-btn" onclick="toggleAcc(3)"><span class="acc-num">04</span><span class="acc-label">How will your junior lawyers develop the skills AI is no longer requiring them to practise?</span><span class="acc-arrow">›</span></button><div class="acc-body">If AI is doing research and drafting, junior lawyers need a structured pathway to develop the legal reasoning skills that AI-assisted workflows no longer require them to practise naturally. The deeper question is whether your firm has acknowledged the authority inversion that AI creates: junior lawyers often understand the tools better than senior partners but lack the authority to drive adoption decisions. That inversion requires a principal to own the cultural challenge — not just the skills programme.</div></div>
+      <div class="acc-item" id="acc-4"><button class="acc-btn" onclick="toggleAcc(4)"><span class="acc-num">05</span><span class="acc-label">What does your professional indemnity policy actually cover if an AI output causes harm?</span><span class="acc-arrow">›</span></button><div class="acc-body">Most professional indemnity policies were written before AI-assisted legal practice was contemplated. The question to take to your broker is specific: does your current coverage address errors in AI-generated advice not adequately reviewed, confidential data breach through an AI vendor, and reliance on AI output that proves incorrect? The firms that have this conversation in 2026 will be in a far stronger position than those who discover the gap after a claim.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- T1.1 SELF-DIAGNOSTIC -->
+<section class="section section-white">
+  <div class="page">
+    <div class="section-label">Where Does Your Firm Sit?</div>
+    <h2 class="section-title">A 60-second AI governance self-check</h2>
+    <div class="diagnostic-box">
+      <div class="diagnostic-title">Five questions. Honest answers only.</div>
+      <p class="diagnostic-sub">Answer each question as your firm stands today — not as you intend it to be. There are no partial credits. This is designed to show you where the gaps are, not to score you.</p>
+      <div class="diag-questions" id="diagQuestions">
+        <div class="diag-q" data-q="0">
+          <div class="diag-q-text">Your firm has a documented list of AI tools approved for client-facing work, with a named person responsible for keeping it current.</div>
+          <div class="diag-btns"><button class="diag-btn yes" onclick="diagAnswer(0,'yes')">Yes</button><button class="diag-btn no" onclick="diagAnswer(0,'no')">No</button></div>
+        </div>
+        <div class="diag-q" data-q="1">
+          <div class="diag-q-text">Your professional indemnity policy has been reviewed specifically for AI-assisted advice scenarios in the past 12 months.</div>
+          <div class="diag-btns"><button class="diag-btn yes" onclick="diagAnswer(1,'yes')">Yes</button><button class="diag-btn no" onclick="diagAnswer(1,'no')">No</button></div>
+        </div>
+        <div class="diag-q" data-q="2">
+          <div class="diag-q-text">Your partnership has had a structured conversation about fixed-fee pricing for at least one AI-enabled practice area.</div>
+          <div class="diag-btns"><button class="diag-btn yes" onclick="diagAnswer(2,'yes')">Yes</button><button class="diag-btn no" onclick="diagAnswer(2,'no')">No</button></div>
+        </div>
+        <div class="diag-q" data-q="3">
+          <div class="diag-q-text">Your firm has a documented process for reviewing AI outputs before they reach clients, understood by all fee-earners.</div>
+          <div class="diag-btns"><button class="diag-btn yes" onclick="diagAnswer(3,'yes')">Yes</button><button class="diag-btn no" onclick="diagAnswer(3,'no')">No</button></div>
+        </div>
+        <div class="diag-q" data-q="4">
+          <div class="diag-q-text">Your AI vendor contracts have been reviewed against the Australian Privacy Principles and the Cyber Security Act 2024.</div>
+          <div class="diag-btns"><button class="diag-btn yes" onclick="diagAnswer(4,'yes')">Yes</button><button class="diag-btn no" onclick="diagAnswer(4,'no')">No</button></div>
+        </div>
+      </div>
+      <div class="diag-result urgent" id="diagUrgent">
+        <div class="diag-result-title">⚠ Immediate action required — your firm has significant governance exposure</div>
+        <p class="diag-result-body">Three or more "no" answers means your firm is carrying material governance risk today. The December 2026 deadline is not the primary concern — the concern is that an incident before that date would find you without the documentation or processes needed to demonstrate competent practice. A GPS-AI Discovery Session will identify your three highest-priority actions and give you a clear 30-day starting point.</p>
+        <a class="diag-cta" href="https://calendly.com/growth-and-profit/gps-ai-discovery-session?utm_source=landing&utm_medium=web&utm_campaign=legal-sector-briefing" target="_blank" rel="noopener noreferrer">Book a 30-Minute Discovery Session →</a>
+      </div>
+      <div class="diag-result review" id="diagReview">
+        <div class="diag-result-title">→ Your firm is partially positioned — targeted action will close the gaps before the deadline</div>
+        <p class="diag-result-body">One or two "no" answers is not a crisis, but each gap is a specific exposure. A 30-minute GPS-AI Discovery Session will identify which gap creates the most acute risk and the fastest path to closing it before December 2026.</p>
+        <a class="diag-cta" href="https://calendly.com/growth-and-profit/gps-ai-discovery-session?utm_source=landing&utm_medium=web&utm_campaign=legal-sector-briefing" target="_blank" rel="noopener noreferrer">Book a 30-Minute Discovery Session →</a>
+      </div>
+      <div class="diag-result good" id="diagGood">
+        <div class="diag-result-title">✓ Your firm is well-positioned — the opportunity now is competitive advantage</div>
+        <p class="diag-result-body">Five "yes" answers means your firm is ahead of most. The next question is whether you are using that governance foundation to position as the trusted AI adviser for your clients — the highest-value opportunity in this briefing. A GPS-AI Discovery Session will explore whether your governance position is as strong as it appears and where the next layer of competitive advantage lies.</p>
+        <a class="diag-cta" href="https://calendly.com/growth-and-profit/gps-ai-discovery-session?utm_source=landing&utm_medium=web&utm_campaign=legal-sector-briefing" target="_blank" rel="noopener noreferrer">Book a 30-Minute Discovery Session →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- T4.3 TRANSFORMATION NARRATIVE -->
+<section class="section section-light">
+  <div class="page">
+    <div class="transform-block">
+      <div class="transform-label">What Good Looks Like</div>
+      <div class="transform-title">What the firms that navigate 2026 well will look like in 2028</div>
+      <p class="transform-body">The principals who navigate this period well will not be the ones with the most AI tools. They will be the ones who made four deliberate decisions in 2026 — and made them before they were forced to. Their practices will be more profitable, more defensible against regulatory scrutiny, and more valuable to clients than the ones they run today.</p>
+      <div class="transform-markers">
+        <div class="transform-marker"><div class="transform-marker-num">Decision 01</div><div class="transform-marker-text">They governed their AI use before ASIC required it — and can demonstrate it.</div></div>
+        <div class="transform-marker"><div class="transform-marker-num">Decision 02</div><div class="transform-marker-text">They repriced at least one practice area before clients demanded it — and captured the margin.</div></div>
+        <div class="transform-marker"><div class="transform-marker-num">Decision 03</div><div class="transform-marker-text">They developed their junior lawyers deliberately — and will not face a quality crisis in three years.</div></div>
+        <div class="transform-marker"><div class="transform-marker-num">Decision 04</div><div class="transform-marker-text">They became the trusted AI governance adviser for their clients — before their competitors did.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANDREW BIO — T1.4 vignette, T2.1 CLARITY reference -->
+<section class="section section-white">
+  <div class="page">
+    <div class="section-label">About the Author</div>
+    <h2 class="section-title" style="margin-bottom:var(--space-6);">Andrew Cooke — GPS-AI</h2>
+    <div class="andrew-block">
+      <div class="andrew-avatar">AC</div>
+      <div>
+        <div class="andrew-name">Andrew Cooke</div>
+        <div class="andrew-title-line">Founder &amp; Managing Director, GPS-AI · Bunbury / Perth, Western Australia</div>
+        <p class="andrew-bio">Andrew brings a combination of credentials that is rare in Australia: he is both a <strong style="color:var(--white);">Graduate of the Australian Institute of Company Directors (GAICD)</strong> and a certified <strong style="color:var(--white);">Lead Implementer for ISO/IEC 42001 — the only global AI Management System standard</strong>, the framework referenced by both APRA and ASIC in their 2026 letters to industry. This dual qualification means Andrew understands AI governance from the boardroom and from the implementation layer — exactly what law firm principals need as regulatory expectations intensify. GPS-AI's <strong style="color:var(--white);">C.L.A.R.I.T.Y. framework</strong> — the structured seven-stage pathway from AI governance readiness to competitive advantage — is the foundation of every client engagement.</p>
+        <div class="andrew-vignette">
+          <div class="andrew-vignette-label">In Practice</div>
+          <p class="andrew-vignette-text">"A five-partner commercial firm in regional Western Australia was using four AI tools across three practice areas. None had been assessed against the Australian Privacy Principles. The first GPS-AI conversation identified three immediate compliance exposures — one of which created direct personal liability exposure for the managing partner — and one fixed-fee repricing opportunity that recovered the cost of the full engagement within 90 days."</p>
+        </div>
+        <p class="andrew-bio">With 40 years of business transformation experience across IBM, Oracle, and Ernst &amp; Young, an MBA from London Business School, and a consulting practice built for the Australian mid-market, Andrew advises boards, leadership teams, and professional services principals on AI strategy, governance, and transformation. He speaks at CA ANZ, AICD, and Regional Development Australia.</p>
+        <div class="cred-badges">
+          <span class="cred-badge">GAICD — Graduate AICD</span>
+          <span class="cred-badge">ISO/IEC 42001 Lead Implementer</span>
+          <span class="cred-badge">MBA — London Business School</span>
+          <span class="cred-badge">APRA &amp; ASIC Aligned Framework</span>
+          <span class="cred-badge">40 Years · IBM · Oracle · EY</span>
+        </div>
+        <div class="andrew-links">
+          <button class="andrew-email-btn" onclick="openEmail('andrew.cooke@business-gps.com.au','AI Governance for Law Firms — Conversation Request')">✉ andrew.cooke@business-gps.com.au</button>
+          <a class="andrew-web-link" href="https://gps-ai.com.au" target="_blank" rel="noopener noreferrer">🌐 gps-ai.com.au</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA — T1.5 30-min fix, T2.5 process transparency -->
+<section class="section section-light">
+  <div class="page">
+    <div class="cta-box">
+      <div class="cta-heading">Your firm's AI position is a governance decision — not just a technology one</div>
+      <p class="cta-body">Most law firm principals understand the urgency but are uncertain where to start. GPS-AI's 30-minute AI Strategy Discovery Session gives you a clear picture of where your firm sits, where your highest-leverage moves are, and what a realistic 90-day action plan looks like.</p>
+      <p class="cta-process">A Discovery Session is a structured 30-minute conversation — no slides, no sales pitch. Andrew reviews your firm's AI tool footprint, your regulatory exposure profile, and your current pricing model, then identifies your three highest-leverage moves. You leave with a clear starting point, not a proposal to think about.</p>
+      <div class="cta-btns">
+        <a class="btn-primary" href="https://calendly.com/growth-and-profit/gps-ai-discovery-session?utm_source=landing&utm_medium=web&utm_campaign=legal-sector-briefing" target="_blank" rel="noopener noreferrer">Book a Discovery Session →</a>
+        <button class="btn-secondary" onclick="openEmail('andrew.cooke@business-gps.com.au','AI Strategy — Law Firm Conversation')">Email Andrew →</button>
+      </div>
+    </div>
+
+    <!-- T3.5 lower-commitment Mailchimp capture -->
+    <div class="capture-wrap">
+      <div class="capture-title">Not ready to book yet? Get the AI Governance Checklist.</div>
+      <p class="capture-sub">The five governance questions every Australian law firm must answer before December 2026 — in a one-page PDF you can table at your next partners meeting. Enter your email and we will send it directly.</p>
+      <div class="capture-form">
+        <input type="email" class="capture-input" id="captureEmail" placeholder="your@firm.com.au" autocomplete="email">
+        <button class="capture-submit" id="captureSubmit" onclick="submitCapture()">Send Me the Checklist →</button>
+      </div>
+      <div class="capture-msg" id="captureMsg"></div>
+      <p class="capture-spam">No spam. GPS-AI uses this email only to send the checklist and relevant governance updates. Unsubscribe any time. Australian Spam Act 2003 compliant.</p>
+    </div>
+  </div>
+</section>
+
+<!-- NEXT STEPS — T3.3 qualifier removed, T3.4 progression framing, T1.5 30-min -->
+<section class="section section-white">
+  <div class="page">
+    <div class="section-label">What to Do Next</div>
+    <h2 class="section-title">Four concrete next steps</h2>
+    <p class="next-steps-note">These are not parallel options — they are a progression. Start with Step 01 and move through the sequence as your confidence and clarity build.</p>
+    <div class="next-steps-grid">
+      <div class="next-step-card"><div class="next-step-num">01</div><div class="next-step-title">Share with your partnership or management committee</div><p class="next-step-body">Forward this briefing or share the link ahead of your next partners meeting. Use the SWOT, the practice area matrix, and the regulatory snapshot as the basis for a structured discussion about where your firm sits and what decisions need to be made before December 2026.</p></div>
+      <div class="next-step-card"><div class="next-step-num">02</div><div class="next-step-title">Book a GPS-AI Discovery Session</div><p class="next-step-body">A 30-minute conversation with Andrew Cooke — no generic slides, no vendor pitch. A structured discussion about your specific firm, your regulatory exposure, and where the highest-leverage AI moves are for your practice area and client base.</p></div>
+      <div class="next-step-card"><div class="next-step-num">03</div><div class="next-step-title">Request the AI Governance Gap Assessment</div><p class="next-step-body">GPS-AI's structured assessment maps your firm's current AI practices against ASIC expectations, Privacy Act obligations, and ISO/IEC 42001. The output is a prioritised action list specific to your firm's size, practice mix, and regulatory profile.</p></div>
+      <div class="next-step-card"><div class="next-step-num">04</div><div class="next-step-title">Ask about positioning as an AI governance adviser</div><p class="next-step-body">If the most compelling opportunity in this briefing is becoming the trusted AI governance adviser for your clients — the new revenue stream that did not exist in 2024 — Andrew can walk you through what that positioning looks like and how to build it for a firm your size.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="page">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo">GPS<span>-AI</span></div>
+        <div class="footer-tagline">Growth &amp; Profit Solutions AI · Bunbury / Perth, Western Australia</div>
+        <div class="footer-copy">© 2026 GPS-AI. All rights reserved.<br>Sector Intelligence Briefing — Legal — June 2026<br><a href="https://gps-ai.com.au" target="_blank" rel="noopener noreferrer" style="color:rgba(255,255,255,0.5);">gps-ai.com.au</a></div>
+      </div>
+      <div class="footer-sources"><strong>Sources:</strong> Clio Legal Trends Report 2025; Thomson Reuters Institute 2026 AI in Professional Services Report; ALPMA/Dye &amp; Durham Changing Legal Landscape Report 2025; Actionstep 2026 Australian Midsize Law Firm Priorities Report (n=400); Harvard Business Review AI Survey 2025; ASIC Report 798 (2024); ASIC Letter to Industry May 2026; APRA Letter to Industry April 2026; Privacy Act 1988 (Cth) — ADM Transparency Amendment; Cyber Security Act 2024 (Cth); Norton Rose Fulbright AI Compliance Primer 2025; Practice Proof January 2026; LEAP 2026 Profitability Report; Lawyers Weekly May 2026.</div>
+    </div>
+  </div>
+</footer>
+
+<!-- EMAIL MODAL -->
+<div class="modal-overlay" id="emailModal" role="dialog" aria-modal="true" aria-label="Choose email client">
+  <div class="modal-box">
+    <div class="modal-title">Send Andrew an email</div>
+    <div class="modal-sub" id="modalSub">Choose your preferred email app</div>
+    <div class="modal-opts" id="modalOpts"></div>
+    <button class="modal-close" onclick="closeModal()">Cancel</button>
+  </div>
+</div>
+
+<script>
+/* ── GPS-AI Contact Constants ── */
+const CONTACT = {
+  email:        'andrew.cooke@business-gps.com.au',
+  calendlyBase: 'https://calendly.com/growth-and-profit/gps-ai-discovery-session',
+  website:      'https://gps-ai.com.au',
+  name:         'Andrew Cooke',
+  titleLong:    'Founder & Managing Director, GPS-AI',
+  location:     'Bunbury / Perth, Western Australia',
+  brand:        'GPS-AI'
+};
+const CALENDLY = CONTACT.calendlyBase + '?utm_source=landing&utm_medium=web&utm_campaign=legal-sector-briefing';
+
+/* ── SWOT tabs ── */
+const swotKeys = ['S','W','O','T'];
+const swotTabActive = {S:'active-S',W:'active-W',O:'active-O',T:'active-T'};
+function showSwot(key){
+  swotKeys.forEach(k=>{
+    var panel = document.getElementById('panel-'+k);
+    var tab   = document.getElementById('tab-'+k);
+    if(k===key){
+      panel.classList.add('active');
+      tab.className = 'swot-tab ' + swotTabActive[k];
+      tab.setAttribute('aria-selected','true');
+    } else {
+      panel.classList.remove('active');
+      tab.className = 'swot-tab';
+      tab.setAttribute('aria-selected','false');
+    }
+  });
+}
+
+/* ── Accordion ── */
+function toggleAcc(index){
+  document.getElementById('acc-'+index).classList.toggle('open');
+}
+
+/* ── Self-diagnostic ── */
+var diagAnswers = {};
+function diagAnswer(q, val){
+  diagAnswers[q] = val;
+  var qEl = document.querySelector('.diag-q[data-q="'+q+'"]');
+  qEl.querySelectorAll('.diag-btn').forEach(function(b){ b.classList.remove('selected'); });
+  qEl.querySelector('.diag-btn.'+val).classList.add('selected');
+  if(Object.keys(diagAnswers).length === 5){ showDiagResult(); }
+}
+function showDiagResult(){
+  var nos = Object.values(diagAnswers).filter(function(v){ return v==='no'; }).length;
+  ['diagUrgent','diagReview','diagGood'].forEach(function(id){
+    document.getElementById(id).classList.remove('show');
+  });
+  var resultId = nos >= 3 ? 'diagUrgent' : nos >= 1 ? 'diagReview' : 'diagGood';
+  var resultLabel = nos >= 3 ? 'urgent' : nos >= 1 ? 'review' : 'good';
+  document.getElementById(resultId).classList.add('show');
+  if(typeof gtag !== 'undefined'){
+    gtag('event','diag_result',{event_category:'diagnostic',event_label:resultLabel,value:nos});
+  }
+  setTimeout(function(){
+    document.getElementById(resultId).scrollIntoView({behavior:'smooth',block:'nearest'});
+  }, 100);
+}
+
+/* ── Mailchimp email capture ── */
+function submitCapture(){
+  var emailInput = document.getElementById('captureEmail');
+  var submitBtn  = document.getElementById('captureSubmit');
+  var msgEl      = document.getElementById('captureMsg');
+  var email      = emailInput.value.trim();
+  msgEl.className = 'capture-msg';
+  msgEl.textContent = '';
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+    msgEl.textContent = 'Please enter a valid email address.';
+    msgEl.classList.add('error');
+    emailInput.focus();
+    return;
+  }
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending\u2026';
+  fetch('/.netlify/functions/subscribe', {
+    method: 'POST',
+    headers: {'Content-Type':'application/json'},
+    body: JSON.stringify({
+      email: email,
+      tags: ['legal-governance-checklist','ai-business-newsletter'],
+      source: 'legal-sector-briefing'
+    })
+  }).then(function(res){
+    return res.json().then(function(data){ return {ok: res.ok, data: data}; });
+  }).then(function(result){
+    if(result.ok){
+      msgEl.textContent = 'Done \u2014 check your inbox shortly. (Check your spam folder if it does not arrive within a few minutes.)';
+      msgEl.classList.add('success');
+      emailInput.value = '';
+      submitBtn.textContent = 'Sent \u2713';
+      if(typeof gtag !== 'undefined'){
+        gtag('event','checklist_signup',{event_category:'lead_capture',event_label:'legal_governance_checklist'});
+      }
+    } else {
+      msgEl.textContent = result.data.error || 'Something went wrong. Please try emailing Andrew directly.';
+      msgEl.classList.add('error');
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Send Me the Checklist \u2192';
+    }
+  }).catch(function(){
+    msgEl.textContent = 'Network error. Please try again or email Andrew directly.';
+    msgEl.classList.add('error');
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Send Me the Checklist \u2192';
+  });
+}
+document.getElementById('captureEmail').addEventListener('keydown', function(e){
+  if(e.key === 'Enter'){ submitCapture(); }
+});
+
+/* ── Email modal ── */
+var _emailAddr = '', _emailSubj = '';
+function openEmail(addr, subj){
+  _emailAddr = addr || CONTACT.email;
+  _emailSubj = subj || 'GPS-AI Enquiry';
+  var encoded  = encodeURIComponent(_emailAddr);
+  var encodedS = encodeURIComponent(_emailSubj);
+  document.getElementById('modalSub').textContent = _emailAddr;
+  var opts = [
+    {icon:'\u2709', label:'Gmail',           url:'https://mail.google.com/mail/?view=cm&to='+encoded+'&su='+encodedS},
+    {icon:'\u2709', label:'Yahoo Mail',      url:'https://compose.mail.yahoo.com/?to='+encoded+'&subj='+encodedS},
+    {icon:'\u2709', label:'Outlook.com',     url:'https://outlook.live.com/mail/0/deeplink/compose?to='+encoded+'&subject='+encodedS},
+    {icon:'\u2709', label:'Default mail app',url:'mailto:'+encoded+'?subject='+encodedS}
+  ];
+  var container = document.getElementById('modalOpts');
+  container.innerHTML = '';
+  opts.forEach(function(opt){
+    var a = document.createElement('a');
+    a.className = 'modal-opt';
+    a.href = opt.url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.innerHTML = '<span class="modal-opt-icon">'+opt.icon+'</span> '+opt.label;
+    container.appendChild(a);
+  });
+  var copyBtn = document.createElement('button');
+  copyBtn.className = 'modal-opt';
+  copyBtn.innerHTML = '<span class="modal-opt-icon">\uD83D\uDCCB</span> Copy email address';
+  copyBtn.onclick = function(){
+    navigator.clipboard.writeText(_emailAddr).then(function(){
+      copyBtn.innerHTML = '<span class="modal-opt-icon">\u2705</span> Copied!';
+      setTimeout(function(){ copyBtn.innerHTML = '<span class="modal-opt-icon">\uD83D\uDCCB</span> Copy email address'; }, 2000);
+    });
+  };
+  container.appendChild(copyBtn);
+  document.getElementById('emailModal').classList.add('open');
+}
+function closeModal(){ document.getElementById('emailModal').classList.remove('open'); }
+document.getElementById('emailModal').addEventListener('click', function(e){ if(e.target===this){ closeModal(); } });
+document.addEventListener('keydown', function(e){ if(e.key==='Escape'){ closeModal(); } });
+</script>
+</body>
+</html>

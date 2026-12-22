@@ -1,0 +1,1227 @@
+{
+  "programme": {
+    "programme_name": "Executive AI Implementation Programme",
+    "filename_prefix": "GPSAI_ExecAI",
+    "role_code": "CAIO",
+    "role_folder_name": "CAIO-CDO",
+    "stream_name": "CAIO / CDO Role Stream",
+    "stream_theme_short": "Data and AI Value Ownership"
+  },
+  "stream_package": {
+    "stream_title": "CAIO / CDO Stream Production Package",
+    "stream_subtitle": "Data and AI Value Ownership | Three Modules | All Eight Artefacts",
+    "build_tag": "W4 Role Streams | Four-pass reviewed | July 2026",
+    "module_summary_rows": [
+      [
+        "CAIO-1",
+        "Data Governance and Quality: Building the Data Asset AI Can Be Trusted On",
+        "AI Data Governance and Stewardship Charter"
+      ],
+      [
+        "CAIO-2",
+        "Model Risk, Bias and Explainability: The CAIO/CDO's Assurance Framework",
+        "AI Model Risk, Bias and Explainability Register"
+      ],
+      [
+        "CAIO-3",
+        "Owning the Enterprise AI Portfolio: Value Realisation and Capability Uplift",
+        "AI Portfolio Value Realisation and Capability Scorecard"
+      ]
+    ],
+    "intro_paragraph": "This production package delivers all 24 artefacts (8 per module x 3 modules) for the CAIO/CDO role stream of the GPS-AI Executive AI Implementation Programme, built to the locked EA1 template standard. This is a new stream, added to the programme's existing eight role streams; it is deliberately scoped to be mutually exclusive of and collectively complementary to the existing CTO/CDO stream (see the relationship note below).",
+    "summary_rows": [
+      [
+        "Modules",
+        "CAIO-1 | CAIO-2 | CAIO-3"
+      ],
+      [
+        "Artefacts",
+        "Eight per module: Script, Arc, Slides, Notes, Tool, Checks, Outro, Tracker row"
+      ],
+      [
+        "Stream theme",
+        "The CAIO/CDO owns the data and value layer beneath every AI system - distinct from the CTO/CDO's technical architecture stream. This stream names who owns the data, proves the models built on it are fair and explainable, and proves the resulting portfolio is delivering real value."
+      ],
+      [
+        "Signature tools",
+        "AI Data Governance and Stewardship Charter | AI Model Risk, Bias and Explainability Register | AI Portfolio Value Realisation and Capability Scorecard"
+      ],
+      [
+        "Relationship to CTO/CDO stream",
+        "MECE by design. CTO/CDO owns technical architecture, model lifecycle/drift monitoring and build-versus-buy vendor governance (the how). CAIO/CDO owns data ownership and quality, decision fairness and explainability, and portfolio value realisation (the whose, the fair, and the worth-it). Neither stream repeats the other's register."
+      ],
+      [
+        "Board maps to",
+        "Board V7, V11 (CAIO-1); V15, V5 (CAIO-2); V19, V16 (CAIO-3)"
+      ]
+    ],
+    "review_log": [
+      [
+        "Pass 1",
+        "Source fidelity",
+        "Verified all regulatory anchors (APRA CPG 235, ISO/IEC 42001, s180, ASIC evidence standard, Privacy Act ADM reforms) against the Board AI Governance Development Programme master library (V1-V26) and the Executive AI Implementation Programme Complete Module Map. Confirmed CAIO-1 maps to Board V7 and V11, CAIO-2 to V15 and V5, CAIO-3 to V19 and V16."
+      ],
+      [
+        "Pass 2",
+        "Governance precision",
+        "Confirmed the CAIO/CDO's implementation role is held distinct from the board's oversight role throughout; knowledge check rationales sharpened to distinguish evidence-grade findings from verbal assurance."
+      ],
+      [
+        "Pass 3",
+        "British English and house style",
+        "Applied British spelling throughout; confirmed no em-dashes; confirmed pause markers (. . .) applied consistently at governance-weight moments in all three scripts."
+      ],
+      [
+        "Pass 4",
+        "Fresh-eyes MECE check",
+        "Confirmed each module covers distinct territory with no overlap between CAIO-1/2/3, and no overlap with the existing CTO/CDO stream or spine modules EB4/ED2."
+      ]
+    ],
+    "version_log_row": [
+      "CAIO-PKG",
+      "CAIO/CDO Stream Full Production Package - All 24 Artefacts",
+      "v1.0",
+      "July 2026",
+      "GPS-AI"
+    ]
+  },
+  "modules": [
+    {
+      "module_code": "CAIO-1",
+      "module_title": "Data Governance and Quality: Building the Data Asset AI Can Be Trusted On",
+      "stage": "ALIGN",
+      "clarity": "R - Reinforce Governance",
+      "board_maps": "Board V7 (Why AI Risk Is Categorically Different); V11 (The AI Governance Standard - ISO/IEC 42001)",
+      "script_header": {
+        "module": "CAIO-1",
+        "stream": "Data and AI Value Ownership",
+        "target": "approx. 140 wpm | 5-6 minutes | approx. 800 words",
+        "presenter": "Andrew Cooke | Audience: C-suite executives, CAIO, CDO | Stage: ALIGN"
+      },
+      "script_slides": [
+        [
+          "SLIDE 1",
+          "My name is Andrew Cooke. . . I am a company director, an ISO/IEC 42001 Lead Implementer, and the Founder and Managing Director of GPS-AI. . . Welcome to the Chief AI Officer and Chief Data Officer stream of the Executive AI Implementation Programme. . . This stream is built around a single truth: . . . every AI system is only as good as the data underneath it - . . . and if the CAIO or CDO cannot name who owns that data, . . . and cannot prove its quality, . . . the organisation is governing the model while ignoring the fuel. . ."
+        ],
+        [
+          "SLIDE 2",
+          "This is not a technology problem. . . It is an ownership problem. . . Your CTO or CIO can tell the board what AI systems exist, and what architecture supports them - . . . that is their register, and their job. . . But someone has to answer a different question: . . . whose data is this, . . . is it good enough to make a decision on, . . . and who is accountable when it is not. . . That is the CAIO or CDO's question. . . It sits above the system-by-system inventory - . . . it is the ownership and quality standard every system is measured against. . ."
+        ],
+        [
+          "SLIDE 3",
+          "Why does this matter to the board? . . . APRA's Prudential Practice Guide CPG 235 sets out the board's long-standing expectation that data risk be actively managed - . . . data lineage, . . . data quality, . . . and clear ownership are not optional extras, . . . they are a prudential expectation. . . ISO/IEC 42001 makes the same point inside the AI management system: . . . an AI system is only as trustworthy as the data resourcing it. . . And section 180 of the Corporations Act means directors must be able to show they turned that expectation into a working standard - . . . not a policy statement nobody owns. . ."
+        ],
+        [
+          "SLIDE 4",
+          "The data domain stewardship model has four parts. . . First: . . . domains - . . . group your data into the handful of domains that actually matter - . . . customer, financial, workforce, operational, and third-party or external. . . Second: . . . a named steward for each domain - . . . a person, not a team, . . . accountable for that domain's quality and classification. . . Third: . . . classification - . . . public, internal, confidential, or restricted, . . . and a sovereignty or residency requirement where one applies. . . Fourth: . . . a visible link from each domain to every AI system that consumes it, . . . so a data problem is traceable to every decision it touches. . ."
+        ],
+        [
+          "SLIDE 5",
+          "Stewardship without a quality bar is just an org chart. . . The data quality standard has four dimensions. . . Accuracy - . . . is the data correct at the point of use. . . Completeness - . . . are the fields an AI system depends on actually populated, . . . not silently blank. . . Timeliness - . . . is the data current enough for the decision it feeds. . . And lineage - . . . can you trace where the data came from, . . . and what has been done to it, . . . back to the source. . . Every domain is tested against these four before an AI system is allowed to rely on it. . ."
+        ],
+        [
+          "SLIDE 6",
+          "The companion tool for this module is the AI Data Governance and Stewardship Charter. . . It is not another technical inventory - . . . your CTO or CDO's Architecture and Data Readiness Map already does that at the system level. . . This charter sits one level up. . . It names the domains, . . . the stewards, . . . the classification, . . . and the quality standard - . . . the bar every system-level assessment is measured against. . . Complete it once, . . . review it quarterly, . . . and it becomes the reference point for every data-quality conversation the AI Council has from that point on. . ."
+        ],
+        [
+          "SLIDE 7",
+          "By the end of this module, . . . you will be able to do three things. . . Name the data domains that matter to your organisation and assign a single accountable steward to each. . . Apply the four-part quality standard to test whether a domain is fit to feed an AI system. . . Complete the AI Data Governance and Stewardship Charter and present it as the ownership layer beneath your organisation's AI system register. . ."
+        ],
+        [
+          "SLIDE 8",
+          "Before we move to the next module in the CAIO/CDO series,. . . Model Risk, Bias and Explainability, . . . record your first CAIO/CDO stream Implementation Log action for this module. . . \"Name the accountable steward for your three highest-use data domains and rate each domain's current quality against the four-part standard.\" . . . That single action - . . . completed, . . . dated, . . . with a named owner - . . . is the foundation everything else in this stream is built on. . . I am Andrew Cooke. . . I will see you in the next module,. . . Model Risk, Bias and Explainability. . ."
+        ]
+      ],
+      "arc_rows": [
+        [
+          "Hook (Slide 1)",
+          "AI is only as good as the data underneath it - and I own that layer, not just the model.",
+          "Purposeful - this stream is specifically for the CAIO/CDO's accountability, not the CTO's.",
+          "Open the Implementation Log and locate the CAIO/CDO stream section."
+        ],
+        [
+          "Situation (Slides 2-3)",
+          "Data ownership is a different question from system architecture, and it is mine to answer, evidenced under APRA CPG 235 and ISO 42001.",
+          "Alert - there is an ownership gap that sits above the technical register.",
+          "List the data domains currently in use without a single named accountable steward."
+        ],
+        [
+          "Beat 1 - The Framework (Slide 4)",
+          "Domains, stewards, classification, and the link to every AI system that consumes each domain - a structure I can apply immediately.",
+          "Equipped - I have a stewardship model I can staff and run.",
+          "Draft the domain list and propose a named steward for each."
+        ],
+        [
+          "Beat 2 - The Standard (Slide 5)",
+          "Accuracy, completeness, timeliness, lineage - four dimensions I can test any domain against before it feeds an AI system.",
+          "Confident - I have a defensible, testable quality bar.",
+          "Rate the highest-use data domain against the four-part standard."
+        ],
+        [
+          "Beat 3 - The Charter (Slide 6)",
+          "The Charter is the ownership layer beneath the technical register - it is mine to complete and mine to defend at the AI Council.",
+          "Ready - I can begin populating the Charter with what I already know.",
+          "Download the AI Data Governance and Stewardship Charter and begin the domain and steward sections."
+        ],
+        [
+          "Close (Slides 7-8)",
+          "My Implementation Log action is specific, named, and gives me a quality baseline to work from.",
+          "Accountable - I have a concrete first deliverable to complete.",
+          "Record the Implementation Log action with a named owner and a target date."
+        ]
+      ],
+      "slide_outline": [
+        [
+          "1",
+          "DARK",
+          "Data Governance and Quality",
+          [
+            "Subtitle: Building the Data Asset AI Can Be Trusted On",
+            "CAIO-1 | GPS-AI Executive AI Implementation Programme"
+          ]
+        ],
+        [
+          "2",
+          "WHITE",
+          "Ownership, Not Architecture",
+          [
+            "The CTO/CDO's register answers what AI systems exist and how they are built",
+            "The CAIO/CDO answers a different question: whose data is this, and is it good enough",
+            "Data ownership sits above the system-by-system inventory",
+            "It is the quality standard every system is measured against"
+          ]
+        ],
+        [
+          "3",
+          "WHITE",
+          "Why the Board Cares",
+          [
+            "APRA CPG 235: managing data risk is a standing prudential expectation",
+            "ISO/IEC 42001: an AI system is only as trustworthy as the data resourcing it",
+            "Section 180: directors need evidence of a working standard, not a policy statement",
+            "The board will ask: who owns this data, and can you prove its quality?"
+          ]
+        ],
+        [
+          "4",
+          "WHITE",
+          "The Data Domain Stewardship Model",
+          [
+            "1. Domains - group data into the handful that matter: customer, financial, workforce, operational, third-party",
+            "2. Named steward per domain - a person, not a team",
+            "3. Classification - public, internal, confidential, restricted, plus sovereignty/residency",
+            "4. A visible link from each domain to every AI system consuming it"
+          ]
+        ],
+        [
+          "5",
+          "AMBER",
+          "The Data Quality Standard",
+          [
+            "Accuracy - is the data correct at the point of use",
+            "Completeness - are the fields an AI system depends on actually populated",
+            "Timeliness - is the data current enough for the decision it feeds",
+            "Lineage - can you trace the data back to its source, and what has been done to it",
+            "ACTIVITY: rate your highest-use domain against all four now"
+          ]
+        ],
+        [
+          "6",
+          "WHITE",
+          "The AI Data Governance and Stewardship Charter",
+          [
+            "The ownership layer beneath the technical architecture register",
+            "Names domains, stewards, classification and the quality standard",
+            "Reviewed quarterly - the AI Council's reference point for data-quality conversations",
+            "Stands on its own, independent of the video"
+          ]
+        ],
+        [
+          "7",
+          "WHITE",
+          "By the End of This Module",
+          [
+            "Name the data domains and assign one accountable steward to each",
+            "Apply the four-part quality standard to test any domain",
+            "Complete the Charter as the ownership layer beneath the AI system register"
+          ]
+        ],
+        [
+          "8",
+          "DARK",
+          "Your CAIO-1 Implementation Log Action",
+          [
+            "Name the accountable steward for your three highest-use data domains",
+            "Rate each domain's current quality against the four-part standard",
+            "Name the owner - not the team, the person",
+            "Enter it in your Implementation Log before CAIO-2"
+          ]
+        ]
+      ],
+      "production_notes": "Standard CAIO/CDO stream filming setup. Talking head, navy GPS-AI backdrop. Slide transitions at each \"--- SLIDE X ---\" cue. Slide 4's four-part stewardship model and Slide 5's quality standard are strong candidates for a structured grid or checklist visual - insert in Gamma editor post-generation. This is the first module of a new stream: full opening credential sign-off is retained on Slide 1; abbreviated sign-off at the close. CTA to Implementation Log in final slide.",
+      "tool_spec": {
+        "tool_name": "AI Data Governance and Stewardship Charter",
+        "tool_type": "Charter / Ownership Standard",
+        "purpose": "This tool is a structured charter naming the organisation's data domains, their accountable stewards, their classification, and the quality standard AI systems must meet before they may rely on that domain. Completing this charter enables the CAIO or CDO to demonstrate to the board that data ownership and data quality - the layer beneath every AI system - is named, governed, and reviewed, distinct from and complementary to the technical architecture register the CTO or CIO maintains.",
+        "when": "When establishing or refreshing the organisation's data governance model, and quarterly as part of the AI Council's standing data-quality review.",
+        "who": "CAIO or CDO, with a named steward nominated from each business domain; the CTO or CIO contributes system-level detail for the linked AI systems.",
+        "what_next": "Present the completed charter to the AI Council as the ownership layer beneath the AI system register; escalate any domain rated below standard to the executive risk committee.",
+        "board_prompt": "Use this charter to open a conversation about data ownership at your next board meeting. Ask management: for our three highest-use data domains feeding AI systems, who is the named steward, and when was quality last tested against the standard?",
+        "output_filename": "GPSAI_ExecAI_CAIO1_DataGovernanceStewardshipCharter_v1_0.docx",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "The Data Domain Stewardship Model"
+          },
+          {
+            "type": "body",
+            "text": "Every material data domain is named, assigned a single accountable steward, and classified. This is the ownership layer beneath the CTO/CDO's system-level Data Foundations Assessment - it does not repeat that register, it sets the standard that register is measured against."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Element",
+              "Definition",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Data domain",
+                "A grouped category of organisational data",
+                "Customer, Financial, Workforce, Operational, Third-party/External"
+              ],
+              [
+                "Data steward",
+                "The single named individual accountable for the domain",
+                "[Name / role - not a team]"
+              ],
+              [
+                "Classification",
+                "Sensitivity and handling level",
+                "Public / Internal / Confidential / Restricted"
+              ],
+              [
+                "Sovereignty/residency",
+                "Any data location or jurisdiction requirement",
+                "[e.g. Must remain onshore]"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "The Data Quality Standard - Four Dimensions"
+          },
+          {
+            "type": "body",
+            "text": "Every domain is tested against all four dimensions before an AI system is allowed to rely on it. Classify each domain using the standard below."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Dimension",
+              "Test",
+              "Governance Requirement"
+            ],
+            "rows": [
+              [
+                "Accuracy",
+                "Is the data correct at the point of use?",
+                "Document the accuracy-check method and last test date."
+              ],
+              [
+                "Completeness",
+                "Are the fields an AI system depends on actually populated?",
+                "Document the completeness threshold and current measurement."
+              ],
+              [
+                "Timeliness",
+                "Is the data current enough for the decision it feeds?",
+                "Document the refresh cycle and last refresh date."
+              ],
+              [
+                "Lineage",
+                "Can the data be traced back to its source and what has been done to it?",
+                "Document the lineage record and where it is held."
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Data Governance and Stewardship Register"
+          },
+          {
+            "type": "body",
+            "text": "List every material data domain feeding an AI system. Complete one row per domain. Use the four-part standard above to rate quality."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Data Domain",
+              "Steward",
+              "Classification",
+              "Quality Rating",
+              "AI Systems Consuming This Domain",
+              "Last Reviewed"
+            ],
+            "rows": [
+              [
+                "[Enter]",
+                "[Enter]",
+                "[Enter]",
+                "[Enter]",
+                "[Enter]",
+                "[Enter]"
+              ],
+              [
+                "[Enter]",
+                "[Enter]",
+                "[Enter]",
+                "[Enter]",
+                "[Enter]",
+                "[Enter]"
+              ],
+              [
+                "[Enter]",
+                "[Enter]",
+                "[Enter]",
+                "[Enter]",
+                "[Enter]",
+                "[Enter]"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Governance Actions by Classification"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Classification",
+              "Required governance action before the next board risk report"
+            ],
+            "rows": [
+              [
+                "Restricted",
+                "Escalate any Conditional or Fail rating to the executive risk committee immediately. Review quarterly."
+              ],
+              [
+                "Confidential",
+                "Confirm the steward has accepted the role in writing. Review quarterly."
+              ],
+              [
+                "Internal",
+                "Confirm the domain is documented and the steward is named. Review twice yearly."
+              ],
+              [
+                "Public",
+                "Confirm the domain is documented. Review annually."
+              ]
+            ]
+          }
+        ]
+      },
+      "knowledge_checks": [
+        {
+          "title": "Check 1 of 3 - Ownership Versus Architecture",
+          "scenario": "A CDO tells the board that \"our data is governed because the CTO maintains a complete AI system register showing every model and its data source.\" The register lists data sources but does not name who is accountable for the accuracy or completeness of any of them. Which of the following most accurately describes the gap?",
+          "options": [
+            [
+              "A",
+              "There is no gap - the CTO's system register is sufficient evidence of data governance.",
+              false
+            ],
+            [
+              "B",
+              "The gap is that a technical inventory of data sources is not the same as named accountability for data quality and ownership. The register shows what exists; it does not show who is accountable for whether it is fit for purpose.",
+              true
+            ],
+            [
+              "C",
+              "The gap is minor - accountability can be assigned informally once an issue arises.",
+              false
+            ],
+            [
+              "D",
+              "The gap should be closed by the CTO taking on data ownership as well as architecture.",
+              false
+            ]
+          ],
+          "rationale": "A system-level inventory of data sources answers a different question from data ownership. The CDO's Charter names an accountable steward for each data domain and a quality standard that domain must meet - a layer the technical register does not provide. Transferring ownership to the CTO would blur, not close, the accountability gap: architecture and data stewardship are deliberately distinct roles under this framework."
+        },
+        {
+          "title": "Check 2 of 3 - Applying the Quality Standard",
+          "scenario": "A customer-churn prediction model has been in production for eight months. The underlying customer contact data is accurate and complete, but thirty per cent of records have not been refreshed in over eighteen months, and no one can confirm which upstream system last validated the data's origin. Under the four-part quality standard, which dimensions are failing, and what is the correct CDO response?",
+          "options": [
+            [
+              "A",
+              "Accuracy is failing. The model should be retrained on new data immediately.",
+              false
+            ],
+            [
+              "B",
+              "Completeness is failing. The missing fields should be backfilled before any further action.",
+              false
+            ],
+            [
+              "C",
+              "Timeliness and lineage are failing - the data is stale for a portion of records and its provenance cannot be traced. The domain should be rated below standard and escalated with a remediation plan and target date, not silently tolerated because accuracy and completeness happen to be sound.",
+              true
+            ],
+            [
+              "D",
+              "No dimension is failing, because the data that exists is both accurate and complete.",
+              false
+            ]
+          ],
+          "rationale": "The four-part standard tests all four dimensions independently. Data can be accurate and complete while still being stale or untraceable to its source - both are governance failures under CPG 235's data-risk expectations. The correct response is to rate the domain against the standard honestly, record the gap in the Charter, and set a named owner and target date for remediation."
+        },
+        {
+          "title": "Check 3 of 3 - Escalation and Evidence",
+          "scenario": "During a board risk committee review, a director asks the CAIO/CDO whether the financial-data domain feeding the organisation's credit-risk AI model is classified as restricted and who is accountable for it. The CAIO/CDO confirms the domain is sensitive but cannot immediately name a steward or point to a documented classification. What is the most appropriate response?",
+          "options": [
+            [
+              "A",
+              "Assure the committee verbally that the data is well managed and follow up only if asked again.",
+              false
+            ],
+            [
+              "B",
+              "Acknowledge the gap directly, commit to completing the Data Governance and Stewardship Charter entry for that domain within a defined timeframe, and name an interim accountable contact in the meantime.",
+              true
+            ],
+            [
+              "C",
+              "Explain that data classification is the CTO's responsibility and redirect the question.",
+              false
+            ],
+            [
+              "D",
+              "Defer any answer until the next scheduled quarterly review of the Charter.",
+              false
+            ]
+          ],
+          "rationale": "Consistent with the evidence standard applied throughout this programme, verbal assurance without a named owner or documented classification is not auditable. The correct response is transparent acknowledgement, an interim accountable contact, and a committed date for closing the gap in the Charter - not deflection to another executive or silence until the next scheduled cycle."
+        }
+      ],
+      "outro": {
+        "action": "Name the accountable steward for your three highest-use data domains and rate each domain's current quality against the four-part standard.",
+        "owner_note": "Named domain steward per data domain - not \"the data team\"",
+        "priority": "Do now - pre-condition for CAIO-2",
+        "log_row": "CAIO/CDO Stream | CAIO-1 | Implementation Action column"
+      },
+      "tracker_row": {
+        "module": "CAIO-1",
+        "title": "Data Governance and Quality: Building the Data Asset AI Can Be Trusted On"
+      },
+      "lesson_extra": {
+        "glossary": [
+          [
+            "Data domain",
+            "A grouped category of organisational data (for example customer, financial, workforce, operational, third-party) assigned a single named accountable steward."
+          ],
+          [
+            "Data steward",
+            "The named individual - not a team - accountable for a data domain's classification and quality."
+          ],
+          [
+            "Data quality standard",
+            "The four-part test every domain is measured against before an AI system may rely on it: accuracy, completeness, timeliness, and lineage."
+          ],
+          [
+            "AI Data Governance and Stewardship Charter",
+            "The companion tool naming domains, stewards, classification and the quality standard - the ownership layer beneath the CTO/CDO's technical architecture register."
+          ]
+        ],
+        "module_intro": "This stream is built around a single truth: every AI system is only as good as the data underneath it, and if the CAIO or CDO cannot name who owns that data and cannot prove its quality, the organisation is governing the model while ignoring the fuel. Data ownership is not a technology problem, it is an ownership problem - your CTO or CIO can tell the board what AI systems exist and how they are built, but someone has to answer whose data is this, is it good enough to make a decision on, and who is accountable when it is not. APRA's Prudential Practice Guide CPG 235 sets out the board's long-standing expectation that data risk be actively managed, and section 180 of the Corporations Act means directors must be able to show that expectation has become a working standard, not a policy statement nobody owns.",
+        "takeaway": "Stewardship without a quality bar is just an org chart. The four-part standard - accuracy, completeness, timeliness, lineage - is what turns a list of named stewards into a defensible governance position. The AI Data Governance and Stewardship Charter is not another technical inventory; it is the ownership layer beneath the technical register, reviewed quarterly, and it becomes the reference point for every data-quality conversation the AI Council has from that point forward.",
+        "next_step": "Continue to the knowledge check, then to Model Risk, Bias and Explainability."
+      }
+    },
+    {
+      "module_code": "CAIO-2",
+      "module_title": "Model Risk, Bias and Explainability: The CAIO/CDO's Assurance Framework",
+      "stage": "PROVE",
+      "clarity": "T - Test, Learn, Adapt",
+      "board_maps": "Board V15 (AI Ethics at Board Level); V5 (ASIC's AI Expectations - Evidencing Your Governance)",
+      "script_header": {
+        "module": "CAIO-2",
+        "stream": "Data and AI Value Ownership",
+        "target": "approx. 140 wpm | 5-6 minutes | approx. 800 words",
+        "presenter": "Andrew Cooke | Audience: C-suite executives, CAIO, CDO | Stage: PROVE"
+      },
+      "script_slides": [
+        [
+          "SLIDE 1",
+          "Welcome back. . . I am Andrew Cooke - GAICD, ISO/IEC 42001 Lead Implementer, and Founder and Managing Director of GPS-AI. . . In the first module,. . . Data Governance and Quality, . . . we named the data domains and set the quality bar every AI system must meet. . . In this module, . . . we ask a harder question about the models themselves. . . Not whether the data feeding them is good - . . . but whether the decisions the model makes are fair, . . . explainable, . . . and defensible. . . That assurance is the CAIO/CDO's, . . . and it does not belong to the technical drift-monitoring your CTO or CIO already runs. . ."
+        ],
+        [
+          "SLIDE 2",
+          "Model drift and model risk are not the same question. . . Your CTO or CIO's Model Lifecycle and Drift Monitoring Sheet asks: . . . is this model still performing the way it did when the board approved it. . . That is a technical performance question. . . This module asks a different one: . . . even when the model is performing exactly as designed, . . . is it treating people fairly, . . . and can you explain why it reached the decision it did. . . A model can be stable and still be wrong in a way that only shows up when someone asks that second question. . ."
+        ],
+        [
+          "SLIDE 3",
+          "Why does the board need this evidence? . . . The board's AI Ethics module sets the lines management cannot draw for itself - . . . fairness across protected attributes is one of those lines. . . And ASIC's evidence standard requires more than assurance that a model \"seems fine\" - . . . it requires documented testing, . . . a traceable rationale, . . . and evidence you can produce on the day a regulator, . . . a customer, . . . or a court asks for it. . . And as the Privacy Act's automated decision-making reforms require organisations to be transparent about the decisions their systems make about people, . . . this module is where that explanation gets built before it is ever requested. . ."
+        ],
+        [
+          "SLIDE 4",
+          "The assurance framework has three tests. . . Test one: . . . fairness or bias - . . . has the model been tested for disparate outcomes across the attributes that matter for this decision, . . . and what did the test show. . . Test two: . . . explainability - . . . can you produce, for any individual decision, . . . a plain-language reason the model reached it. . . Test three: . . . contestability - . . . if someone disputes the decision, . . . is there a defined human review path, . . . and has it ever actually been used. . . A model that cannot pass all three . . . should not be making consequential decisions about people unsupervised. . ."
+        ],
+        [
+          "SLIDE 5",
+          "This is proportionate, not universal. . . A low-consequence model - . . . one that ranks marketing content, . . . say - . . . needs a light touch on all three tests. . . A high-consequence model - . . . one that approves credit, . . . assesses a claim, . . . or affects someone's employment - . . . needs full fairness testing, . . . documented explainability evidence held on file, . . . and a tested contestability path before it goes anywhere near production. . . The consequence of the decision sets the depth of the assurance work - . . . not the sophistication of the model. . ."
+        ],
+        [
+          "SLIDE 6",
+          "The companion tool for this module is the AI Model Risk, Bias and Explainability Register. . . For every consequential model it captures: . . . the decision type, . . . the protected attributes tested and the result, . . . the explainability method used and where the evidence is held, . . . and the date of the last assurance review. . . It is the evidence file you open . . . the day a regulator, . . . a journalist, . . . or your own board . . . asks the question you hope never comes up unprepared. . ."
+        ],
+        [
+          "SLIDE 7",
+          "By the end of this module, . . . you will be able to do three things. . . Apply the three-test assurance framework - . . . fairness, . . . explainability, . . . contestability - . . . to any consequential AI model. . . Scale the depth of testing to the consequence of the decision, . . . not the complexity of the model. . . Complete the Model Risk, Bias and Explainability Register and hold it as your evidence file, . . . ready before it is requested. . ."
+        ],
+        [
+          "SLIDE 8",
+          "Record your CAIO-2 Implementation Log action. . . \"Identify the single highest-consequence AI model currently in production and complete the fairness, explainability and contestability assessment for it.\" . . . If that assessment has never been done - . . . that is the finding, . . . and it is now dated and owned. . . I am Andrew Cooke. . . I will see you in the final module of the CAIO/CDO stream,. . . Owning the Enterprise AI Portfolio, . . . where we turn this assurance work into demonstrated value. . ."
+        ]
+      ],
+      "arc_rows": [
+        [
+          "Hook (Slide 1)",
+          "Data quality was module one - this module is about whether the model's decisions themselves are fair and explainable, and that is mine to own.",
+          "Alert - the step up from CAIO-1 to CAIO-2 raises the stakes.",
+          "Identify one consequential model currently making decisions about people."
+        ],
+        [
+          "Situation (Slides 2-3)",
+          "Drift monitoring and model risk assurance are different questions - a stable model can still be an unfair or unexplainable one.",
+          "Clear - the distinction from the CTO's drift sheet is sharp and specific.",
+          "Check whether that model has ever been tested for fairness or explainability, as distinct from performance."
+        ],
+        [
+          "Beat 1 - The Framework (Slide 4)",
+          "Fairness, explainability, contestability - three tests I can apply to any consequential model.",
+          "Equipped - the framework is structured and immediately usable.",
+          "Download the Register and review its three test sections."
+        ],
+        [
+          "Beat 2 - Proportionality (Slide 5)",
+          "The depth of testing scales with the consequence of the decision, not the sophistication of the model.",
+          "Relieved - proportionate assurance is still rigorous assurance.",
+          "Classify the model's consequence level and the assurance depth it requires."
+        ],
+        [
+          "Beat 3 - The Register (Slide 6)",
+          "The Register is my evidence file - built before the question is asked, not scrambled together after.",
+          "Accountable - I can produce evidence on the day it is requested.",
+          "Begin the Register entry for the highest-consequence model identified."
+        ],
+        [
+          "Close (Slides 7-8)",
+          "My Implementation Log action names the highest-consequence model and commits to the full three-test assessment.",
+          "Ready to proceed to CAIO-3 with assurance work under way.",
+          "Record the Implementation Log action with a named owner and completion date."
+        ]
+      ],
+      "slide_outline": [
+        [
+          "1",
+          "DARK",
+          "Model Risk, Bias and Explainability",
+          [
+            "Subtitle: The CAIO/CDO's Assurance Framework",
+            "CAIO-2 | GPS-AI Executive AI Implementation Programme"
+          ]
+        ],
+        [
+          "2",
+          "WHITE",
+          "Drift Is Not Risk",
+          [
+            "CTO/CDO's Drift Monitoring Sheet asks: is the model still performing as approved",
+            "This module asks: is the model's decision fair and explainable, even when stable",
+            "A model can be technically stable and still unfair or unexplainable",
+            "Assurance is a distinct discipline from performance monitoring"
+          ]
+        ],
+        [
+          "3",
+          "WHITE",
+          "Why the Board Needs This Evidence",
+          [
+            "Board AI Ethics module: fairness across protected attributes is a line management cannot draw for itself",
+            "ASIC evidence standard: documented testing and a traceable rationale, not assurance that a model \"seems fine\"",
+            "Privacy Act ADM reforms require transparency about automated decisions",
+            "This module is where that explanation gets built before it is requested"
+          ]
+        ],
+        [
+          "4",
+          "WHITE",
+          "The Three-Test Assurance Framework",
+          [
+            "1. Fairness/bias - tested for disparate outcomes across relevant attributes",
+            "2. Explainability - a plain-language reason for any individual decision",
+            "3. Contestability - a defined, tested human review path",
+            "A model failing any test should not make consequential decisions unsupervised"
+          ]
+        ],
+        [
+          "5",
+          "AMBER",
+          "Proportionate, Not Universal",
+          [
+            "Low-consequence model: light-touch on all three tests",
+            "High-consequence model (credit, claims, employment): full testing, held evidence, tested contestability",
+            "ACTIVITY: classify your highest-consequence model's assurance depth now",
+            "Consequence of the decision sets the depth - not model sophistication"
+          ]
+        ],
+        [
+          "6",
+          "WHITE",
+          "The AI Model Risk, Bias and Explainability Register",
+          [
+            "Decision type, protected attributes tested, explainability method and evidence location",
+            "Date of last assurance review, per model",
+            "The evidence file opened the day a regulator or the board asks",
+            "Distinct from and complementary to the CTO's Drift Monitoring Sheet"
+          ]
+        ],
+        [
+          "7",
+          "WHITE",
+          "By the End of This Module",
+          [
+            "Apply the three-test framework to any consequential AI model",
+            "Scale testing depth to the consequence of the decision",
+            "Complete the Register and hold it as a ready evidence file"
+          ]
+        ],
+        [
+          "8",
+          "DARK",
+          "Your CAIO-2 Implementation Log Action",
+          [
+            "Identify the single highest-consequence AI model in production",
+            "Complete the fairness, explainability and contestability assessment for it",
+            "If it has never been assessed, that is the dated, owned finding",
+            "Enter in Implementation Log with owner and date"
+          ]
+        ]
+      ],
+      "production_notes": "CAIO-2 builds directly on CAIO-1. Reference the Data Governance and Stewardship Charter from CAIO-1 during production review. Slide 4's three-test framework is a strong candidate for a three-column visual in Gamma. Slide 5's proportionality point is a natural pause point - hold the beat before continuing. Abbreviated credential sign-off.",
+      "tool_spec": {
+        "tool_name": "AI Model Risk, Bias and Explainability Register",
+        "tool_type": "Register / Assurance Framework",
+        "purpose": "This tool is a structured register recording the fairness, explainability and contestability assurance evidence for every consequential AI model in production. Completing this register enables the CAIO or CDO to demonstrate that AI-driven decisions affecting people are tested for bias, explainable to the individual affected, and open to contest - evidence held ready rather than assembled after the fact. It is distinct from and complements the CTO or CIO's Model Lifecycle and Drift Monitoring Sheet, which tracks technical performance rather than decision fairness.",
+        "when": "Before any consequential AI model is deployed into production, and at the assurance review interval set by its consequence tier.",
+        "who": "CAIO or CDO, with input from the model owner and Legal or Compliance for models affecting regulated decisions or protected attributes.",
+        "what_next": "File the completed assessment in the Register; escalate any model that fails a test to the AI Council before deployment proceeds or continues.",
+        "board_prompt": "Use this register to open a conversation about model fairness at your next board meeting. Ask management: for our highest-consequence AI model, when was it last tested for bias, and can we produce a plain-language explanation for any single decision it made today?",
+        "output_filename": "GPSAI_ExecAI_CAIO2_ModelRiskBiasExplainabilityRegister_v1_0.docx",
+        "blocks": []
+      },
+      "knowledge_checks": [
+        {
+          "title": "Check 1 of 3 - Drift Versus Fairness",
+          "scenario": "A CTO reports to the AI Council that a loan-approval model's drift monitoring shows performance within the approved tolerance for the past six months. The CAIO/CDO is asked whether this means the model's governance obligations are satisfied. What is the correct response?",
+          "options": [
+            [
+              "A",
+              "Yes - stable performance within tolerance satisfies the model's governance obligations.",
+              false
+            ],
+            [
+              "B",
+              "No - drift monitoring confirms the model is performing as designed; it does not confirm the model's decisions are fair across protected attributes or that any individual decision can be explained. Both must be assessed separately under the fairness, explainability and contestability framework.",
+              true
+            ],
+            [
+              "C",
+              "No - the model should be retrained regardless of its drift status.",
+              false
+            ],
+            [
+              "D",
+              "Yes, provided the model has not triggered any drift alerts since deployment.",
+              false
+            ]
+          ],
+          "rationale": "Drift monitoring and model risk assurance test different things. A model can perform exactly as designed and still produce unfair or unexplainable outcomes for individuals. The CAIO/CDO's three-test framework - fairness, explainability, contestability - is a separate and necessary assessment, not a byproduct of stable technical performance."
+        },
+        {
+          "title": "Check 2 of 3 - Proportionate Assurance",
+          "scenario": "An organisation deploys two AI models: one ranks internal marketing content for an intranet homepage, and one assesses insurance claims for payout eligibility. The CAIO/CDO has limited assurance resourcing this quarter. What is the correct prioritisation?",
+          "options": [
+            [
+              "A",
+              "Apply identical, full three-test assurance to both models, since all AI models carry the same governance obligation.",
+              false
+            ],
+            [
+              "B",
+              "Apply full fairness, explainability and contestability testing to the claims-assessment model, given its consequence for individuals, and a lighter-touch review to the marketing-ranking model, given its low consequence.",
+              true
+            ],
+            [
+              "C",
+              "Prioritise the marketing-ranking model, since it is customer-facing and reputationally visible.",
+              false
+            ],
+            [
+              "D",
+              "Defer assurance work on both models until additional resourcing is approved.",
+              false
+            ]
+          ],
+          "rationale": "The assurance framework is proportionate: the depth of testing scales with the consequence of the decision for the individual affected, not the model's visibility or complexity. A claims-assessment model directly affects a person's financial outcome and requires full assurance; a marketing-ranking model carries materially lower consequence and can be reviewed more lightly without abandoning assurance altogether."
+        },
+        {
+          "title": "Check 3 of 3 - Explainability on Demand",
+          "scenario": "An individual affected by an automated credit decision asks how the decision was made. The CAIO/CDO discovers the model can produce an accuracy score but no plain-language reason for the specific decision, and no one has tested the model for this before. What is the most appropriate immediate action?",
+          "options": [
+            [
+              "A",
+              "Provide the individual with the model's overall accuracy statistics as the explanation.",
+              false
+            ],
+            [
+              "B",
+              "Decline to respond until the model has been fully retrained.",
+              false
+            ],
+            [
+              "C",
+              "Escalate immediately: this is an explainability and evidence gap. Commission a documented explainability review for this model, record the gap and remediation date in the Register, and provide the individual with the organisation's standard escalation and review pathway in the interim.",
+              true
+            ],
+            [
+              "D",
+              "Explain to the individual that AI decisions are not required to be explained under current law.",
+              false
+            ]
+          ],
+          "rationale": "An accuracy score is not an individual reason, and it would not satisfy ASIC's expectation that a firm can evidence how an AI-assisted decision was reached and that customers are treated fairly. The correct response is transparent escalation: acknowledge the gap, commission the review, record it as a dated finding in the Register, and give the affected individual a genuine interim pathway - not a deflection that treats an aggregate statistic as a substitute for an individual reason."
+        }
+      ],
+      "outro": {
+        "action": "Identify the single highest-consequence AI model currently in production and complete the fairness, explainability and contestability assessment for it.",
+        "owner_note": "Named model owner accountable for the assessment - not \"the data science team\"",
+        "priority": "Do now - pre-condition for CAIO-3",
+        "log_row": "CAIO/CDO Stream | CAIO-2 | Implementation Action column"
+      },
+      "tracker_row": {
+        "module": "CAIO-2",
+        "title": "Model Risk, Bias and Explainability: The CAIO/CDO's Assurance Framework"
+      },
+      "lesson_extra": {
+        "glossary": [
+          [
+            "Model drift",
+            "A change in a model's technical performance over time, tracked by the CTO/CDO's Model Lifecycle and Drift Monitoring Sheet - a different question from whether the model's decisions are fair."
+          ],
+          [
+            "Fairness/bias test",
+            "Testing a model for disparate outcomes across the attributes that matter for a given decision."
+          ],
+          [
+            "Explainability",
+            "The ability to produce, for any individual decision, a plain-language reason the model reached it."
+          ],
+          [
+            "Contestability",
+            "A defined and tested human review path for an individual who disputes an AI-driven decision."
+          ]
+        ],
+        "module_intro": "In the first module, Data Governance and Quality, we named the data domains and set the quality bar every AI system must meet. This module asks a harder question about the models themselves: not whether the data feeding them is good, but whether the decisions the model makes are fair, explainable, and defensible. Model drift and model risk are not the same question - a model can be performing exactly as designed and still be wrong in a way that only shows up when someone asks whether it is treating people fairly. The board's AI Ethics module sets the lines management cannot draw for itself, and ASIC's evidence standard requires documented testing and a traceable rationale you can produce on the day it is requested - not assurance that a model \"seems fine\".",
+        "takeaway": "A model that cannot pass all three tests - fairness, explainability, contestability - should not be making consequential decisions about people unsupervised. The depth of assurance work should scale with the consequence of the decision, not the sophistication of the model. The AI Model Risk, Bias and Explainability Register is the evidence file you open the day a regulator, a journalist, or your own board asks the question you hope never comes up unprepared.",
+        "next_step": "Continue to the knowledge check, then to Owning the Enterprise AI Portfolio."
+      }
+    },
+    {
+      "module_code": "CAIO-3",
+      "module_title": "Owning the Enterprise AI Portfolio: Value Realisation and Capability Uplift",
+      "stage": "SCALE",
+      "clarity": "Y - Yield Insights and Share Wins",
+      "board_maps": "Board V19 (Evaluating Management's AI Strategy); V16 (Building the AI-Ready Board)",
+      "script_header": {
+        "module": "CAIO-3",
+        "stream": "Data and AI Value Ownership",
+        "target": "approx. 140 wpm | 5-6 minutes | approx. 800 words",
+        "presenter": "Andrew Cooke | Audience: C-suite executives, CAIO, CDO | Stage: SCALE"
+      },
+      "script_slides": [
+        [
+          "SLIDE 1",
+          "Welcome to the final module of the CAIO/CDO stream. . . I am Andrew Cooke - GAICD, ISO/IEC 42001 Lead Implementer, and Founder and Managing Director of GPS-AI. . . In Module 1 we named the data domains and set the quality bar. . . In Module 2 we built the assurance framework for fairness and explainability. . . In this final module, . . . we ask the question every board eventually asks: . . . is any of this actually working. . ."
+        ],
+        [
+          "SLIDE 2",
+          "Every executive who sponsors an AI initiative can point to a business case. . . Far fewer can point to what that initiative has actually delivered, . . . eighteen months later. . . The AI portfolio, taken as a whole, . . . is usually owned in pieces - . . . a project here, . . . a pilot there, . . . each reporting up through its own sponsor. . . Nobody holds the single, . . . consolidated view of whether the organisation's AI investment, . . . in total, . . . is yielding the value it promised. . . That consolidated ownership is the CAIO or CDO's, . . . and most organisations do not have anyone in that seat. . ."
+        ],
+        [
+          "SLIDE 3",
+          "This is not the same job as building the initial business case. . . The board programme's strategy-evaluation module asks five questions that test whether management's AI strategy is real, . . . at the point of approval. . . This module picks up after approval - . . . it asks whether the value promised in that business case actually turned into realised value, . . . and whether the capability to keep delivering that value is being built, . . . or quietly left to chance. . . A portfolio that never checks its own promises against its own results . . . is not being governed, . . . it is being hoped. . ."
+        ],
+        [
+          "SLIDE 4",
+          "The portfolio value framework has three value types. . . Efficiency or cost value - . . . time or spend removed from a process. . . Revenue or growth value - . . . new or protected revenue the initiative enabled. . . And risk-reduction value - . . . exposure avoided or controlled. . . Every AI initiative in the portfolio should be tagged against at least one of these, . . . with the promised figure recorded at approval . . . and the realised figure tracked against it, . . . not just at launch, . . . but on a standing cadence. . ."
+        ],
+        [
+          "SLIDE 5",
+          "Value realisation is only half the picture. . . The other half is capability. . . Every AI initiative depends on people who can build, . . . operate, . . . and govern it - . . . your data and AI teams specifically, . . . not the general workforce literacy programme your CHRO owns elsewhere in this programme. . . The CAIO or CDO tracks whether that specialist capability is being built ahead of demand, . . . or scrambled together after a project is already under way. . . A portfolio can be well-funded and still fail . . . because the capability to run it was never built alongside it. . ."
+        ],
+        [
+          "SLIDE 6",
+          "The companion tool for this module is the AI Portfolio Value Realisation and Capability Scorecard. . . It tracks, . . . for every initiative: . . . the value promised at approval, . . . the value realised to date, . . . the variance between them, . . . and the capability uplift delivered alongside it. . . Rolled up quarterly, . . . it becomes the single, . . . consolidated answer to the question the board will eventually ask: . . . is our AI investment, . . . in total, . . . working. . ."
+        ],
+        [
+          "SLIDE 7",
+          "By the end of this stream, . . . you can do something very few CAIOs or CDOs in Australia can currently do. . . You can produce a complete data-and-AI governance picture: . . . the Stewardship Charter naming who owns the data feeding every model, . . . the Assurance Register proving those models are fair and explainable, . . . and the Portfolio Scorecard proving the whole investment is delivering real value. . . Three documents. . . One coherent, . . . board-ready position on data and AI. . . Yours. . ."
+        ],
+        [
+          "SLIDE 8",
+          "Record your final CAIO/CDO stream Implementation Log action. . . \"Select your organisation's three highest-investment AI initiatives and record the promised value, the realised value to date, and the capability uplift delivered for each.\" . . . That action, . . . combined with your actions from modules one and two, . . . gives you a complete data and AI governance evidence trail. . . Thank you for completing the CAIO/CDO stream. . . I am Andrew Cooke, . . . GAICD, . . . ISO/IEC 42001 Lead Implementer, . . . and Founder and Managing Director of GPS-AI. . . Take what you have built here to your next board meeting. . . They are ready for it. . ."
+        ]
+      ],
+      "arc_rows": [
+        [
+          "Hook (Slide 1)",
+          "This module brings CAIO-1 and CAIO-2 together and asks whether any of it is actually working.",
+          "Purposeful - this is the value-realisation capstone of the CAIO/CDO stream.",
+          "Pull up the AI business cases for the organisation's three largest AI initiatives."
+        ],
+        [
+          "Situation (Slides 2-3)",
+          "Nobody currently owns the consolidated view of whether the AI portfolio, in total, is delivering the value it promised - that is mine to own.",
+          "Accountable - this is a specific ownership gap, not a theoretical exercise.",
+          "Check whether any of the three initiatives has a documented realised-value figure eighteen months after launch."
+        ],
+        [
+          "Beat 1 - The Framework (Slide 4)",
+          "Efficiency, revenue, and risk-reduction value - three tags I can apply to any initiative in the portfolio.",
+          "Equipped - the value framework is structured and completable.",
+          "Tag each of the three initiatives against at least one value type."
+        ],
+        [
+          "Beat 2 - Capability (Slide 5)",
+          "Capability uplift for my data and AI teams is a separate, necessary half of the picture - distinct from the CHRO's workforce-wide literacy programme.",
+          "Alert - I need to verify capability was built alongside funding, not after the fact.",
+          "Confirm whether the specialist team for the highest-investment initiative was resourced ahead of or after deployment."
+        ],
+        [
+          "Beat 3 - The Scorecard (Slide 6)",
+          "The Scorecard is the single, consolidated answer to whether our AI investment is working - mine to complete and present.",
+          "Ownership - I am the right person to hold this consolidated view.",
+          "Download the Scorecard and begin the value-realisation entries for the three initiatives."
+        ],
+        [
+          "Close (Slides 7-8)",
+          "Three documents: Stewardship Charter, Assurance Register, Portfolio Scorecard. A coherent, board-ready position on data and AI.",
+          "Accomplished - I have built something real that I can take to the board.",
+          "Record the final CAIO/CDO stream Implementation Log action with a named owner and target date."
+        ]
+      ],
+      "slide_outline": [
+        [
+          "1",
+          "DARK",
+          "Owning the Enterprise AI Portfolio",
+          [
+            "Subtitle: Value Realisation and Capability Uplift",
+            "CAIO-3 | GPS-AI Executive AI Implementation Programme"
+          ]
+        ],
+        [
+          "2",
+          "WHITE",
+          "The Question Every Board Eventually Asks",
+          [
+            "Every sponsor can point to a business case; few can point to realised value 18 months on",
+            "The AI portfolio is usually owned in pieces, project by project",
+            "Nobody holds the consolidated view of total portfolio value",
+            "That consolidated ownership is the CAIO/CDO's - and most organisations leave the seat empty"
+          ]
+        ],
+        [
+          "3",
+          "WHITE",
+          "Not the Same Job as the Business Case",
+          [
+            "Board strategy-evaluation module tests the strategy at the point of approval",
+            "This module tests what happened after approval - promised value versus realised value",
+            "And whether delivery capability was built, or left to chance",
+            "A portfolio that never checks its own promises is hoped, not governed"
+          ]
+        ],
+        [
+          "4",
+          "WHITE",
+          "The Portfolio Value Framework",
+          [
+            "Efficiency/cost value - time or spend removed from a process",
+            "Revenue/growth value - new or protected revenue enabled",
+            "Risk-reduction value - exposure avoided or controlled",
+            "Every initiative tagged against at least one type, tracked on a standing cadence"
+          ]
+        ],
+        [
+          "5",
+          "AMBER",
+          "The Capability Half of the Picture",
+          [
+            "Every initiative depends on data and AI team capability - not general workforce literacy",
+            "Track whether capability is built ahead of demand, or scrambled together after",
+            "A well-funded portfolio can still fail without the capability to run it",
+            "ACTIVITY: check whether your top initiative's team was resourced ahead of deployment"
+          ]
+        ],
+        [
+          "6",
+          "WHITE",
+          "The AI Portfolio Value Realisation and Capability Scorecard",
+          [
+            "Value promised at approval versus value realised to date, per initiative",
+            "Variance tracking and capability uplift delivered alongside each initiative",
+            "Rolled up quarterly into the single consolidated answer the board will ask for",
+            "Stands independently of the video"
+          ]
+        ],
+        [
+          "7",
+          "WHITE",
+          "The Complete CAIO/CDO Governance Picture",
+          [
+            "Stewardship Charter: who owns the data feeding every model",
+            "Assurance Register: proof the models are fair and explainable",
+            "Portfolio Scorecard: proof the investment is delivering real value",
+            "Three documents. One coherent, board-ready position on data and AI"
+          ]
+        ],
+        [
+          "8",
+          "DARK",
+          "Your CAIO-3 Implementation Log Action",
+          [
+            "Select your three highest-investment AI initiatives",
+            "Record promised value, realised value to date, and capability uplift for each",
+            "Combine with CAIO-1 and CAIO-2 actions for the complete evidence trail",
+            "Present to the board at the next scheduled meeting"
+          ]
+        ]
+      ],
+      "production_notes": "This is the capstone module of the CAIO/CDO stream. Full credential sign-off (GAICD, ISO/IEC 42001 Lead Implementer, Founder and Managing Director of GPS-AI) at the close of Slide 8. The \"three documents\" summary on Slide 7 is the natural visual anchor - consider a three-panel Gamma layout. Produce the closing board CTA as a distinct on-screen call to action in the final slide.",
+      "tool_spec": {
+        "tool_name": "AI Portfolio Value Realisation and Capability Scorecard",
+        "tool_type": "Scorecard / Value Tracker",
+        "purpose": "This tool is a structured scorecard tracking promised value against realised value for every material AI initiative in the organisation's portfolio, alongside the specialist data and AI capability built to sustain each one. Completing this scorecard enables the CAIO or CDO to hold the single, consolidated view of whether the AI investment portfolio, taken as a whole, is delivering the value promised at approval - a view distinct from any single initiative's business case and distinct from the CHRO's organisation-wide literacy and capability programme.",
+        "when": "At initiative approval to record the baseline, and on a standing quarterly cadence thereafter to track realisation.",
+        "who": "CAIO or CDO, with the value figure supplied by the initiative sponsor and validated by Finance; capability data supplied by the initiative's technical lead.",
+        "what_next": "Present the consolidated quarterly scorecard to the AI Council and, at least annually, to the board; escalate any initiative with a material negative variance or an unresourced capability gap.",
+        "board_prompt": "Use this scorecard to open a conversation about AI value at your next board meeting. Ask management: across our three largest AI initiatives, what value was promised at approval, what has actually been realised, and where is the gap?",
+        "output_filename": "GPSAI_ExecAI_CAIO3_PortfolioValueRealisationCapabilityScorecard_v1_0.docx",
+        "blocks": []
+      },
+      "knowledge_checks": [
+        {
+          "title": "Check 1 of 3 - Who Owns the Consolidated View",
+          "scenario": "A board director asks the CEO whether the organisation's AI investment, taken as a whole, is delivering value. The CEO responds that each initiative has its own sponsor and its own business case, and that value tracking happens at the project level. What governance gap does this response reveal?",
+          "options": [
+            [
+              "A",
+              "There is no gap - project-level tracking by individual sponsors is sufficient governance.",
+              false
+            ],
+            [
+              "B",
+              "The gap is that no one holds the consolidated, portfolio-wide view of promised value against realised value across all initiatives. That consolidated ownership belongs to the CAIO/CDO and should not be assumed to exist simply because individual projects report separately.",
+              true
+            ],
+            [
+              "C",
+              "The gap is that the CFO should be tracking this instead of individual project sponsors.",
+              false
+            ],
+            [
+              "D",
+              "The gap is minor, since business cases already establish that value is expected.",
+              false
+            ]
+          ],
+          "rationale": "Individual project-level tracking does not add up to a consolidated portfolio view. Without a single accountable owner holding the Value Realisation and Capability Scorecard across all initiatives, the board has no reliable way to answer whether AI investment, in total, is working - only a set of disconnected project reports."
+        },
+        {
+          "title": "Check 2 of 3 - Promised Versus Realised Value",
+          "scenario": "An AI-driven process automation initiative was approved eighteen months ago with a business case promising a twenty per cent reduction in processing time. No one has measured whether that reduction was achieved. The initiative sponsor reports the system is \"working well\" based on user feedback. What should the CAIO/CDO record in the Scorecard?",
+          "options": [
+            [
+              "A",
+              "Realised value of twenty per cent, since the sponsor confirms the system is working well.",
+              false
+            ],
+            [
+              "B",
+              "Realised value as not yet measured, with a dated action to measure actual processing-time reduction against the twenty per cent promise, distinguishing user satisfaction from the specific value metric the business case committed to.",
+              true
+            ],
+            [
+              "C",
+              "No entry, since qualitative feedback is an acceptable substitute for quantitative value tracking.",
+              false
+            ],
+            [
+              "D",
+              "Realised value of zero, since the reduction has not been confirmed.",
+              false
+            ]
+          ],
+          "rationale": "Positive user sentiment is not the value metric the business case promised. The correct discipline is to record the gap honestly - value not yet measured against the specific promised figure - and set a dated action to close it, rather than substituting an unrelated qualitative signal for the tracked metric, or guessing a number in either direction."
+        },
+        {
+          "title": "Check 3 of 3 - Capability Ahead of Demand",
+          "scenario": "A CDO approves three new AI initiatives in the same quarter, all requiring specialist data engineering and model-governance skills. No additional capability has been resourced, and the existing team is already at capacity from prior commitments. What does the Scorecard's capability-tracking function require the CDO to do?",
+          "options": [
+            [
+              "A",
+              "Proceed with all three initiatives, since capability constraints are an operational matter separate from portfolio value tracking.",
+              false
+            ],
+            [
+              "B",
+              "Record the capability gap against each of the three initiatives in the Scorecard, flag the likely delivery risk this creates for realised value, and raise the resourcing gap with the AI Council before further initiatives are approved.",
+              true
+            ],
+            [
+              "C",
+              "Delay only the least strategically important of the three initiatives until capability catches up.",
+              false
+            ],
+            [
+              "D",
+              "Reassign the workforce literacy programme's budget to fund the specialist capability gap.",
+              false
+            ]
+          ],
+          "rationale": "Capability uplift is a required, tracked half of the Scorecard, not a separate operational concern. An unresourced capability gap is a direct predictor of value-realisation failure and must be recorded and escalated before further commitments are made - not treated as background noise or solved by reallocating an unrelated CHRO-owned budget line."
+        }
+      ],
+      "outro": {
+        "action": "Select your organisation's three highest-investment AI initiatives and record the promised value, the realised value to date, and the capability uplift delivered for each.",
+        "owner_note": "Named CAIO/CDO direct report responsible for portfolio reporting - not \"the AI team\"",
+        "priority": "Do now - feeds directly into the annual board value report",
+        "log_row": "CAIO/CDO Stream | CAIO-3 | Implementation Action column"
+      },
+      "tracker_row": {
+        "module": "CAIO-3",
+        "title": "Owning the Enterprise AI Portfolio: Value Realisation and Capability Uplift"
+      },
+      "lesson_extra": {
+        "glossary": [
+          [
+            "Portfolio value framework",
+            "The three value types every AI initiative is tagged against: efficiency/cost value, revenue/growth value, and risk-reduction value."
+          ],
+          [
+            "Value realisation",
+            "The discipline of tracking the value actually delivered by an AI initiative against the value promised in its business case, on a standing cadence rather than only at launch."
+          ],
+          [
+            "Capability uplift",
+            "The specialist data and AI team capability built to sustain an initiative - distinct from the CHRO's organisation-wide AI literacy programme."
+          ],
+          [
+            "AI Portfolio Value Realisation and Capability Scorecard",
+            "The companion tool consolidating promised value, realised value, variance and capability uplift across the organisation's AI portfolio."
+          ]
+        ],
+        "module_intro": "In Module 1 we named the data domains and set the quality bar. In Module 2 we built the assurance framework for fairness and explainability. This final module asks the question every board eventually asks: is any of this actually working? Every executive who sponsors an AI initiative can point to a business case; far fewer can point to what it has actually delivered eighteen months later. The AI portfolio is usually owned in pieces, project by project, and nobody holds the single, consolidated view of whether the organisation's total AI investment is yielding the value it promised. That consolidated ownership is the CAIO or CDO's, and most organisations do not have anyone in that seat.",
+        "takeaway": "A portfolio that never checks its own promises against its own results is not being governed, it is being hoped. Value realisation is only half the picture - a well-funded portfolio can still fail because the capability to run it was never built alongside it. The AI Portfolio Value Realisation and Capability Scorecard, rolled up quarterly, becomes the single consolidated answer to the question the board will eventually ask: is our AI investment, in total, working.",
+        "next_step": "Continue to the knowledge check. This completes the CAIO/CDO role stream."
+      }
+    }
+  ],
+  "executive_briefing": {
+    "title_label": "EXECUTIVE BRIEFING  |  COMPANION TO THE CAIO/CDO ROLE STREAM",
+    "title_main": "Own the Layer Beneath the Model",
+    "title_sub": "Data Governance, Model Assurance and Portfolio Value: The CAIO/CDO Mandate",
+    "signature_line": "AI is 20% technology, 80% psychology.",
+    "cluster_line": "CAIO/CDO Role Stream | Modules CAIO-1, CAIO-2, CAIO-3 | Stage arc: ALIGN → PROVE → SCALE",
+    "gist": [
+      "Every AI system rests on three things that most organisations have never named a single owner for: the data it was built on, whether the decisions it makes are fair, and whether it is actually delivering the value it was funded to deliver. The CTO or CIO can tell the board what systems exist and how they were built. Nobody else in most organisations is answering whose data this is, whether the model's decisions are defensible, or whether the investment worked.",
+      "This is the mandate this stream builds. CAIO-1 names who owns the data and sets the quality bar it must meet. CAIO-2 proves the models built on that data are fair and explainable. CAIO-3 proves the resulting portfolio is delivering real value. Three questions, three tools, one accountable seat - and most organisations currently leave that seat empty."
+    ],
+    "why_this_matters": [
+      "Data ownership, model fairness and portfolio value are not three separate administrative tasks sitting beside your AI governance controls - they are the foundation those controls stand on. A governance framework can certify that a model has an accountable owner, a risk tier and a monitoring plan, and still say nothing about whether the data feeding it was ever fit for purpose, whether its decisions treat people fairly, or whether the business case that funded it was ever checked against reality.",
+      "This also determines what your board's AI reporting actually measures. If the only question ever asked is \"does the model have an owner and a risk rating,\" that is the only thing your organisation will ever be able to answer. The moment you start asking who owns the data feeding it, whether it has been tested for bias, and what value it has actually delivered, those become the things that get tracked, tested and improved."
+    ],
+    "stakes_title": "The stakes in one sentence",
+    "stakes_text": "A model can have a named risk owner, a green status on the system register, and still be built on data nobody is accountable for, making decisions nobody has tested for fairness, delivering value nobody has ever checked against the business case that funded it.",
+    "regulatory_anchors": [
+      [
+        "Data risk and ownership\n(CAIO-1)",
+        "APRA's Prudential Practice Guide CPG 235 sets the board's standing expectation that data risk - lineage, quality and ownership - be actively managed, not assumed. ISO/IEC 42001 makes the same point inside the AI management system: an AI system is only as trustworthy as the data resourcing it. Section 180 requires evidence of a working standard, not a policy statement nobody owns."
+      ],
+      [
+        "Fairness, bias and explainability\n(CAIO-2)",
+        "The board's AI Ethics module sets the fairness lines management cannot draw for itself. ASIC's evidence standard requires documented testing and a traceable rationale you can produce on demand - not assurance that a model \"seems fine.\" The Privacy Act's automated decision-making reforms require organisations to be transparent about decisions their systems make about people; this stream builds that explanation before it is ever requested."
+      ],
+      [
+        "Strategy evaluation and value\n(CAIO-3)",
+        "The board's strategy-evaluation module tests whether management's AI strategy is real at the point of approval. This obligation picks up after approval: whether the value promised in the business case actually materialised, and whether the AI-ready capability behind it was built deliberately or left to chance."
+      ]
+    ],
+    "governance_obligation": [
+      "The CAIO/CDO stream requires you to complete three linked instruments: the AI Data Governance and Stewardship Charter (CAIO-1), the AI Model Risk, Bias and Explainability Register (CAIO-2), and the AI Portfolio Value Realisation and Capability Scorecard (CAIO-3). Held together, they are a single, coherent, board-ready position on data and AI - not three unrelated documents.",
+      "This is deliberately distinct from the CTO/CDO stream. The CTO/CDO's tools inventory the technical architecture, monitor model performance drift, and govern vendor and build-versus-buy decisions - the how. This stream owns the whose, the fair, and the worth-it: who is accountable for the data, whether the decisions it produces are defensible, and whether the investment is working. Neither stream repeats the other's register."
+    ],
+    "self_assessment_intro": "Answer honestly, before you look at the tools. If any answer is no, that is where this stream has work still to do.",
+    "self_assessment": [
+      "Can you name the accountable steward for your organisation's highest-use data domains - not a team, a person?",
+      "Have those domains actually been rated against a quality standard, or is \"the data is fine\" an assumption rather than a tested finding?",
+      "For your highest-consequence AI model, has it ever been tested for fair outcomes across the people it affects - separately from whether it is technically performing as approved?",
+      "If an individual disputed an AI-driven decision about them today, could you produce a plain-language reason for that specific decision?",
+      "For your three largest AI investments, do you know the value promised at approval and the value actually realised to date - or only that they were deployed on schedule?",
+      "Is anyone building the specialist data and AI capability your portfolio depends on ahead of demand, or is it assembled after each project is already under way?"
+    ],
+    "board_question": "Who owns our data, can we prove our AI decisions are fair, and is the money we have spent on AI actually working - and how do we know?",
+    "board_question_explainer": "This is the composite question a well-governed board eventually asks once it stops accepting deployment status as evidence of governance. \"How do we know\" is the operative phrase in all three parts - it requires named owners and measured evidence, not reassurance.",
+    "team_questions": [
+      "For the data feeding our AI systems, who is the named steward, and when was its quality last tested?",
+      "Has our highest-consequence AI model been tested for fair outcomes, and could we explain any single decision it made today if asked?",
+      "What value did we promise from our largest AI investments, and what have we actually realised so far?"
+    ],
+    "cascade_intro": "Data quality, model fairness and realised value cannot be estimated accurately from your level - each depends on an honest account from the people closest to the data, the model, and the initiative. Before you finalise your position, require the following from your direct reports:",
+    "cascade_checks": [
+      "Each direct report can name the steward and the last quality rating for the data domains their function depends on.",
+      "Each direct report has genuinely tested their highest-consequence AI model for fairness, rather than assuming a stable model is a fair one.",
+      "Each direct report can report realised value against the original promise for their AI initiatives, not only that the initiative was delivered on schedule."
+    ],
+    "cascade_closing": "A team that reports \"our data is fine, our models are fair, and the AI investment is working\" without having tested any of the three is not reassuring you - it is guessing on your behalf.",
+    "action_plan": [
+      [
+        "This week",
+        "Name the accountable steward for your three highest-use data domains and rate each against the four-part quality standard (CAIO-1)."
+      ],
+      [
+        "This month",
+        "Identify your highest-consequence AI model and complete its fairness, explainability and contestability assessment (CAIO-2)."
+      ],
+      [
+        "This quarter",
+        "Record the promised value, realised value and capability uplift for your three highest-investment AI initiatives, and present the consolidated position to your board or executive team (CAIO-3)."
+      ]
+    ],
+    "evidence_intro": "If your board asked how data ownership, model fairness and AI value are actually being governed, the evidence that should exist:",
+    "evidence_checks": [
+      "A completed Data Governance and Stewardship Charter naming a steward and quality rating for every material data domain.",
+      "A completed Model Risk, Bias and Explainability Register for every consequential AI model, held ready rather than assembled after the fact.",
+      "A completed Portfolio Value Realisation and Capability Scorecard showing promised value against realised value for your largest AI investments."
+    ],
+    "evidence_closing": "A system register with every box ticked is not evidence that the data beneath it is owned, the decisions it makes are fair, or the investment is working. Three completed, current instruments are.",
+    "disclaimer": "This document supports management's own governance practice and is not a substitute for independent legal or regulatory advice. GPS-AI is an independent education and advisory provider. Executives and organisations should obtain independent professional advice specific to their circumstances before acting on any content in this briefing.",
+    "credential_line_2": "andrew.cooke@business-gps.com.au   gps-ai.com.au   Bunbury / Perth, Western Australia",
+    "running_header": "GPS-AI  |  Executive AI Implementation Programme",
+    "running_footer_left": "andrew.cooke@business-gps.com.au  |  gps-ai.com.au",
+    "running_footer_right": "© Andrew Cooke {year}  |  GPS-AI Executive AI Implementation Programme"
+  }
+}

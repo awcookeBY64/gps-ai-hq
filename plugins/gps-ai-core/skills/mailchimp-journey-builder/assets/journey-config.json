@@ -1,0 +1,97 @@
+{
+  "_comment": "Template for validate_prerequisites.py. Run `python scripts/validate_prerequisites.py --template` to regenerate.",
+
+  "journey_name": "Strategy Health Check - 3-email follow-up (v1)",
+  "purpose": "Convert SHC completers into booked discovery sessions by reframing their score through Rumelt and offering a free 45-min conversation",
+  "target_contact": "Contacts who complete the 28-question diagnostic and submit the email-capture gate",
+  "success_metric": "Discovery sessions booked via sequence per month",
+  "exit_condition": "Complete all 3 emails OR book Calendly session",
+  "non_gps_ai": false,
+
+  "trigger_tag": "source-strategy-health-check",
+
+  "upstream": {
+    "mechanism": "netlify_function",
+    "netlify": {
+      "deployed": true,
+      "mailchimp_api_key_set": true,
+      "three_step_pattern_verified": true,
+      "newsletter_tag_in_applytags": true
+    }
+  },
+
+  "audience": {
+    "id": "26ac9983ae",
+    "merge_fields": ["EMAIL", "FNAME", "SCORE", "BAND"],
+    "tags_pre_created": [
+      "source-strategy-health-check",
+      "shc-band-good",
+      "shc-band-weak",
+      "shc-band-poor",
+      "shc-band-bad",
+      "ai-business-newsletter"
+    ]
+  },
+
+  "sending": {
+    "spf_verified": true,
+    "dkim_verified": true,
+    "dmarc_set": true,
+    "from_name": "Andrew Cooke, Growth & Profit Solutions AI (GPS-AI)",
+    "from_email": "andrew.cooke@business-gps.com.au",
+    "physical_address_in_audience": true
+  },
+
+  "emails": [
+    {
+      "subject": "Your score isn't the point (here's what is)",
+      "preview_text": "What Rumelt saw that most strategy consultants miss.",
+      "body_drafted": true,
+      "merge_tag_fallback_applied": true
+    },
+    {
+      "subject": "The strategy mistake I see in 8 out of 10 plans",
+      "preview_text": "It's not what you think. And it's the cheapest thing to fix.",
+      "body_drafted": true,
+      "merge_tag_fallback_applied": true
+    },
+    {
+      "subject": "Last note from me - worth 30 minutes?",
+      "preview_text": "Direct ask. No follow-up sequence after this one.",
+      "body_drafted": true,
+      "merge_tag_fallback_applied": true
+    }
+  ],
+
+  "sequencing": {
+    "email_count": 3,
+    "wait_between": "1 week",
+    "first_email_schedule": "Every day as soon as possible"
+  },
+
+  "analytics": {
+    "ga4_measurement_id": "G-XXXXXXXXXX",
+    "utm_campaign": "strategy-health-check-followup",
+    "utm_term": "shc",
+    "utm_content_per_email": [
+      "email-1-reframe",
+      "email-2-diagnosis-trap",
+      "email-3-direct-ask"
+    ]
+  },
+
+  "compliance": {
+    "consent_basis": "Single opt-in via diagnostic form (Australian Spam Act 2003 compliant)",
+    "region": "AU"
+  },
+
+  "brand": {
+    "andrew_credentials_ready": true,
+    "logo_uploaded": true
+  },
+
+  "testing": {
+    "test_email_ready": true,
+    "observation_windows_ready": true
+  }
+}

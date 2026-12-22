@@ -1,0 +1,371 @@
+{
+  "slug": "it-manager",
+  "title": "AI Briefing for IT Managers | GPS-AI",
+  "meta": "A strategic AI briefing for IT Managers and Heads of Technology in Australian mid-size businesses. Governance, risk, a two-minute self-check, and the first moves to make this week.",
+  "a": "#006064",
+  "am": "#00838f",
+  "al": "#e0f2f1",
+  "navbrand": "GPS-AI &middot; IT Manager AI Briefing",
+  "badge": "💻 For IT Managers &amp; Heads of Technology",
+  "h1": "AI Is Now an IT Governance Issue - Not Just a Tech Decision",
+  "herosub": "Four in five SME employees who use AI bring their own tools to work - so shadow AI is almost certainly already in your network. This briefing gives you the governance framework, the risk map, a self-check, and the first moves you can make this week.",
+  "current_as_at": "June 2026",
+  "emailsubj": "IT Manager AI Briefing - Discovery Session",
+  "summary1": "Every week, another employee signs up for a free AI tool using their work email. Every week, your data boundary gets a little more porous. As the IT Manager, you are now the de facto AI gatekeeper - whether or not anyone gave you that title.",
+  "summary2": "GPS-AI works with IT leaders in mid-size Australian businesses to build governance frameworks that are practical, not paralysing. We help you move from reactive firefighting to a structured AI strategy that protects the business, earns board confidence, and positions technology as a strategic enabler - not a risk centre.",
+  "stats": [
+    [
+      "80%",
+      "of AI users in small and mid-size businesses bring their own AI tools to work",
+      "Microsoft &amp; LinkedIn Work Trend Index, 2024"
+    ],
+    [
+      "1 in 3",
+      "data breaches involve 'shadow data' held outside managed systems",
+      "IBM Cost of a Data Breach Report, 2024"
+    ],
+    [
+      "US$4.88M",
+      "global average cost of a data breach - an all-time high",
+      "IBM Cost of a Data Breach Report, 2024"
+    ]
+  ],
+  "research": [
+    [
+      "Shadow AI Is Harder to Find - and Costlier",
+      "Breaches involving 'shadow data' take 26% longer to identify and cost around 16% more than average (IBM, 2024). The tools you cannot see are precisely the ones doing the damage."
+    ],
+    [
+      "Governance Gaps Are Career-Limiting",
+      "When a data incident traces back to an unvetted AI tool, the IT Manager is the first person asked why it was allowed. Having no AI usage policy is not a defence."
+    ],
+    [
+      "Boards Want AI Confidence, Not Just Controls",
+      "Directors increasingly expect IT leaders to articulate AI risk in business terms - not just block tools. The IT Manager who frames governance as an enabler earns strategic credibility."
+    ],
+    [
+      "The Technology Is Outpacing the Policy",
+      "A new AI capability ships every week. Static acceptable-use policies are obsolete within months. IT needs a living governance framework that adapts without constant rewrites."
+    ]
+  ],
+  "selfcheck": [
+    "We maintain a current list of every AI tool in use across the business - sanctioned and unsanctioned.",
+    "We have a written AI acceptable-use policy that staff have actually seen.",
+    "Staff know which categories of data must never be entered into public AI tools.",
+    "New AI tools go through a defined evaluation before anyone uses them with company data.",
+    "We know which of our existing vendors have added AI features to products we already use.",
+    "AI risk appears on our corporate risk register.",
+    "One named person is clearly accountable for AI governance.",
+    "We have run at least one governed AI pilot with defined success metrics.",
+    "The board or executive receives regular reporting on AI use and risk.",
+    "We could evidence our AI governance posture to a client or auditor today."
+  ],
+  "ffwa_intro": "What IT Managers tell us they are actually experiencing - and where GPS-AI specifically intervenes. If even three of these sound familiar, the rest of this page was written for you.",
+  "ffwa": {
+    "frustrations": [
+      "Shadow AI proliferating across departments with no visibility",
+      "Vendor promises that don't survive first contact with your infrastructure",
+      "Security policies that block innovation and make IT the 'department of no'",
+      "Staff adopting AI tools faster than you can assess or approve them",
+      "No clear AI governance framework - every decision is ad hoc"
+    ],
+    "frustrations_r": "We run a Shadow AI Audit and build a living Acceptable Use Policy that balances security with speed - so you stop playing catch-up.",
+    "fears": [
+      "A data breach traced back to an AI tool you didn't know existed",
+      "Being held personally accountable for AI governance failures",
+      "Choosing the wrong platform and locking the business into a dead end",
+      "Your team lacking the skills to evaluate AI tools competently",
+      "AI regulation changing faster than you can update policy"
+    ],
+    "fears_r": "GPS-AI's governance-first approach means every tool is assessed before deployment. We build your AI risk register and train your team to evaluate, not just react.",
+    "wants": [
+      "A clear AI governance framework endorsed by the board",
+      "Visibility over every AI tool in use across the organisation",
+      "A structured evaluation process for new AI requests",
+      "Confidence that your data boundaries are secure and auditable",
+      "IT positioned as a strategic AI enabler, not a blocker"
+    ],
+    "wants_r": "The C.L.A.R.I.T.Y. framework gives you exactly this: a stage-gated path from audit to policy to pilot to documented wins that earn board endorsement.",
+    "aspirations": [
+      "AI strategy that IT co-owns with the executive team",
+      "Recognised internally as the leader who made AI safe and practical",
+      "A technology function that attracts talent because of its AI maturity",
+      "Infrastructure and governance ready for agentic AI when it arrives",
+      "ISO/IEC 42001 certification as proof of world-class AI governance"
+    ],
+    "aspirations_r": "GPS-AI's ISO/IEC 42001 pathway gives you the governance credential. We help you build the AI Council, write the policy suite, and position IT as the strategic function it should be."
+  },
+  "help": [
+    [
+      "Shadow AI Audit",
+      "We map every AI tool currently in use across your organisation - sanctioned and unsanctioned - and score each for data risk, compliance exposure, and business value."
+    ],
+    [
+      "AI Governance Framework",
+      "A living Acceptable Use Policy, tool evaluation criteria, and escalation pathways - practical enough to use on Monday morning, robust enough to survive an audit."
+    ],
+    [
+      "AI Literacy Programme",
+      "Role-specific training for your IT team and key stakeholders. Not 'what is AI' - but how to evaluate, procure, and govern AI tools competently."
+    ],
+    [
+      "Pilot Design &amp; Stage-Gate",
+      "We scope your first AI pilot with clear success metrics, data boundaries, and a kill switch. No open-ended experiments."
+    ],
+    [
+      "Risk Register &amp; Board Reporting",
+      "A living AI risk register that feeds directly into your board reporting cycle. Risks quantified, mitigations documented, progress tracked."
+    ],
+    [
+      "ISO/IEC 42001 Readiness",
+      "For organisations ready to formalise: we build the AI Management System documentation and prepare you for certification."
+    ]
+  ],
+  "clarity_intro": "For IT leaders, this means a structured path from chaos to confidence. We clarify your real governance gaps, build literacy before capability, align AI policy to your security strategy, and yield documented wins that give you board-level credibility. No shortcuts. No guesswork.",
+  "mandate_intro": "Six obligations, triaged: the first two apply to almost every business your size; the rest depend on your sector and data. None of them is waiting for AI-specific legislation to arrive.",
+  "mandate": [
+    [
+      "Privacy Act 1988 (APPs):",
+      "AI tools processing personal information must comply with the Australian Privacy Principles. Your organisation is liable for data handled by third-party AI services."
+    ],
+    [
+      "Notifiable Data Breaches Scheme:",
+      "If an AI tool causes a data breach affecting personal information, you must notify the OAIC and affected individuals. 'We didn't know the tool existed' is not a valid defence."
+    ],
+    [
+      "Consumer Data Right (CDR):",
+      "Organisations in designated sectors must ensure AI systems handling CDR data meet accreditation and consent requirements."
+    ],
+    [
+      "WHS Act 2011 - Psychosocial Hazards:",
+      "AI-driven monitoring, performance management, or workload allocation can create psychosocial risks. IT infrastructure enabling these tools carries WHS obligations."
+    ],
+    [
+      "Corporations Act s.180 - Director Duties:",
+      "Directors must exercise due diligence over AI risk. IT Managers are often the first source of assurance the board relies on."
+    ],
+    [
+      "APRA CPS 234 (if applicable):",
+      "For regulated entities, AI tools touching information assets must meet APRA's information security standard - including third-party AI services."
+    ]
+  ],
+  "mandate_cta": "Not sure where your organisation stands against these obligations? Let's map it together.",
+  "quickwins": [
+    [
+      "1. Pull your OAuth and SSO app report",
+      "In Microsoft 365 (Entra &rarr; Enterprise applications) or Google Workspace (Security &rarr; API controls &rarr; App access), export the list of third-party apps staff have authorised against their work accounts. The AI tools you did not know about are in that list. That export is the seed of your shadow AI register.",
+      "~30 minutes"
+    ],
+    [
+      "2. Issue a one-page interim AI note",
+      "Do not wait for the full policy. Send staff one page: which tools are approved today, which data must never be pasted into public AI tools (client records, personal information, credentials, commercials), and who to ask before adopting something new. Imperfect guidance now beats perfect guidance after an incident.",
+      "~1 hour"
+    ],
+    [
+      "3. Ask your top three vendors the AI question",
+      "Email your three most data-sensitive vendors: \"Have AI features been added to the product we use? Is our data used for model training, and where is it processed?\" Vendor AI creep is how AI enters your environment without anyone choosing it - their answers belong in your risk register.",
+      "~20 minutes"
+    ]
+  ],
+  "swot_persp": "IT Manager",
+  "swot": {
+    "s": [
+      "Technical authority to set AI tool standards and access controls",
+      "Visibility across systems, data flows, and integration points",
+      "Existing security and governance infrastructure to extend to AI",
+      "Trusted adviser status with executive leadership on technology risk"
+    ],
+    "w": [
+      "Limited capacity - AI governance competes with BAU infrastructure demands",
+      "Skills gap - team trained on traditional IT, not AI evaluation and governance",
+      "No formal AI policy - every decision is ad hoc and undocumented",
+      "Perception as a cost centre, not a strategic function"
+    ],
+    "o": [
+      "Position IT as the AI governance authority across the business",
+      "Build an AI Council with cross-functional representation",
+      "Demonstrate measurable value through governed AI pilots",
+      "Achieve ISO/IEC 42001 certification - a significant competitive differentiator"
+    ],
+    "t": [
+      "Shadow AI expanding faster than IT can assess or control",
+      "A data breach traced to an unvetted AI tool - career-defining risk",
+      "Vendor lock-in from hasty AI platform decisions made by other departments",
+      "Regulatory change (EU AI Act flow-through, Australian AI mandatory guardrails) catching you unprepared"
+    ]
+  },
+  "swot_cta": "Your SWOT picture becoming clearer? A Discovery Session turns this analysis into a concrete action plan.",
+  "stakes_good": "You establish AI governance before a breach forces it. IT earns a seat at the strategy table. The board sees you as the leader who made AI safe and practical. Your team develops AI evaluation skills that make them more valuable. Pilots deliver measurable results because they were governed from day one.",
+  "stakes_bad": "Shadow AI proliferates until an incident forces a crisis response. IT becomes the scapegoat for AI governance failures it was never resourced to prevent. The board loses confidence. Talent leaves for organisations with clearer AI strategies. You spend the next two years cleaning up what could have been prevented in two months.",
+  "imp_h2": "Five Imperatives for IT Managers",
+  "imperatives": [
+    [
+      "Run a Shadow AI Audit",
+      "Map every AI tool in use across the business - sanctioned and unsanctioned. You cannot govern what you cannot see. GPS-AI provides the audit methodology and risk-scoring framework."
+    ],
+    [
+      "Establish an AI Acceptable Use Policy",
+      "A living policy document that covers tool evaluation criteria, data classification rules, approved use cases, and escalation pathways. GPS-AI writes this with you, not for you."
+    ],
+    [
+      "Build AI Evaluation Capability in Your Team",
+      "Train your IT staff to assess AI tools against security, privacy, integration, and business-value criteria. GPS-AI's AI Literacy Programme is role-specific and practical."
+    ],
+    [
+      "Scope and Govern Your First AI Pilot",
+      "Choose a high-value, low-risk use case. Define success metrics, data boundaries, and a stage gate. GPS-AI designs the pilot so it produces evidence, not just enthusiasm."
+    ],
+    [
+      "Create an AI Council with Board Reporting",
+      "Establish cross-functional AI governance with IT as the secretariat. Build a risk register that feeds the board cycle. GPS-AI provides the AI Council playbook and reporting templates."
+    ]
+  ],
+  "board_h2": "Taking This Upward - Briefing Your CEO and Board",
+  "board_intro": "The hardest part of this job is often translation. Here is the four-point version of this briefing in the language your executive and board need to hear - use it in your next leadership meeting.",
+  "boardbrief": [
+    [
+      "The exposure:",
+      "\"Staff are already using AI tools with company data - across most businesses our size, four in five AI users bring their own tools. Our current controls were not designed for this, and a breach traced to an unvetted tool is a notifiable event.\""
+    ],
+    [
+      "The duty:",
+      "\"Directors' due-diligence obligations under the Corporations Act extend to foreseeable AI risk. The board will be asked what oversight it had - and IT is the first source of assurance it relies on.\""
+    ],
+    [
+      "The ask:",
+      "\"I need a mandate and modest resourcing to run a shadow AI audit, issue an acceptable-use policy, and stand up light-weight AI governance - a 90-day programme, not a transformation project.\""
+    ],
+    [
+      "The upside:",
+      "\"Done early, this is a commercial asset: governed AI adoption is faster than ad hoc use, clients are starting to ask about AI governance in vendor assessments, and a certifiable standard (ISO/IEC 42001) is available when we are ready.\""
+    ]
+  ],
+  "scenarios": [
+    [
+      "2027",
+      "AI Governance as Procurement Criterion",
+      "Major clients and partners are already starting to ask for evidence of AI governance in vendor assessments - by 2027 it is standard practice. Organisations without a documented AI policy lose tenders.",
+      "Can you demonstrate your AI governance posture to a prospective client today?"
+    ],
+    [
+      "2028",
+      "Agentic AI Hits Enterprise IT",
+      "AI agents that take autonomous actions across systems - booking, ordering, approving - arrive in mainstream enterprise tools. IT teams without governance frameworks face exponentially larger attack surfaces.",
+      "Is your infrastructure ready for AI systems that act, not just recommend?"
+    ],
+    [
+      "2029+",
+      "AI Governance Officers Become Mandatory",
+      "Australian regulators follow the EU's lead towards designated AI accountability roles. IT Managers who built governance early are positioned for these roles. Those who didn't are scrambling to retrofit.",
+      "Will you be leading AI governance - or catching up to it?"
+    ]
+  ],
+  "andrew_bridge": "Andrew works with IT leaders who know AI governance can't wait but aren't sure where to start.",
+  "leavebehind": [
+    [
+      "Shadow AI register",
+      "Every AI tool in use, risk-scored for data exposure, compliance, and business value - with a remediation priority order."
+    ],
+    [
+      "AI Acceptable Use Policy",
+      "A living policy your staff can follow and your auditors can test - tool criteria, data classification rules, escalation paths."
+    ],
+    [
+      "Tool evaluation scorecard",
+      "The repeatable framework your team uses to assess every new AI request - so decisions stop being ad hoc."
+    ],
+    [
+      "AI risk register",
+      "Quantified risks with owners and mitigations, formatted to drop straight into your existing risk reporting."
+    ],
+    [
+      "Board reporting pack",
+      "A one-page template that turns AI activity into the assurance language directors need - refreshed each cycle."
+    ],
+    [
+      "90-day roadmap",
+      "Policy, pilot, AI Council, and reporting milestones - sequenced, resourced, and ready to execute."
+    ]
+  ],
+  "table_headers": [
+    "Tool &amp; use",
+    "Surfaced via",
+    "Risk",
+    "Action"
+  ],
+  "table_rows": [
+    [
+      "ChatGPT (free tier)",
+      "Marketing - drafting client copy",
+      "OAuth app report",
+      "high",
+      "Client data leaving managed systems with no enterprise controls. Migrate users to an approved enterprise tier; brief team on data rules."
+    ],
+    [
+      "Otter.ai",
+      "Operations - meeting transcription",
+      "SSO app list",
+      "med",
+      "Records client conversations; your consent wording and retention settings have not yet been reviewed. Assess consent, retention configuration, and data location before approving."
+    ],
+    [
+      "Copilot in Microsoft 365",
+      "Finance - report drafting",
+      "Vendor AI question",
+      "low",
+      "Operates inside your existing tenancy. Approve, with your data-classification rule applied."
+    ]
+  ],
+  "nextsteps": [
+    [
+      "Step 1: Discovery",
+      "A 30-minute session to map your current AI landscape and identify the highest-priority governance gaps."
+    ],
+    [
+      "Step 2: Shadow AI Audit",
+      "A structured audit of AI tools in use, with risk scoring and a prioritised remediation plan."
+    ],
+    [
+      "Step 3: Governance Roadmap",
+      "A 90-day plan covering policy, pilot, AI Council setup, and board reporting."
+    ]
+  ],
+  "peer_label": "IT leader",
+  "faq": [
+    [
+      "What happens in a 30-minute Discovery Session?",
+      "In 30 minutes, we map your current AI landscape, identify the biggest governance gaps, and outline practical next steps. No pitch, no obligation - just a clear-eyed assessment of where you stand."
+    ],
+    [
+      "We already have an IT security policy - isn't that enough?",
+      "Traditional IT security policies were not designed for AI-specific risks: model hallucination, training data leakage, prompt injection, vendor model changes. An AI-specific governance layer is needed alongside - not instead of - your existing security framework."
+    ],
+    [
+      "How much does this cost?",
+      "Every engagement is scoped to your situation. A Shadow AI Audit for a 50-200 person business typically takes 2-3 weeks. We'll give you a clear scope and fixed fee after the Discovery Session."
+    ],
+    [
+      "Can't we just block AI tools and avoid the risk?",
+      "You can try - but history shows that blocking productive tools drives them underground. The goal is governed adoption, not prohibition. Staff will use AI whether you sanction it or not. Better to lead it than chase it."
+    ],
+    [
+      "What do you need from us to get started?",
+      "Less than you would expect. For the Discovery Session: nothing but 30 minutes. For a Shadow AI Audit: read-only access to your SSO/OAuth app reports (or the exports themselves), a copy of any existing IT and data policies, and a short workshop with you and one or two stakeholders. We do not need admin access to your systems, and nothing leaves your control."
+    ],
+    [
+      "How is this different from what our MSP or security provider does?",
+      "Your MSP secures infrastructure; your security provider monitors threats. Neither typically covers AI-specific governance: usage policy, tool evaluation criteria, staff literacy, model and vendor risk, board reporting, and the ISO/IEC 42001 pathway. We work alongside them - the audit output often becomes their work order - but the governance layer is a different discipline, closer to risk and board assurance than to network security."
+    ],
+    [
+      "What does the 90-day programme actually look like?",
+      "Weeks 1-3: Shadow AI Audit - your OAuth/SSO exports plus a stakeholder workshop become the risk-scored register. Weeks 3-6: the Acceptable Use Policy is drafted with you and replaces the interim note, with a staff briefing. Weeks 6-10: your first governed pilot runs with metrics and a stage gate. Weeks 8-12: the AI Council stands up and the risk register feeds its first board report. A tangible artefact lands roughly every fortnight - nothing waits for a final reveal.",
+      "faq-90day"
+    ],
+    [
+      "What if we think we've already had an AI-related incident?",
+      "Triage first, governance second. Contain it - revoke the tool's access. Then assess whether personal information was involved: under the Notifiable Data Breaches scheme you must assess a suspected eligible breach within 30 days, and notify the OAIC and affected individuals as soon as practicable if it qualifies. Document what you find, and get advice before deciding it was 'nothing' - quietly fixing it without assessing the notification duty is the most common mistake. The governance work then follows fast, because the incident has already made your business case."
+    ]
+  ],
+  "footer_label": "IT Manager AI Briefing",
+  "utm": "it-manager-briefing"
+}

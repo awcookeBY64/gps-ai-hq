@@ -1,0 +1,372 @@
+{
+  "_README": "Template v3.4 role-content schema. Fill every field, then run: python3 scripts/build_briefing.py build this-file.json --out DIR. Fixed counts enforced by the 91-check QA gate: stats=3, research=4, selfcheck=10, each FFWA list=5, help=6, mandate=6, quickwins=3, each SWOT list=4, imperatives=5, boardbrief=4, scenarios=3, leavebehind=6, table_rows=3, nextsteps=3, faq=8. Exactly one faq item carries the id 'faq-90day' (third element): the self-check mid band links to it. Assign the accent trio (a, am, al) in references/role-registry.md first. House style: British English (programme, organisation, adviser); hyphens, never em or en dashes (write 8-10, not an en dash range); straight quotes and apostrophes; entities only where HTML needs them (&amp; &rarr;). Content rules: sourced, dated stats only, checked with gps-ai-content-verifier and citation-currency-checker; unsourced numbers become [verified statistic needed: topic] placeholders; frame any vendor risk in the sample table as the organisation's unreviewed configuration, never as a product flaw; the near-term scenario reads as already emerging, not prediction; no maintenance-cadence promises (e.g. 'reviewed quarterly'); table_rows risk values: high|med|low. examples/it-manager.content.json is a complete worked example that rebuilds the canonical byte-for-byte.",
+  "slug": "example-role",
+  "title": "<title>",
+  "meta": "<meta>",
+  "a": "#000000",
+  "am": "#000000",
+  "al": "#eeeeee",
+  "navbrand": "<navbrand>",
+  "badge": "<badge>",
+  "h1": "<h1>",
+  "herosub": "<herosub>",
+  "current_as_at": "October 2026",
+  "emailsubj": "<emailsubj>",
+  "summary1": "<summary1>",
+  "summary2": "<summary2>",
+  "stats": [
+    [
+      "<stats.1.1>",
+      "<stats.1.2>",
+      "<stats.1.3>"
+    ],
+    [
+      "<stats.2.1>",
+      "<stats.2.2>",
+      "<stats.2.3>"
+    ],
+    [
+      "<stats.3.1>",
+      "<stats.3.2>",
+      "<stats.3.3>"
+    ]
+  ],
+  "research": [
+    [
+      "<research.1.1>",
+      "<research.1.2>"
+    ],
+    [
+      "<research.2.1>",
+      "<research.2.2>"
+    ],
+    [
+      "<research.3.1>",
+      "<research.3.2>"
+    ],
+    [
+      "<research.4.1>",
+      "<research.4.2>"
+    ]
+  ],
+  "selfcheck": [
+    "<selfcheck.1>",
+    "<selfcheck.2>",
+    "<selfcheck.3>",
+    "<selfcheck.4>",
+    "<selfcheck.5>",
+    "<selfcheck.6>",
+    "<selfcheck.7>",
+    "<selfcheck.8>",
+    "<selfcheck.9>",
+    "<selfcheck.10>"
+  ],
+  "ffwa_intro": "<ffwa_intro>",
+  "ffwa": {
+    "frustrations": [
+      "<ffwa.frustrations.1>",
+      "<ffwa.frustrations.2>",
+      "<ffwa.frustrations.3>",
+      "<ffwa.frustrations.4>",
+      "<ffwa.frustrations.5>"
+    ],
+    "frustrations_r": "<ffwa.frustrations_r>",
+    "fears": [
+      "<ffwa.fears.1>",
+      "<ffwa.fears.2>",
+      "<ffwa.fears.3>",
+      "<ffwa.fears.4>",
+      "<ffwa.fears.5>"
+    ],
+    "fears_r": "<ffwa.fears_r>",
+    "wants": [
+      "<ffwa.wants.1>",
+      "<ffwa.wants.2>",
+      "<ffwa.wants.3>",
+      "<ffwa.wants.4>",
+      "<ffwa.wants.5>"
+    ],
+    "wants_r": "<ffwa.wants_r>",
+    "aspirations": [
+      "<ffwa.aspirations.1>",
+      "<ffwa.aspirations.2>",
+      "<ffwa.aspirations.3>",
+      "<ffwa.aspirations.4>",
+      "<ffwa.aspirations.5>"
+    ],
+    "aspirations_r": "<ffwa.aspirations_r>"
+  },
+  "help": [
+    [
+      "<help.1.1>",
+      "<help.1.2>"
+    ],
+    [
+      "<help.2.1>",
+      "<help.2.2>"
+    ],
+    [
+      "<help.3.1>",
+      "<help.3.2>"
+    ],
+    [
+      "<help.4.1>",
+      "<help.4.2>"
+    ],
+    [
+      "<help.5.1>",
+      "<help.5.2>"
+    ],
+    [
+      "<help.6.1>",
+      "<help.6.2>"
+    ]
+  ],
+  "clarity_intro": "<clarity_intro>",
+  "mandate_intro": "<mandate_intro>",
+  "mandate": [
+    [
+      "<mandate.1.1>",
+      "<mandate.1.2>"
+    ],
+    [
+      "<mandate.2.1>",
+      "<mandate.2.2>"
+    ],
+    [
+      "<mandate.3.1>",
+      "<mandate.3.2>"
+    ],
+    [
+      "<mandate.4.1>",
+      "<mandate.4.2>"
+    ],
+    [
+      "<mandate.5.1>",
+      "<mandate.5.2>"
+    ],
+    [
+      "<mandate.6.1>",
+      "<mandate.6.2>"
+    ]
+  ],
+  "mandate_cta": "<mandate_cta>",
+  "quickwins": [
+    [
+      "<quickwins.1.1>",
+      "<quickwins.1.2>",
+      "<quickwins.1.3>"
+    ],
+    [
+      "<quickwins.2.1>",
+      "<quickwins.2.2>",
+      "<quickwins.2.3>"
+    ],
+    [
+      "<quickwins.3.1>",
+      "<quickwins.3.2>",
+      "<quickwins.3.3>"
+    ]
+  ],
+  "swot_persp": "<swot_persp>",
+  "swot": {
+    "s": [
+      "<swot.s.1>",
+      "<swot.s.2>",
+      "<swot.s.3>",
+      "<swot.s.4>"
+    ],
+    "w": [
+      "<swot.w.1>",
+      "<swot.w.2>",
+      "<swot.w.3>",
+      "<swot.w.4>"
+    ],
+    "o": [
+      "<swot.o.1>",
+      "<swot.o.2>",
+      "<swot.o.3>",
+      "<swot.o.4>"
+    ],
+    "t": [
+      "<swot.t.1>",
+      "<swot.t.2>",
+      "<swot.t.3>",
+      "<swot.t.4>"
+    ]
+  },
+  "swot_cta": "<swot_cta>",
+  "stakes_good": "<stakes_good>",
+  "stakes_bad": "<stakes_bad>",
+  "imp_h2": "<imp_h2>",
+  "imperatives": [
+    [
+      "<imperatives.1.1>",
+      "<imperatives.1.2>"
+    ],
+    [
+      "<imperatives.2.1>",
+      "<imperatives.2.2>"
+    ],
+    [
+      "<imperatives.3.1>",
+      "<imperatives.3.2>"
+    ],
+    [
+      "<imperatives.4.1>",
+      "<imperatives.4.2>"
+    ],
+    [
+      "<imperatives.5.1>",
+      "<imperatives.5.2>"
+    ]
+  ],
+  "board_h2": "<board_h2>",
+  "board_intro": "<board_intro>",
+  "boardbrief": [
+    [
+      "<boardbrief.1.1>",
+      "<boardbrief.1.2>"
+    ],
+    [
+      "<boardbrief.2.1>",
+      "<boardbrief.2.2>"
+    ],
+    [
+      "<boardbrief.3.1>",
+      "<boardbrief.3.2>"
+    ],
+    [
+      "<boardbrief.4.1>",
+      "<boardbrief.4.2>"
+    ]
+  ],
+  "scenarios": [
+    [
+      "<scenarios.1.1>",
+      "<scenarios.1.2>",
+      "<scenarios.1.3>",
+      "<scenarios.1.4>"
+    ],
+    [
+      "<scenarios.2.1>",
+      "<scenarios.2.2>",
+      "<scenarios.2.3>",
+      "<scenarios.2.4>"
+    ],
+    [
+      "<scenarios.3.1>",
+      "<scenarios.3.2>",
+      "<scenarios.3.3>",
+      "<scenarios.3.4>"
+    ]
+  ],
+  "andrew_bridge": "<andrew_bridge>",
+  "leavebehind": [
+    [
+      "<leavebehind.1.1>",
+      "<leavebehind.1.2>"
+    ],
+    [
+      "<leavebehind.2.1>",
+      "<leavebehind.2.2>"
+    ],
+    [
+      "<leavebehind.3.1>",
+      "<leavebehind.3.2>"
+    ],
+    [
+      "<leavebehind.4.1>",
+      "<leavebehind.4.2>"
+    ],
+    [
+      "<leavebehind.5.1>",
+      "<leavebehind.5.2>"
+    ],
+    [
+      "<leavebehind.6.1>",
+      "<leavebehind.6.2>"
+    ]
+  ],
+  "table_headers": [
+    "<table_headers.1>",
+    "<table_headers.2>",
+    "<table_headers.3>",
+    "<table_headers.4>"
+  ],
+  "table_rows": [
+    [
+      "<tool name>",
+      "<team - use>",
+      "<surfaced via>",
+      "high",
+      "<what it means + action>"
+    ],
+    [
+      "<tool name>",
+      "<team - use>",
+      "<surfaced via>",
+      "med",
+      "<what it means + action>"
+    ],
+    [
+      "<tool name>",
+      "<team - use>",
+      "<surfaced via>",
+      "low",
+      "<what it means + action>"
+    ]
+  ],
+  "nextsteps": [
+    [
+      "<nextsteps.1.1>",
+      "<nextsteps.1.2>"
+    ],
+    [
+      "<nextsteps.2.1>",
+      "<nextsteps.2.2>"
+    ],
+    [
+      "<nextsteps.3.1>",
+      "<nextsteps.3.2>"
+    ]
+  ],
+  "peer_label": "Example Role peer descriptor, e.g. IT leader",
+  "faq": [
+    [
+      "What happens in a 30-minute Discovery Session?",
+      "<answer>"
+    ],
+    [
+      "<role question 2>",
+      "<answer>"
+    ],
+    [
+      "How much does this cost?",
+      "<answer>"
+    ],
+    [
+      "<role question 4>",
+      "<answer>"
+    ],
+    [
+      "<role question 5>",
+      "<answer>"
+    ],
+    [
+      "What does the 90-day programme actually look like?",
+      "<fortnight-by-fortnight answer>",
+      "faq-90day"
+    ],
+    [
+      "<role question 7>",
+      "<answer>"
+    ],
+    [
+      "<role question 8>",
+      "<answer>"
+    ]
+  ],
+  "footer_label": "Example Role AI Briefing",
+  "utm": "example-role-briefing"
+}

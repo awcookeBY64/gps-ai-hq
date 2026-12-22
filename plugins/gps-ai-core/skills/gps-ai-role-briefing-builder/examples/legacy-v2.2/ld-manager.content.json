@@ -1,0 +1,247 @@
+{
+  "a": "#6d28d9",
+  "am": "#8b5cf6",
+  "al": "#ede9fe",
+  "title": "AI Briefing for L&amp;D Managers | GPS-AI",
+  "meta": "A strategic AI briefing for Learning and Development Managers in Australian mid-size businesses. Governance, risk, and practical next steps.",
+  "utm": "ld-manager-briefing",
+  "tag": "gps-ai-ld-manager-briefing",
+  "navbrand": "GPS-AI &middot; L&amp;D Manager AI Briefing",
+  "badge": "🎓 For L&amp;D &amp; Capability Managers",
+  "h1": "AI Is the Biggest Capability Shift of the Decade &mdash; and L&amp;D Is Expected to Lead It",
+  "herosub": "Your people need AI literacy. Your AI-built training content needs to be accurate and compliant. And AI used in assessment can introduce bias. This briefing gives you the framework to lead capability and govern the risk at the same time.",
+  "emailsubj": "L&amp;D Manager AI Briefing — Discovery Session",
+  "summary1": "The business is asking L&amp;D to make everyone \"AI-ready\" &mdash; while your own team is already using AI to build courses, generate assessments, and analyse learner data. Each of those is an opportunity and a risk: content that may be inaccurate or infringing, assessments that may be biased, and learner data that may be handled in ways the Privacy Act would not allow.",
+  "summary2": "GPS-AI works with L&amp;D and capability leaders in mid-size Australian businesses to lead AI capability deliberately &mdash; building genuine literacy across the workforce while governing how AI is used inside the learning function itself. We help you move from reactive, ad hoc adoption to a structured approach that builds skills and protects fairness, accuracy, and compliance.",
+  "stats": [
+    [
+      "#1",
+      "AI literacy is the top emerging workforce skill priority",
+      "LinkedIn Learning, 2025"
+    ],
+    [
+      "30%",
+      "+ productivity gain reported by firms investing in AI upskilling",
+      "PwC, 2024"
+    ],
+    [
+      "14%",
+      "of employees feel ready to work effectively with AI today",
+      "Salesforce, 2024"
+    ]
+  ],
+  "research": [
+    [
+      "AI Literacy Is Now a Core Capability",
+      "Employers and regulators increasingly treat AI literacy as essential, not optional. L&amp;D owns the response &mdash; and the gap between expectation and current readiness is large."
+    ],
+    [
+      "AI-Built Content Carries Hidden Risk",
+      "AI can draft a course in minutes, but it can also hallucinate facts and reproduce copyrighted material. Unverified training content can mislead learners and infringe third-party rights."
+    ],
+    [
+      "AI in Assessment Can Embed Bias",
+      "AI used to assess, rank, or recommend learners for progression can produce discriminatory outcomes. When that feeds promotion or performance decisions, the legal exposure is real."
+    ],
+    [
+      "Capability Beats Tooling",
+      "Buying an AI tool does not build capability. The organisations that pull ahead invest in role-specific literacy and a governed way of using AI &mdash; not just access to it."
+    ]
+  ],
+  "ffwa_intro": "What L&amp;D Managers are actually experiencing &mdash; and where GPS-AI specifically intervenes.",
+  "ffwa": {
+    "frustrations": [
+      "Expected to make the whole workforce \"AI-ready\" with no clear playbook",
+      "AI-generated course content you have to fact-check before it goes live",
+      "No clear line on what learner data is safe to put into AI tools",
+      "Pressure to deliver fast while owning accuracy, fairness, and compliance",
+      "Generic AI training that ticks a box but does not change behaviour"
+    ],
+    "frustrations_r": "We help you set a clear standard for AI in learning &mdash; approved tools, content-verification, learner-data rules &mdash; and design literacy programs that actually shift capability.",
+    "fears": [
+      "AI-built training content with errors or infringing material reaching learners",
+      "AI used in assessment producing biased or discriminatory outcomes",
+      "Learner or performance data loaded into an unapproved AI tool",
+      "Delivering AI literacy that is too shallow to meet the real need",
+      "L&amp;D seen as behind the curve on the decade’s biggest capability shift"
+    ],
+    "fears_r": "GPS-AI builds content-verification, fairness checks, and learner-data rules into your learning process, with human review so nothing inaccurate, biased, or non-compliant reaches your people.",
+    "wants": [
+      "A clear standard for how AI is used inside the learning function",
+      "Workforce AI literacy that genuinely changes how people work",
+      "Confidence that learner data and assessment are fair and compliant",
+      "AI-accelerated content design without accuracy or copyright risk",
+      "Recognition as the leader of the organisation’s AI capability uplift"
+    ],
+    "wants_r": "The C.L.A.R.I.T.Y. framework gives you exactly this: a stage-gated path from clarifying real capability gaps to documented learning wins leadership can see.",
+    "aspirations": [
+      "AI literacy embedded as a core, role-specific capability across the business",
+      "A learning function that uses AI to design and personalise at scale, safely",
+      "Assessment and analytics that are demonstrably fair and defensible",
+      "A team ready for AI tutors and adaptive learning when they mature",
+      "A capability track record that positions you as a strategic people leader"
+    ],
+    "aspirations_r": "GPS-AI helps you build the AI literacy program, the learning governance, and the role-specific content so your capability uplift becomes a genuine organisational advantage."
+  },
+  "help": [
+    [
+      "AI in Learning Audit",
+      "We map how AI is used across your learning function &mdash; content design, assessment, analytics &mdash; and score each use for accuracy, fairness, copyright, and data risk."
+    ],
+    [
+      "AI Learning Standard",
+      "A practical standard covering approved tools, content-verification, fairness checks in assessment, and learner-data rules. Usable on Monday, robust enough for an audit."
+    ],
+    [
+      "Workforce AI Literacy Program",
+      "Role-specific AI literacy across the organisation &mdash; not \"what is AI\", but how each role uses AI well, safely, and within policy. Designed to change behaviour, not tick a box."
+    ],
+    [
+      "Pilot Design &amp; Quality Gates",
+      "We scope a focused pilot &mdash; an AI-built program or assessment redesign &mdash; with clear metrics, fairness checks, and review gates so you prove value with evidence."
+    ],
+    [
+      "Learning Analytics &amp; Assurance",
+      "Analytics that show capability uplift with the assurance layer attached &mdash; what was verified, how fairness was checked, and how learner data was handled."
+    ],
+    [
+      "ISO/IEC 42001 Readiness",
+      "For organisations ready to formalise: we build the AI management system documentation that turns your learning governance into a certifiable standard."
+    ]
+  ],
+  "clarity_intro": "For learning leaders, this means a structured path from ad hoc AI use to a governed capability engine. We clarify the real skill gaps, build literacy before capability, align AI use to fairness and data rules, and yield documented learning wins leadership can trust. No shortcuts. No guesswork.",
+  "mandate": [
+    [
+      "Privacy Act 1988 (APPs):",
+      "Learner records, performance data, and assessment results are personal information. Putting them into AI tools must comply with the Australian Privacy Principles &mdash; the organisation remains liable for data handled by third-party AI."
+    ],
+    [
+      "Fair Work Act &amp; Anti-Discrimination law:",
+      "AI used in capability assessment, ranking, or progression recommendations can produce discriminatory outcomes. When learning feeds promotion or performance decisions, that exposure sits partly with L&amp;D."
+    ],
+    [
+      "Copyright Act 1968:",
+      "AI-generated training content can reproduce or closely paraphrase protected material, and ingesting third-party content into AI tools raises infringement risk. Verification and licensing matter."
+    ],
+    [
+      "WHS Act 2011 &mdash; Psychosocial Hazards:",
+      "AI-driven performance monitoring and pressure tied to learning and assessment can create psychosocial risk. Programs that enable this carry WHS considerations."
+    ],
+    [
+      "VET / Professional Standards (if applicable):",
+      "For RTOs and accredited or CPD programs, AI use in content and assessment must preserve assessment integrity and meet the relevant training and professional standards."
+    ],
+    [
+      "Voluntary AI Safety Standard:",
+      "Australia’s guardrails call for AI literacy, transparency, and human oversight. Building workforce literacy and supervising AI in learning is the practical expression of these expectations."
+    ]
+  ],
+  "mandate_cta": "Not sure where your learning function sits against these obligations? Let’s map it together.",
+  "swot_persp": "L&amp;D Manager",
+  "swot": {
+    "s": [
+      "Ownership of the capability uplift the whole business now needs",
+      "Instructional design skill that makes AI a powerful content multiplier",
+      "Trusted to set how people learn and are assessed",
+      "Learning metrics to prove AI value with evidence, not opinion"
+    ],
+    "w": [
+      "Limited time &mdash; governance competes with delivery demand",
+      "Team skilled in learning design, not AI evaluation or fairness testing",
+      "No shared standard &mdash; AI use in content and assessment is improvised",
+      "Content accuracy and assessment bias are hard to see until they cause harm"
+    ],
+    "o": [
+      "Become the leader of the organisation’s AI capability uplift",
+      "Use AI to design and personalise learning at scale, safely",
+      "Build a role-specific literacy program that scales across the business",
+      "Position yourself as a strategic people and capability leader"
+    ],
+    "t": [
+      "AI use spreading across learning faster than you can standardise it",
+      "A biased assessment or infringing content becoming a real complaint",
+      "Learner data handled in ways that would not survive scrutiny",
+      "A workforce that falls behind because literacy was shallow or late"
+    ]
+  },
+  "swot_cta": "Your SWOT picture becoming clearer? A Discovery Session turns this analysis into a concrete capability action plan.",
+  "stakes_good": "AI becomes a governed capability engine &mdash; literacy that changes behaviour, content designed at speed, assessment that is demonstrably fair. Leadership sees L&amp;D leading the decade’s biggest shift. Your team builds AI skills that compound. You become the leader who made the workforce genuinely AI-ready.",
+  "stakes_bad": "AI use spreads unmanaged until inaccurate content, a biased assessment, or a data issue causes harm. L&amp;D wears the fallout. Literacy delivered late and shallow leaves the workforce behind. More capable competitors out-execute, and you spend the next year rebuilding trust and retrofitting governance.",
+  "imp_h2": "Five Imperatives for L&amp;D Managers",
+  "imperatives": [
+    [
+      "Audit AI Use Across Learning",
+      "Map every AI tool and task across content design, assessment, and analytics &mdash; sanctioned and not. GPS-AI provides the audit method and risk-scoring framework."
+    ],
+    [
+      "Set an AI Learning Standard",
+      "A living standard covering approved tools, content-verification, fairness checks, and learner-data rules. GPS-AI writes it with you, not for you."
+    ],
+    [
+      "Build Workforce AI Literacy",
+      "Deliver role-specific literacy that changes behaviour across the business. GPS-AI’s program is practical and built around how each role actually uses AI."
+    ],
+    [
+      "Run a Governed Learning Pilot",
+      "Choose one program or assessment, define metrics and fairness checks, and add review gates. GPS-AI designs the pilot so it produces evidence, not just activity."
+    ],
+    [
+      "Make Fairness &amp; Assurance Visible",
+      "Attach the assurance layer to learning analytics &mdash; what was verified, how fairness was checked, how data was handled. GPS-AI provides the templates and cadence."
+    ]
+  ],
+  "scenarios": [
+    [
+      "2027",
+      "AI Literacy Becomes an Expected Standard",
+      "Clients, regulators, and talent expect demonstrable workforce AI literacy. Organisations without a credible program look behind and struggle to attract and retain people.",
+      "Could you show a credible AI literacy program across your workforce today?"
+    ],
+    [
+      "2028",
+      "AI Tutors and Adaptive Learning Mature",
+      "AI that personalises and assesses learning autonomously enters the mainstream. L&amp;D teams without fairness and data governance face bias and privacy risk at scale.",
+      "Is your function ready for AI that teaches and assesses on its own?"
+    ],
+    [
+      "2029+",
+      "Governed AI Capability Is the Baseline",
+      "Demonstrable, governed AI capability becomes the workforce standard. Leaders who built it early shape strategy; those who did not are still closing the gap.",
+      "Will you be setting the capability standard &mdash; or chasing it?"
+    ]
+  ],
+  "andrew_bridge": "Andrew works with learning and capability leaders who know AI literacy can not wait, but want it built on accuracy, fairness, and sound governance.",
+  "nextsteps": [
+    [
+      "Step 1: Discovery",
+      "A 30-minute session to map how AI is used across your learning function and identify the highest-priority fairness, accuracy, and data risks."
+    ],
+    [
+      "Step 2: AI in Learning Audit",
+      "A structured audit of AI use across content and assessment, with risk scoring and a prioritised plan."
+    ],
+    [
+      "Step 3: Capability Playbook",
+      "A workforce AI literacy program and learning governance standard &mdash; built to scale capability across the business safely."
+    ]
+  ],
+  "faq": [
+    [
+      "What happens in a 30-minute Discovery Session?",
+      "In 30 minutes, we map your current AI landscape, identify the biggest governance gaps, and outline practical next steps. No pitch, no obligation &mdash; just a clear-eyed assessment of where you stand."
+    ],
+    [
+      "We are already using AI to build content &mdash; why do I need a standard?",
+      "Informal use means unverified accuracy, copyright exposure, and possible bias in assessment. A standard keeps the speed while making content reliable, fair, and compliant &mdash; and protects your learners and the business."
+    ],
+    [
+      "Is AI literacy training just \"how to use ChatGPT\"?",
+      "No. Effective AI literacy is role-specific: how each function uses AI well, safely, and within policy &mdash; including judgement, verification, and ethics. Shallow tool tours do not change behaviour; ours is built to."
+    ],
+    [
+      "How much does this cost?",
+      "Every engagement is scoped to your situation. An AI in Learning Audit for a 50&ndash;200 person business typically takes 2&ndash;3 weeks. We give you a clear scope and fixed fee after the Discovery Session."
+    ]
+  ],
+  "slug": "ld-manager"
+}
